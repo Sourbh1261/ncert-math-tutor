@@ -39,3 +39,7 @@ The questions come from the NCERT Class 10 Mathematics textbook. The answer keys
 ## Hardware
 
 An RTX 3050 laptop GPU with 4 GB of memory, with models run through Ollama.
+
+## License
+
+The code is under the MIT License (see `LICENSE`). The benchmark questions come from the NCERT textbook and are shared for research use only.
