@@ -30,7 +30,7 @@ Only the final line ("Final answer:") of each response is compared with the key.
 - Textbook passages. The columns that held them (`context_text`, `oracle_context`, `distractor_context`, `gold_evidence_text` and similar) are blank in this copy. The chunk IDs, page numbers and scores are kept, so the passages can be rebuilt from your own copy of the book.
 - The NCERT textbook, its page text, the chunk index and the Chroma database. The textbook is NCERT's. To rebuild the index, download the book from the NCERT website and run `code/build_index.py`.
 - Fine-tuning data and model weights. The training data contains textbook passages.
-- Older benchmark versions, superseded label files and smoke tests.
+- Older benchmark versions, superseded label files and debug runs.
 
 ## Source of the questions
 
