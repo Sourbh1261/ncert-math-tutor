@@ -1,0 +1,20 @@
+T16  Greedy repeat of the no-thinking baseline  (qwen3-ncert-base, 210 questions, strict = 'correct')
+Original = stored run in eval_v2_annotated.csv; repeat = eval_rev_greedy_repeat (same settings, run 2026-11-28).
+
+=== 1. Accuracy and label stability ===
+  closed_book  original  71.9% (151/210) [65.5, 77.5]   repeat  69.0% (145/210) [62.5, 74.9]   difference -2.9
+               strict label changed on 18 questions: correct->wrong 12, wrong->correct 6; correct->correct 139, wrong->wrong 53   (McNemar exact p = 0.2379)
+               identical response text on 86/210; identical 3-level label (correct/partial/incorrect) on 187/210
+  rag_k3       original  61.0% (128/210) [54.2, 67.3]   repeat  60.5% (127/210) [53.7, 66.8]   difference -0.5
+               strict label changed on 11 questions: correct->wrong 6, wrong->correct 5; correct->correct 122, wrong->wrong 77   (McNemar exact p = 1.0000)
+               identical response text on 120/210; identical 3-level label (correct/partial/incorrect) on 198/210
+
+=== 2. H2 re-test: RAG-3 minus closed book, no thinking, greedy (question-level paired test) ===
+  original run: -11.0 points  95% CI [-17.1, -4.8]  p = 0.0011   questions RAG fixed 13, RAG broke 36   (McNemar p = 0.0014)
+  repeat run  : -8.6 points  95% CI [-14.8, -2.4]  p = 0.0122   questions RAG fixed 14, RAG broke 32   (McNemar p = 0.0114)
+  both runs averaged per question: -9.8 points  95% CI [-15.7, -4.0]  p = 0.0012
+
+=== 3. Questions broken by RAG-3 without thinking (closed correct -> RAG-3 wrong) ===
+  original: 36 questions
+  repeat: 32 questions
+  in both runs: 26; only in the original: 10; only in the repeat: 6

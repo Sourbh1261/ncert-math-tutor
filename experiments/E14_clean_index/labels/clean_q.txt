@@ -1,0 +1,190 @@
+C10_MATH_CH10_Q003 | A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q so that OQ = 12 cm. Length PQ is : (A) 12 cm (B) 13 cm (C) 8.5 cm (D) sqrt(119) cm. | KEY: D (sqrt(119) cm)
+
+C10_MATH_CH10_Q006 | If tangents PA and PB from a point P to a circle with centre O are inclined to each other at an angle of 80 degrees, then angle POA is equal to: (A) 50 degrees (B) 60 degrees (C) 70 degrees (D) 80 degrees. | KEY: A
+
+C10_MATH_CH10_Q010 | Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle. | KEY: 8 cm
+
+C10_MATH_CH10_Q012 | In Fig. 10.13, XY and X'Y' are two parallel tangents to a circle with centre O, and another tangent AB with point of contact C intersects XY at A and X'Y' at B. Prove that angle AOB = 90 degrees. | KEY: Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = 90 degrees.
+
+C10_MATH_CH10_Q013 | A triangle ABC is drawn to circumscribe a circle of radius 4 cm such that the segments BD and DC into which BC is divided by the point of contact D are of lengths 8 cm and 6 cm respectively (see Fig. 10.14). Find the sides AB and AC. | KEY: AB = 15 cm, AC = 13 cm
+
+C10_MATH_CH11_Q002 | Find the area of a quadrant of a circle whose circumference is 22 cm. | KEY: 77/8 cm^2
+
+C10_MATH_CH11_Q003 | The length of the minute hand of a clock is 14 cm. Find the area swept by the minute hand in 5 minutes. | KEY: 154/3 cm^2
+
+C10_MATH_CH11_Q004 | A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the area of the corresponding: (i) minor segment; (ii) major sector. (Use pi = 3.14). | KEY: (i) 28.5 cm^2; (ii) 235.5 cm^2.
+
+C10_MATH_CH11_Q005 | In a circle of radius 21 cm, an arc subtends an angle of 60 degrees at the centre. Find: (i) the length of the arc; (ii) area of the sector formed by the arc; (iii) area of the segment formed by the corresponding chord. | KEY: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2.
+
+C10_MATH_CH11_Q006 | A chord of a circle of radius 15 cm subtends an angle of 60 degrees at the centre. Find the areas of the corresponding minor and major segments of the circle. (Use pi = 3.14 and sqrt(3) = 1.73). | KEY: 20.4375 cm^2; 686.0625 cm^2.
+
+C10_MATH_CH11_Q007 | A chord of a circle of radius 12 cm subtends an angle of 120 degrees at the centre. Find the area of the corresponding segment of the circle. (Use pi = 3.14 and sqrt(3) = 1.73). | KEY: 88.44 cm^2.
+
+C10_MATH_CH11_Q008 | A horse is tied to a peg at one corner of a square-shaped grass field of side 15 m by means of a 5 m long rope (see Fig. 11.8). Find: (i) the area of that part of the field in which the horse can graze; (ii) the increase in the grazing area if the rope were 10 m long instead of 5 m. (Use pi = 3.14). | KEY: (i) 19.625 m^2; (ii) 58.875 m^2.
+
+C10_MATH_CH11_Q010 | An umbrella has 8 ribs which are equally spaced (see Fig. 11.10). Assuming umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella. | KEY: 22275/28 cm^2.
+
+C10_MATH_CH11_Q011 | A car has two wipers which do not overlap. Each wiper has a blade of length 25 cm sweeping through an angle of 115 degrees. Find the total area cleaned at each sweep of the blades. | KEY: 158125/126 cm^2.
+
+C10_MATH_CH11_Q012 | To warn ships for underwater rocks, a lighthouse spreads a red coloured light over a sector of angle 80 degrees to a distance of 16.5 km. Find the area of the sea over which the ships are warned. (Use pi = 3.14). | KEY: 189.97 km^2.
+
+C10_MATH_CH11_Q013 | A round table cover has a regular hexagon inscribed in the circle, forming six equal designs between the hexagon and the circle. If the radius of the cover is 28 cm, find the cost of making the six designs at the rate of Rs. 0.35 per cm^2. (Use sqrt(3) = 1.7). | KEY: Rs. 162.68.
+
+C10_MATH_CH11_Q015 | What is the formula for the area of a sector of radius r and angle theta degrees? | KEY: (theta/360) * pi * r^2.
+
+C10_MATH_CH12_Q002 | A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel. | KEY: 572 cm^2
+
+C10_MATH_CH12_Q003 | A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of same radius. The total height of the toy is 15.5 cm. Find the total surface area of the toy. | KEY: 214.5 cm^2
+
+C10_MATH_CH12_Q004 | A cubical block of side 7 cm is surmounted by a hemisphere. What is the greatest diameter the hemisphere can have? Find the surface area of the solid. | KEY: Greatest diameter = 7 cm; surface area = 332.5 cm^2.
+
+C10_MATH_CH12_Q005 | A hemispherical depression is cut out from one face of a cubical wooden block such that the diameter l of the hemisphere is equal to the edge of the cube. Determine the surface area of the remaining solid. | KEY: (l^2/4) * (pi + 24).
+
+C10_MATH_CH12_Q006 | A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends (see Fig. 12.10). The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area. | KEY: 220 mm^2.
+
+C10_MATH_CH12_Q007 | A tent is in the shape of a cylinder surmounted by a conical top. If the height and diameter of the cylindrical part are 2.1 m and 4 m respectively, and the slant height of the top is 2.8 m, find the area of the canvas used for making the tent. Also, find the cost of the canvas of the tent at the ra | KEY: 44 m^2; Rs. 22000.
+
+C10_MATH_CH12_Q008 | From a solid cylinder whose height is 2.4 cm and diameter 1.4 cm, a conical cavity of the same height and same diameter is hollowed out. Find the total surface area of the remaining solid to the nearest cm2. | KEY: 18 cm^2.
+
+C10_MATH_CH12_Q009 | A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in Fig. 12.11. If the height of the cylinder is 10 cm, and its base is of radius 3.5 cm, find the total surface area of the article. | KEY: 374 cm^2.
+
+C10_MATH_CH12_Q011 | Rachel, an engineering student, was asked to make a model shaped like a cylinder with two cones attached at its two ends using a thin aluminium sheet. The diameter of the model is 3 cm and its length is 12 cm. If each cone has a height of 2 cm, find the volume of air contained in the model. (Assume  | KEY: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*pi*r^2*(2*h1 + 3*h2).
+
+C10_MATH_CH12_Q012 | A gulab jamun, contains sugar syrup up to about 30% of its volume. Find approximately how much syrup would be found in 45 gulab jamuns, each shaped like a cylinder with two hemispherical ends with length 5 cm and diameter 2.8 cm (see Fig. 12.15). | KEY: 338 cm^3.
+
+C10_MATH_CH12_Q013 | A pen stand made of wood is in the shape of a cuboid with four conical depressions to hold pens. The dimensions of the cuboid are 15 cm by 10 cm by 3.5 cm. The radius of each of the depressions is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand (see Fig. 12.16). | KEY: 523.53 cm^3.
+
+C10_MATH_CH12_Q015 | A solid iron pole consists of a cylinder of height 220 cm and base diameter 24 cm, which is surmounted by another cylinder of height 60 cm and radius 8 cm. Find the mass of the pole, given that 1 cm^3 of iron has approximately 8 g mass. (Use pi = 3.14). | KEY: 892.26 kg.
+
+C10_MATH_CH13_Q002 | Consider the following distribution of daily wages of 50 workers of a factory: Daily wages (in Rs.): 500-520, 520-540, 540-560, 560-580, 580-600. Number of workers: 12, 14, 8, 6, 10. Find the mean daily wages of the workers of the factory by using an appropriate method. | KEY: Rs. 545.20.
+
+C10_MATH_CH13_Q003 | The following distribution shows the daily pocket allowance of children of a locality. The mean pocket allowance is Rs 18. Find the missing frequency f. Daily pocket 11 - 13 13 - 15 15 - 17 17 - 19 19 - 21 21 - 23 23 - 25 allowance (in Rs. ) Number of children 7 6 9 13 f 5 4 | KEY: f = 20
+
+C10_MATH_CH13_Q004 | Thirty women were examined in a hospital by a doctor and the number of heartbeats per minute were recorded and summarised as follows. Find the mean heartbeats per minute for these women, choosing a suitable method. Number of heartbeats 65 - 68 68 - 71 71 - 74 74 - 77 77 - 80 80 - 83 83 - 86 per minu | KEY: 75.9
+
+C10_MATH_CH13_Q006 | The table below shows the daily expenditure on food of 25 households in a locality. Daily expenditure 100 - 150 150 - 200 200 - 250 250 - 300 300 - 350 (in Rs. ) Number of 4 5 12 2 2 households Find the mean daily expenditure on food by a suitable method. | KEY: Rs. 211.
+
+C10_MATH_CH13_Q007 | To find out the concentration of SO2 in the air (in parts per million, i.e., ppm), the data was collected for 30 localities in a certain city and is presented below: Concentration of SO2 (in ppm) Frequency 0.00 - 0.04 4 0.04 - 0.08 9 0.08 - 0.12 9 0.12 - 0.16 2 0.16 - 0.20 4 0.20 - 0.24 2 Find the m | KEY: 0.099 ppm
+
+C10_MATH_CH13_Q010 | The following table shows the ages of the patients admitted in a hospital during a year: Age (in years): 5-15, 15-25, 25-35, 35-45, 45-55, 55-65 Number of patients: 6, 11, 21, 23, 14, 5 Find the mode and the mean of the data given above. Compare and interpret the two measures of central tendency. | KEY: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in the hospital are of the age 36.8 years (approx.), while on an average the age of a patient admitted to the hospital is 35.
+
+C10_MATH_CH13_Q011 | The following data gives the observed lifetimes (in hours) of 225 electrical components: Lifetimes (in hours): 0-20, 20-40, 40-60, 60-80, 80-100, 100-120. Frequency: 10, 35, 52, 61, 38, 29. Determine the modal lifetime of the components. | KEY: 65.625 hours.
+
+C10_MATH_CH13_Q012 | The following data gives the distribution of total monthly household expenditure of 200 families of a village. Find the modal monthly expenditure of the families. Also, find the mean monthly expenditure : Expenditure (in Rs. ) Number of families 1000 - 1500 24 1500 - 2000 40 2000 - 2500 33 2500 - 30 | KEY: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5.
+
+C10_MATH_CH13_Q013 | The following distribution gives the state-wise teacher-student ratio in higher secondary schools of India. Find the mode and mean of this data. Interpret the two measures. Number of students per teacher Number of states / U .T. 15 - 20 3 20 - 25 8 25 - 30 9 30 - 35 10 35 - 40 3 40 - 45 0 45 - 50 0  | KEY: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6 and on an average, this ratio is 29.2.
+
+C10_MATH_CH14_Q001 | Complete the following statements: (i) Probability of an event E + Probability of the event 'not E' = . (ii) The probability of an event that cannot happen is . Such an event is called . (iii) The probability of an event that is certain to happen is . Such an event is called . (iv) The sum of the pr | KEY: (i) 1; (ii) 0, impossible event; (iii) 1, sure/certain event; (iv) 1; (v) 0 <= P(E) <= 1.
+
+C10_MATH_CH14_Q003 | Why is tossing a coin considered to be a fair way of deciding which team should get the ball at the beginning of a football game? | KEY: Head and tail are equally likely, so either team has an equal chance.
+
+C10_MATH_CH14_Q004 | Which of the following cannot be the probability of an event? (A) 2/3 (B) -1.5 (C) 15% (D) 0.7 | KEY: B (-1.5)
+
+C10_MATH_CH14_Q008 | A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag. What is the probability that the ball drawn is (i) red ? (ii) not red? | KEY: (i) 3/8; (ii) 5/8.
+
+C10_MATH_CH14_Q010 | A piggy bank contains hundred 50p coins, fifty Rs. 1 coins, twenty Rs. 2 coins and ten Rs. 5 coins. If it is equally likely that one of the coins will fall out when the bank is turned upside down, what is the probability that the coin (i) will be a 50 p coin ? (ii) will not be a Rs. 5 coin? | KEY: (i) 5/9; (ii) 17/18.
+
+C10_MATH_CH14_Q013 | A die is thrown once. Find the probability of getting (i) a prime number; (ii) a number lying between 2 and 6; (iii) an odd number. | KEY: (i) 1/2; (ii) 1/2; (iii) 1/2.
+
+C10_MATH_CH14_Q014 | One card is drawn from a well-shuffled deck of 52 cards. Find the probability of getting (i) a king of red colour (ii) a face card (iii) a red face card (iv) the jack of hearts (v) a spade (vi) the queen of diamonds | KEY: (i) 1/26; (ii) 3/13; (iii) 3/26; (iv) 1/52; (v) 1/4; (vi) 1/52.
+
+C10_MATH_CH14_Q015 | Five cards - the ten, jack, queen, king and ace of diamonds - are well-shuffled face down. One card is then picked up at random. (i) What is the probability that the card is the queen? (ii) If the queen is drawn and put aside, what is the probability that the second card picked up is (a) an ace? (b) | KEY: (i) 1/5; (ii) (a) 1/4; (b) 0.
+
+C10_MATH_CH1_Q005 | Express 7429 as a product of its prime factors. | KEY: 17 * 19 * 23
+
+C10_MATH_CH1_Q006 | Find the LCM and HCF of 26 and 91 and verify that LCM * HCF is the product of the two numbers. | KEY: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91.
+
+C10_MATH_CH1_Q007 | Find the LCM and HCF of 510 and 92 and verify that LCM * HCF is the product of the two numbers. | KEY: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92.
+
+C10_MATH_CH1_Q008 | Find the LCM and HCF of 336 and 54 and verify that LCM * HCF is the product of the two numbers. | KEY: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54.
+
+C10_MATH_CH1_Q011 | Find the LCM and HCF of 8, 9 and 25 by applying the prime factorisation method. | KEY: LCM = 1800; HCF = 1
+
+C10_MATH_CH1_Q012 | Given that HCF(306, 657) = 9, find LCM(306, 657). | KEY: 22338
+
+C10_MATH_CH2_Q002 | What is the geometrical meaning of the zeroes of a quadratic polynomial ax^2 + bx + c? | KEY: They are the x-coordinates of the points where the graph y = ax^2 + bx + c intersects the x-axis.
+
+C10_MATH_CH2_Q003 | How many zeroes can a polynomial of degree n have at most? | KEY: At most n zeroes.
+
+C10_MATH_CH2_Q004 | Find the zeroes of x^2 - 2x - 8 and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a.
+
+C10_MATH_CH2_Q005 | Find the zeroes of 4s^2 - 4s + 1 and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a.
+
+C10_MATH_CH2_Q006 | Find the zeroes of 6x^2 - 7x - 3 and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a.
+
+C10_MATH_CH2_Q007 | Find the zeroes of 4u^2 + 8u and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a.
+
+C10_MATH_CH2_Q008 | Find the zeroes of t^2 - 15 and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a.
+
+C10_MATH_CH2_Q009 | Find the zeroes of 3x^2 - x - 4 and verify the relationship between the zeroes and the coefficients. | KEY: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a.
+
+C10_MATH_CH2_Q010 | Find a quadratic polynomial whose zeroes have sum 1/4 and product -1. | KEY: 4x^2 - x - 4
+
+C10_MATH_CH3_Q015 | Given 2x + 3y - 8 = 0, write one possible linear equation whose graphical representation forms an intersecting pair with it. | KEY: One possible equation is 3x + 2y - 7 = 0
+
+C10_MATH_CH4_Q003 | Check whether (x - 2)(x + 1) = (x - 1)(x + 3) is a quadratic equation. | KEY: No
+
+C10_MATH_CH4_Q012 | Find the roots of 2x^2 + x - 6 = 0 by factorisation. | KEY: 3/2 and -2
+
+C10_MATH_CH4_Q013 | Find the roots of 2x^2 - x + 1/8 = 0 by factorisation. | KEY: 1/4 and 1/4
+
+C10_MATH_CH5_Q002 | Write the first four terms of the AP, when the first term a and the common difference d are given as follows: (i) a = 10, d = 10; (ii) a = -2, d = 0; (iii) a = 4, d = -3; (iv) a = -1, d = 1/2; (v) a = -1.25, d = -0.25. | KEY: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1/2; (v) -1.25, -1.50, -1.75, -2.00.
+
+C10_MATH_CH5_Q004 | Choose the correct choice in the following and justify: (i) The 30th term of the AP 10, 7, 4, ... is (A) 97 (B) 77 (C) -77 (D) -87. (ii) The 11th term of the AP -3, -1/2, 2, ... is (A) 28 (B) 22 (C) -38 (D) -48 1/2. | KEY: (i) C; (ii) B.
+
+C10_MATH_CH5_Q005 | In the following APs, find the missing terms in the boxes: (i) 2, __, 26; (ii) __, 13, __, 23; (iii) 5, __, __, 9 1/2; (iv) -4, __, __, __, __, 6; (v) __, 38, __, __, __, -22. | KEY: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7.
+
+C10_MATH_CH5_Q015 | Find the sum of the following APs: (i) 2, 7, 12, ..., to 10 terms. (ii) -37, -33, -29, ..., to 12 terms. (iii) 0.6, 1.7, 2.8, ..., to 100 terms. (iv) 1/15, 1/12, 1/10, ..., to 11 terms. | KEY: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20.
+
+C10_MATH_CH6_Q007 | What does it mean for two figures to be similar? | KEY: Two figures are similar if they have the same shape, though not necessarily the same size.
+
+C10_MATH_CH6_Q008 | What are the two conditions for two polygons with the same number of sides to be similar? | KEY: Their corresponding angles are equal and their corresponding sides are in the same ratio.
+
+C10_MATH_CH6_Q009 | State the AAA similarity criterion for triangles. | KEY: If the corresponding angles of two triangles are equal, the triangles are similar (AAA).
+
+C10_MATH_CH6_Q012 | State the SAS similarity criterion for triangles. | KEY: If one angle of a triangle equals one angle of another triangle and the sides including these angles are proportional, the triangles are similar (SAS).
+
+C10_MATH_CH6_Q013 | If a line is drawn parallel to one side of a triangle to meet the other two sides, what ratio property follows? | KEY: AD/DB = AE/EC (the two sides are divided in the same ratio).
+
+C10_MATH_CH7_Q002 | Find the distance between the points (0, 0) and (36, 15). Can you now find the distance between the two towns A and B discussed in Section 7.2. | KEY: 39; 39 km
+
+C10_MATH_CH7_Q003 | Determine if the points (1, 5), (2, 3) and (- 2, - 11) are collinear. | KEY: No
+
+C10_MATH_CH7_Q004 | Check whether (5, - 2), (6, 4) and (7, - 2) are the vertices of an isosceles triangle. | KEY: Yes
+
+C10_MATH_CH7_Q007 | Find the values of y for which the distance between the points P(2, - 3) and Q(10, y) is 10 units. | KEY: - 9, 3
+
+C10_MATH_CH7_Q008 | If Q(0, 1) is equidistant from P(5, -3) and R(x, 6), find the values of x. Also find the distances QR and PR. | KEY: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = -4.
+
+C10_MATH_CH7_Q010 | Find the coordinates of the point which divides the join of (-1, 7) and (4, -3) in the ratio 2 : 3. | KEY: (1, 3).
+
+C10_MATH_CH7_Q011 | Find the coordinates of the points of trisection of the line segment joining (4, -1) and (-2, -3). | KEY: (2, -5/3) and (0, -7/3).
+
+C10_MATH_CH8_Q001 | In triangle ABC, right-angled at B, AB = 24 cm and BC = 7 cm. Determine: (i) sin A and cos A; (ii) sin C and cos C. | KEY: (i) sin A = 7/25, cos A = 24/25; (ii) sin C = 24/25, cos C = 7/25.
+
+C10_MATH_CH8_Q002 | In the right triangle PQR, right-angled at Q, PQ = 12 cm and PR = 13 cm. Find tan P - cot R. | KEY: 0
+
+C10_MATH_CH8_Q004 | Given 15 cot A = 8, find sin A and sec A. | KEY: sin A = 15/17; sec A = 17/8.
+
+C10_MATH_CH8_Q005 | Given sec(theta) = 13/12, calculate all other trigonometric ratios. | KEY: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cosec(theta) = 13/5.
+
+C10_MATH_CH8_Q008 | If 3 cot A = 4, check whether (1 - tan^2 A)/(1 + tan^2 A) = cos^2 A - sin^2 A or not. | KEY: Yes.
+
+C10_MATH_CH8_Q009 | In triangle ABC, right-angled at B, if tan A = 1/3, find the value of: (i) sin A cos C + cos A sin C; (ii) cos A cos C - sin A sin C. | KEY: (i) 1; (ii) 0.
+
+C10_MATH_CH8_Q011 | Evaluate: (i) sin 60 degrees cos 30 degrees + sin 30 degrees cos 60 degrees; (ii) 2 tan^2 45 degrees + cos^2 30 degrees - sin^2 60 degrees; (iii) (cos 45 degrees)/(sec 30 degrees + cosec 30 degrees); (iv) (sin 30 degrees + tan 45 degrees - cosec 60 degrees)/(sec 30 degrees + cos 60 degrees + cot 45  | KEY: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12.
+
+C10_MATH_CH8_Q012 | Choose the correct option and justify your choice: (i) 2 tan 30 degrees/(1 + tan^2 30 degrees) = (A) sin 60 degrees (B) cos 60 degrees (C) tan 60 degrees (D) sin 30 degrees; (ii) (1 - tan^2 45 degrees)/(1 + tan^2 45 degrees) = (A) tan 90 degrees (B) 1 (C) sin 45 degrees (D) 0; (iii) sin 2A = 2 sin A | KEY: (i) A; (ii) D; (iii) A; (iv) C.
+
+C10_MATH_CH8_Q013 | If tan(A + B) = 3 and tan(A - B) = 1/3, with 0 degrees < A + B <= 90 degrees and A > B, find A and B. | KEY: A = 45 degrees; B = 26.57 degrees (arctan(1/2) = 26.565 degrees).
+
+C10_MATH_CH8_Q015 | Express the trigonometric ratios sin A, sec A and tan A in terms of cot A. | KEY: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A.
+
+C10_MATH_CH9_Q002 | A tree breaks due to storm and the broken part bends so that the top of the tree touches the ground making an angle 30 degrees with it. The distance between the foot of the tree and the point where the top touches the ground is 8 m. Find the height of the tree. | KEY: 8*sqrt(3) m
+
+C10_MATH_CH9_Q012 | From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60 degrees and the angle of depression of its foot is 45 degrees. Determine the height of the tower. | KEY: 7*(sqrt(3) + 1) m
+
+C10_MATH_CH9_Q014 | A 1.2 m tall girl spots a balloon moving with the wind in a horizontal line at a height of 88.2 m from the ground. The angle of elevation of the balloon from the eyes of the girl at any instant is 60 degrees. After some time, the angle of elevation reduces to 30 degrees (see Fig. 9.13). Find the dis | KEY: 58*sqrt(3) m
+
+C10_MATH_CH9_Q015 | A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30 degrees, which is approaching the foot of the tower with a uniform speed. Six seconds later, the angle of depression of the car is found to be 60 degrees. Find the t | KEY: 3 seconds
+

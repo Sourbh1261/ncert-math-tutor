@@ -1,0 +1,54 @@
+Qwen3:1.7B Oracle Repair V4 — source and integrity audit
+
+Scope
+-----
+Original experiment: 1,218 rows / 210 questions.
+V3 oracle audit: 54 sufficient oracle questions; 156 insufficient.
+Repairable with currently supplied source material: 155 questions.
+Unresolved: 1 question (C10_MATH_CH12_Q001).
+
+Expected repair runs
+--------------------
+155 oracle
+59 oracle_plus_distractor
+Total: 214 new runs.
+
+Unresolved question
+-------------------
+C10_MATH_CH12_Q001
+Reason: the supplied Class 10 Ch12 PDF states that students learned cuboid surface areas in Class IX but does not provide the cuboid total-surface-area formula in the supplied Class 10 text. Adding an unstated formula would be an unsupported insertion. This question is therefore excluded from the repair rerun until the benchmark is corrected or an explicit Class IX source is provided.
+
+Source integrity
+----------------
+All 155 repaired oracle contexts are constructed solely from:
+1) source chunks already derived from the supplied NCERT chapter PDFs, and/or
+2) direct text extraction from the supplied Ch10 and Ch12 PDFs.
+
+No external textbook content was used.
+No model-generated explanation was used as oracle evidence.
+No original Qwen response was modified.
+The historical V3 file remains untouched.
+
+Automated integrity checks
+--------------------------
+- Repairable questions: 155
+- Missing source IDs in chunk-based repairs: 0
+- Empty repaired contexts: 0
+- Exact target-question text leakage: 0
+- 'EXERCISE' heading leakage: 0
+- Distractor-eligible repair questions: 59
+- Expected repair runs: 214
+
+Context construction rule
+-------------------------
+Where source chunks were used, each context is an exact source-chunk excerpt, trimmed only before an exercise heading so that the target exercise question is not copied into the oracle evidence.
+Where direct PDF excerpts were used, page text was extracted from the supplied PDF and exercise-list material was excluded where necessary.
+Math glyph normalization (e.g., superscript ² -> ^2, multiplication sign -> *) is representational only; no mathematical proposition was added or removed.
+
+Research-design rule
+--------------------
+Do not merge the 214 new Qwen outputs with V3 until the smoke test and full-run output checks pass.
+When the rerun is complete, preserve:
+- V3 historical results
+- V4 repair raw results
+- a separate merged V4 analysis file

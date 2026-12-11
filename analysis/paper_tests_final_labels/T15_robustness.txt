@@ -1,0 +1,81 @@
+T15  Robustness of the thinking result  (untrained Qwen3, 210 questions, strict accuracy = 'correct')
+Tests: question-level paired sign-flip permutation (10,000) + bootstrap CI over questions (5,000), as in T14.
+Effects in percentage points. 'gained' = right in the first variant, wrong in the second. For seed-averaged
+variants the per-question score is the fraction of the 3 seeds (42, 7, 13) in which the answer was right.
+Thinking runs sample (temp 0.6, top_p 0.95, top_k 20, num_predict 7168); the greedy baselines use temp 0.
+
+=== 1. Accuracy of every variant (Wilson 95% CI) ===
+  1.7B greedy closed            71.9%  (151/210)  [65.5, 77.5]   partial 14
+  1.7B greedy RAG-3             61.0%  (128/210)  [54.2, 67.3]   partial 10
+  1.7B sampled closed           67.1%  (141/210)  [60.5, 73.1]   partial 14
+  1.7B sampled RAG-3            61.0%  (128/210)  [54.2, 67.3]   partial 14
+  1.7B think closed s42         88.6%  (186/210)  [83.6, 92.2]   partial 11
+  1.7B think closed s7          89.0%  (187/210)  [84.1, 92.6]   partial 11
+  1.7B think closed s13         91.0%  (191/210)  [86.3, 94.1]   partial 11
+  1.7B think RAG-3 s42          91.0%  (191/210)  [86.3, 94.1]   partial 5
+  1.7B think RAG-3 s7           85.2%  (179/210)  [79.8, 89.4]   partial 12
+  1.7B think RAG-3 s13          81.4%  (171/210)  [75.6, 86.1]   partial 12
+  0.6B no-think closed          27.1%  (57/210)  [21.6, 33.5]   partial 10
+  0.6B no-think RAG-3           21.9%  (46/210)  [16.8, 28.0]   partial 11
+  0.6B think closed             65.2%  (137/210)  [58.6, 71.4]   partial 18
+  0.6B think RAG-3              61.9%  (130/210)  [55.2, 68.2]   partial 21
+
+=== 2. Seed noise, Qwen3-1.7B thinking (seeds 42, 7, 13): mean +- SD ===
+  think closed   88.6, 89.0, 91.0   mean 89.5  SD 1.3  range 88.6-91.0
+  think RAG-3    91.0, 85.2, 81.4   mean 85.9  SD 4.8  range 81.4-91.0
+  RAG-3 minus closed, per seed: +2.4, -3.8, -9.5   mean -3.7  SD 6.0
+  Per-seed paired tests (RAG-3 vs closed, same seed):
+  1.7B think RAG-3 s42             minus 1.7B think closed s42              +2.4  [ -1.4,  +6.2]  p=0.3265   gained  11  lost   6  (McNemar p=0.3323)
+  1.7B think RAG-3 s7              minus 1.7B think closed s7               -3.8  [ -8.6,  +0.5]  p=0.1562   gained   8  lost  16  (McNemar p=0.1516)
+  1.7B think RAG-3 s13             minus 1.7B think closed s13              -9.5  [-14.3,  -4.8]  p=0.0002   gained   4  lost  24  (McNemar p=0.0002)
+  Same question, different seed (sampling noise on the same condition):
+  1.7B think closed s7             minus 1.7B think closed s42              +0.5  [ -3.3,  +4.3]  p=1.0000   gained   9  lost   8  (McNemar p=1.0000)
+  1.7B think closed s13            minus 1.7B think closed s42              +2.4  [ -1.4,  +6.2]  p=0.3349   gained  11  lost   6  (McNemar p=0.3323)
+  1.7B think RAG-3 s7              minus 1.7B think RAG-3 s42               -5.7  [-10.0,  -1.4]  p=0.0124   gained   4  lost  16  (McNemar p=0.0118)
+  1.7B think RAG-3 s13             minus 1.7B think RAG-3 s42               -9.5  [-14.3,  -5.2]  p=0.0001   gained   3  lost  23  (McNemar p=0.0001)
+  1.7B think RAG-3 s13             minus 1.7B think RAG-3 s7                -3.8  [ -8.6,  +1.0]  p=0.1710   gained   9  lost  17  (McNemar p=0.1686)
+  Seed-averaged (every seed counts, question is the unit):
+  1.7B think RAG-3 (3-seed avg)    minus 1.7B think closed (3-seed avg)     -3.7  [ -6.5,  -0.8]  p=0.0186   gained  13  lost  31
+  1.7B think closed (3-seed avg)   minus 1.7B greedy closed                +17.6  [+12.2, +23.2]  p=0.0001   gained  50  lost   7
+  1.7B think RAG-3 (3-seed avg)    minus 1.7B greedy RAG-3                 +24.9  [+19.5, +31.0]  p=0.0001   gained  69  lost   8
+  1.7B think RAG-3 (3-seed avg)    minus 1.7B greedy closed                +14.0  [ +8.3, +19.8]  p=0.0001   gained  48  lost  20
+
+=== 3. B: does sampling (temp 0.6) alone change the non-thinking model? (qwen3-ncert-base, seed 42) ===
+  1.7B sampled closed              minus 1.7B greedy closed                 -4.8  [-10.0,  +0.5]  p=0.0951   gained  10  lost  20  (McNemar p=0.0987)
+  1.7B sampled RAG-3               minus 1.7B greedy RAG-3                  +0.0  [ -4.8,  +4.8]  p=1.0000   gained  14  lost  14  (McNemar p=1.0000)
+  RAG-3 vs closed with sampling (compare with greedy: -10.5, p=.003):
+  1.7B sampled RAG-3               minus 1.7B sampled closed                -6.2  [-12.9,  +0.5]  p=0.0977   gained  20  lost  33  (McNemar p=0.0984)
+  Thinking vs no thinking when BOTH sample (removes the sampling confound):
+  1.7B think closed s42            minus 1.7B sampled closed               +21.4  [+15.7, +27.6]  p=0.0001   gained  48  lost   3  (McNemar p=0.0000)
+  1.7B think RAG-3 s42             minus 1.7B sampled RAG-3                +30.0  [+23.8, +36.7]  p=0.0001   gained  66  lost   3  (McNemar p=0.0000)
+  1.7B think closed (3-seed avg)   minus 1.7B sampled closed               +22.4  [+16.5, +28.3]  p=0.0001   gained  59  lost   7
+  1.7B think RAG-3 (3-seed avg)    minus 1.7B sampled RAG-3                +24.9  [+19.5, +30.8]  p=0.0001   gained  69  lost   8
+
+=== 4. C: Qwen3-0.6B (Q8_0), same prompt and retrieval ===
+[thinking vs no thinking, closed book]
+  0.6B think closed                minus 0.6B no-think closed              +38.1  [+31.0, +45.2]  p=0.0001   gained  88  lost   8  (McNemar p=0.0000)
+[thinking vs no thinking, RAG-3]
+  0.6B think RAG-3                 minus 0.6B no-think RAG-3               +40.0  [+32.9, +47.1]  p=0.0001   gained  88  lost   4  (McNemar p=0.0000)
+[RAG vs closed, no thinking]
+  0.6B no-think RAG-3              minus 0.6B no-think closed               -5.2  [-10.0,  -0.5]  p=0.0532   gained   8  lost  19  (McNemar p=0.0522)
+[RAG vs closed, thinking]
+  0.6B think RAG-3                 minus 0.6B think closed                  -3.3  [ -9.0,  +1.9]  p=0.3340   gained  15  lost  22  (McNemar p=0.3240)
+[0.6B thinking vs 1.7B greedy closed (size vs thinking)]
+  0.6B think closed                minus 1.7B greedy closed                 -6.7  [-12.9,  +0.0]  p=0.0624   gained  18  lost  32  (McNemar p=0.0649)
+[0.6B thinking vs 1.7B thinking (cost of being smaller)]
+  0.6B think closed                minus 1.7B think closed (3-seed avg)    -24.3  [-30.0, -18.4]  p=0.0001   gained   6  lost  62
+
+  Success rule (>= +3.0 points and p < 0.05 over the best baseline):
+    0.6B think closed vs 0.6B no-think closed: +38.1 [+30.5, +45.7] p=0.0001 -> SUCCESS
+    0.6B think RAG-3 vs 0.6B no-think RAG-3: +40.0 [+32.9, +47.1] p=0.0001 -> SUCCESS
+    (1.7B, for comparison) 1.7B think closed s42 vs 1.7B greedy closed: +16.7 p=0.0001 -> SUCCESS
+
+=== 5. Cost and failures ===
+  1.7B think RAG-3 s7      tokens mean   1790 max  7168 | time mean  27.6s total 1.61 h | thinking not finished  4/210 | no 'Final answer' line   4
+  1.7B think RAG-3 s13     tokens mean   1689 max  7168 | time mean  26.1s total 1.52 h | thinking not finished  5/210 | no 'Final answer' line   5
+  0.6B think closed        tokens mean   1732 max  7168 | time mean  15.6s total 0.91 h | thinking not finished 11/210 | no 'Final answer' line  11
+  0.6B think RAG-3         tokens mean   1910 max  7168 | time mean  20.6s total 1.20 h | thinking not finished 12/210 | no 'Final answer' line  12
+  0.6B no-think closed     tokens mean     42 max  1024 | time mean   2.7s total 0.16 h | thinking not finished  0/210 | no 'Final answer' line   0
+  0.6B no-think RAG-3      tokens mean     33 max  1024 | time mean   2.7s total 0.16 h | thinking not finished  0/210 | no 'Final answer' line   0
+  1.7B sampled closed      tokens mean    291 max  1024 | time mean   6.0s total 0.35 h | thinking not finished  0/210 | no 'Final answer' line   0
+  1.7B sampled RAG-3       tokens mean    218 max  1024 | time mean   5.4s total 0.31 h | thinking not finished  0/210 | no 'Final answer' line   0

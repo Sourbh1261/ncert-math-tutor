@@ -1,0 +1,34 @@
+Question-level tests: the unit is the question (seeds and conditions summed within it).
+p = two-sided sign-flip permutation test (10,000 draws); CI = 95% bootstrap over questions (5,000).
+Effects in percentage points.
+
+=== A. Retrieval effect within a training style (RAG minus own closed book) ===
+  Base (1 run)          RAG-1       -8.1  [-13.8,  -2.4]  p=0.0085
+  Base (1 run)          RAG-3      -11.0  [-17.6,  -4.8]  p=0.0015
+  Base (1 run)          RAG-5      -11.4  [-17.6,  -5.2]  p=0.0004
+  Base (1 run)          RAG-1/3/5  -10.2  [-15.1,  -5.1]  p=0.0002
+  Plain SFT (3 runs)    RAG-1       -4.6  [ -8.9,  -0.6]  p=0.0319
+  Plain SFT (3 runs)    RAG-3       -4.8  [ -9.2,  -0.3]  p=0.0458
+  Plain SFT (3 runs)    RAG-5       -9.8  [-14.3,  -5.4]  p=0.0001
+  Plain SFT (3 runs)    RAG-1/3/5   -6.4  [-10.1,  -2.6]  p=0.0012
+  No-labels (3 runs)    RAG-1       +1.0  [ -2.1,  +4.0]  p=0.6050
+  No-labels (3 runs)    RAG-3       +1.1  [ -2.2,  +4.8]  p=0.6014
+  No-labels (3 runs)    RAG-5       +1.3  [ -2.2,  +4.9]  p=0.5424
+  No-labels (3 runs)    RAG-1/3/5   +1.1  [ -1.9,  +4.1]  p=0.4943
+  Ours (3 runs)         RAG-1       -1.0  [ -4.6,  +2.5]  p=0.6585
+  Ours (3 runs)         RAG-3       +2.7  [ -1.1,  +6.5]  p=0.1869
+  Ours (3 runs)         RAG-5       -0.5  [ -4.1,  +3.2]  p=0.8645
+  Ours (3 runs)         RAG-1/3/5   +0.4  [ -2.8,  +3.4]  p=0.8212
+
+=== B. No-labels minus Plain SFT (passages in training vs not), same seeds paired ===
+  Closed book     +0.3  [ -4.0,  +4.4]  p=0.9376  (n=210 questions)
+  RAG-1/3/5       +7.8  [ +4.3, +11.5]  p=0.0002  (n=210 questions)
+  Distractor     +14.3  [ +7.1, +21.8]  p=0.0008  (n=84 questions)
+  Oracle          +1.6  [ -2.5,  +5.7]  p=0.4993  (n=210 questions)
+
+=== C. Difference in retrieval effect (No-labels minus Plain SFT) ===
+    +7.5  [ +3.2, +12.0]  p=0.0019
+
+=== D. Against the untrained model without retrieval (what a deployed tutor would get) ===
+  No-labels closed book minus Base closed book  -6.8  [-12.5,  -1.3]  p=0.0214
+  No-labels RAG-3 minus Base closed book    -5.7  [-11.1,  -0.6]  p=0.0447

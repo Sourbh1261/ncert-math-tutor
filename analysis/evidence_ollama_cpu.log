@@ -1,0 +1,54 @@
+time=2026-11-30T04:12:37.901+05:30 level=INFO source=routes.go:1782 msg="server config" env="map[CUDA_VISIBLE_DEVICES:-1 GGML_VK_VISIBLE_DEVICES: GPU_DEVICE_ORDINAL: HIP_VISIBLE_DEVICES: HSA_OVERRIDE_GFX_VERSION: HTTPS_PROXY: HTTP_PROXY: NO_PROXY: OLLAMA_CONTEXT_LENGTH:0 OLLAMA_DEBUG:INFO OLLAMA_DEBUG_LOG_REQUESTS:false OLLAMA_EDITOR: OLLAMA_FLASH_ATTENTION:false OLLAMA_GPU_OVERHEAD:0 OLLAMA_HOST:http://127.0.0.1:11435 OLLAMA_KEEP_ALIVE:5m0s OLLAMA_KV_CACHE_TYPE: OLLAMA_LLM_LIBRARY: OLLAMA_LOAD_TIMEOUT:5m0s OLLAMA_MAX_LOADED_MODELS:0 OLLAMA_MAX_QUEUE:512 OLLAMA_MODELS:C:\\Users\\Sourbh\\models OLLAMA_MULTIUSER_CACHE:false OLLAMA_NEW_ENGINE:false OLLAMA_NOHISTORY:false OLLAMA_NOPRUNE:false OLLAMA_NO_CLOUD:false OLLAMA_NUM_PARALLEL:1 OLLAMA_ORIGINS:[http://localhost https://localhost http://localhost:* https://localhost:* http://127.0.0.1 https://127.0.0.1 http://127.0.0.1:* https://127.0.0.1:* http://0.0.0.0 https://0.0.0.0 http://0.0.0.0:* https://0.0.0.0:* app://* file://* tauri://* vscode-webview://* vscode-file://*] OLLAMA_REMOTES:[ollama.com] OLLAMA_SCHED_SPREAD:false OLLAMA_VULKAN:false ROCR_VISIBLE_DEVICES:]"
+time=2026-11-30T04:12:37.907+05:30 level=INFO source=routes.go:1784 msg="Ollama cloud disabled: false"
+time=2026-11-30T04:12:37.968+05:30 level=INFO source=images.go:517 msg="total blobs: 131"
+time=2026-11-30T04:12:37.983+05:30 level=INFO source=images.go:524 msg="total unused blobs removed: 0"
+time=2026-11-30T04:12:37.997+05:30 level=INFO source=routes.go:1847 msg="Listening on 127.0.0.1:11435 (version 0.23.0)"
+time=2026-11-30T04:12:38.001+05:30 level=INFO source=runner.go:67 msg="discovering available GPUs..."
+time=2026-11-30T04:12:38.018+05:30 level=WARN source=runner.go:536 msg="user overrode visible devices" CUDA_VISIBLE_DEVICES=-1
+time=2026-11-30T04:12:38.018+05:30 level=WARN source=runner.go:540 msg="if GPUs are not correctly discovered, unset and try again"
+time=2026-11-30T04:12:38.022+05:30 level=INFO source=server.go:433 msg="starting runner" cmd="C:\\Users\\Sourbh\\AppData\\Local\\Programs\\Ollama\\ollama.exe runner --ollama-engine --port 50765"
+time=2026-11-30T04:12:39.366+05:30 level=INFO source=model_recommendations.go:179 msg="model recommendations cache sleep scheduled" wait=4h38m6.571383905s consecutive_failures=0
+time=2026-11-30T04:12:39.658+05:30 level=INFO source=server.go:433 msg="starting runner" cmd="C:\\Users\\Sourbh\\AppData\\Local\\Programs\\Ollama\\ollama.exe runner --ollama-engine --port 50794"
+time=2026-11-30T04:12:40.389+05:30 level=INFO source=server.go:433 msg="starting runner" cmd="C:\\Users\\Sourbh\\AppData\\Local\\Programs\\Ollama\\ollama.exe runner --ollama-engine --port 50813"
+time=2026-11-30T04:12:41.265+05:30 level=INFO source=runner.go:106 msg="experimental Vulkan support disabled.  To enable, set OLLAMA_VULKAN=1"
+time=2026-11-30T04:12:41.265+05:30 level=INFO source=types.go:60 msg="inference compute" id=cpu library=cpu compute="" name=cpu description=cpu libdirs=ollama driver="" pci_id="" type="" total="23.4 GiB" available="9.1 GiB"
+time=2026-11-30T04:12:41.266+05:30 level=INFO source=routes.go:1897 msg="vram-based default context" total_vram="0 B" default_num_ctx=4096
+[GIN] 2026/11/30 - 04:12:42 | 200 |     29.3431ms |       127.0.0.1 | GET      "/api/tags"
+time=2026-11-30T04:12:58.752+05:30 level=INFO source=cpu_windows.go:148 msg=packages count=1
+time=2026-11-30T04:12:58.752+05:30 level=INFO source=cpu_windows.go:195 msg="" package=0 cores=8 efficiency=0 threads=16
+time=2026-11-30T04:12:58.767+05:30 level=WARN source=server.go:209 msg="flash attention enabled but not supported by model"
+time=2026-11-30T04:12:58.772+05:30 level=INFO source=server.go:433 msg="starting runner" cmd="C:\\Users\\Sourbh\\AppData\\Local\\Programs\\Ollama\\ollama.exe runner --ollama-engine --model C:\\Users\\Sourbh\\models\\blobs\\sha256-797b70c4edf85907fe0a49eb85811256f65fa0f7bf52166b147fd16be2be4662 --port 60058"
+time=2026-11-30T04:12:58.779+05:30 level=INFO source=sched.go:484 msg="system memory" total="23.4 GiB" free="9.0 GiB" free_swap="3.9 GiB"
+time=2026-11-30T04:12:58.779+05:30 level=INFO source=server.go:792 msg="loading model" "model layers"=7 requested=-1
+time=2026-11-30T04:13:00.131+05:30 level=INFO source=runner.go:1450 msg="starting ollama engine"
+time=2026-11-30T04:13:00.133+05:30 level=INFO source=runner.go:1485 msg="Server listening on 127.0.0.1:60058"
+time=2026-11-30T04:13:00.134+05:30 level=INFO source=runner.go:1297 msg=load request="{Operation:fit LoraPath:[] Parallel:1 BatchSize:256 FlashAttention:Disabled KvSize:256 KvCacheType: NumThreads:8 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-11-30T04:13:00.140+05:30 level=INFO source=ggml.go:144 msg="" architecture=bert file_type=F16 name=all-MiniLM-L6-v2 description="" num_tensors=101 num_key_values=24
+load_backend: loaded CPU backend from C:\Users\Sourbh\AppData\Local\Programs\Ollama\lib\ollama\ggml-cpu-haswell.dll
+time=2026-11-30T04:13:00.164+05:30 level=INFO source=ggml.go:104 msg=system CPU.0.SSE3=1 CPU.0.SSSE3=1 CPU.0.AVX=1 CPU.0.AVX2=1 CPU.0.F16C=1 CPU.0.FMA=1 CPU.0.BMI2=1 CPU.0.LLAMAFILE=1 CPU.1.LLAMAFILE=1 compiler=cgo(clang)
+time=2026-11-30T04:13:00.169+05:30 level=INFO source=runner.go:1297 msg=load request="{Operation:alloc LoraPath:[] Parallel:1 BatchSize:256 FlashAttention:Disabled KvSize:256 KvCacheType: NumThreads:8 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=runner.go:1297 msg=load request="{Operation:commit LoraPath:[] Parallel:1 BatchSize:256 FlashAttention:Disabled KvSize:256 KvCacheType: NumThreads:8 GPULayers:[] MultiUserCache:false ProjectorPath: MainGPU:0 UseMmap:false}"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=device.go:245 msg="model weights" device=CPU size="65.5 MiB"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=device.go:267 msg="compute graph" device=CPU size="4.9 MiB"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=device.go:272 msg="total memory" size="70.3 MiB"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=sched.go:561 msg="loaded runners" count=1
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=server.go:1385 msg="waiting for llama runner to start responding"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=ggml.go:490 msg="offloading 0 repeating layers to GPU"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=ggml.go:494 msg="offloading output layer to CPU"
+time=2026-11-30T04:13:00.178+05:30 level=INFO source=ggml.go:502 msg="offloaded 0/7 layers to GPU"
+time=2026-11-30T04:13:00.179+05:30 level=INFO source=server.go:1428 msg="waiting for server to become available" status="llm server loading model"
+time=2026-11-30T04:13:00.430+05:30 level=INFO source=server.go:1432 msg="llama runner started in 1.65 seconds"
+[GIN] 2026/11/30 - 04:13:00 | 200 |    1.9109755s |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:02 | 200 |    307.1724ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:05 | 200 |    275.6607ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:07 | 200 |    307.7888ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:10 | 200 |    328.8054ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:12 | 200 |    372.2558ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:14 | 200 |    205.4467ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:25 | 200 |    214.9377ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:28 | 200 |    258.0276ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:30 | 200 |    261.4717ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:32 | 200 |    361.1726ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:35 | 200 |    341.1359ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:37 | 200 |    377.3456ms |       127.0.0.1 | POST     "/api/embed"
+[GIN] 2026/11/30 - 04:13:39 | 200 |    200.9236ms |       127.0.0.1 | POST     "/api/embed"

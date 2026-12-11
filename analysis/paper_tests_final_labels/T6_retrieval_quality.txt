@@ -1,0 +1,41 @@
+Retrieval quality (identical for all models; taken from the Base runs).
+
+Hit@1: 125/210 = 59.5%
+Hit@3: 157/210 = 74.8%
+Hit@5: 177/210 = 84.3%
+
+Accuracy split by whether the gold passage was retrieved (RAG-3):
+  Base                 gold retrieved:  59.9% (n=157)   not retrieved:  64.2% (n=53)
+  Plain SFT            gold retrieved:  59.2% (n=157)   not retrieved:  60.4% (n=53)
+  RAFT                 gold retrieved:  67.5% (n=157)   not retrieved:  66.0% (n=53)
+  CoN                  gold retrieved:  65.6% (n=157)   not retrieved:  62.3% (n=53)
+  Trust-Align          gold retrieved:  70.7% (n=157)   not retrieved:  66.0% (n=53)
+  No-labels            gold retrieved:  67.5% (n=157)   not retrieved:  67.9% (n=53)
+  Ours                 gold retrieved:  64.3% (n=157)   not retrieved:  58.5% (n=53)
+  Ours-3ep             gold retrieved:  60.5% (n=157)   not retrieved:  56.6% (n=53)
+  No-labels (seed 7)   gold retrieved:  67.5% (n=157)   not retrieved:  69.8% (n=53)
+  Ours (seed 7)        gold retrieved:  63.1% (n=157)   not retrieved:  58.5% (n=53)
+  No-labels (seed 13)  gold retrieved:  63.1% (n=157)   not retrieved:  62.3% (n=53)
+  Ours (seed 13)       gold retrieved:  66.2% (n=157)   not retrieved:  69.8% (n=53)
+  Plain SFT (seed 7)   gold retrieved:  55.4% (n=157)   not retrieved:  66.0% (n=53)
+  Plain SFT (seed 13)  gold retrieved:  60.5% (n=157)   not retrieved:  67.9% (n=53)
+  Llama Base           gold retrieved:  38.2% (n=157)   not retrieved:  35.8% (n=53)
+  Llama Plain SFT      gold retrieved:  28.7% (n=157)   not retrieved:  34.0% (n=53)
+  Llama No-labels      gold retrieved:  37.6% (n=157)   not retrieved:  45.3% (n=53)
+  Plain SFT 4ep        gold retrieved:  61.8% (n=157)   not retrieved:  52.8% (n=53)
+
+Hit@3 by chapter:
+  Ch1    80.0%
+  Ch2    40.0%
+  Ch3    73.3%
+  Ch4    80.0%
+  Ch5    33.3%
+  Ch6    53.3%
+  Ch7    80.0%
+  Ch8    93.3%
+  Ch9   100.0%
+  Ch10  100.0%
+  Ch11  100.0%
+  Ch12  100.0%
+  Ch13   26.7%
+  Ch14   86.7%

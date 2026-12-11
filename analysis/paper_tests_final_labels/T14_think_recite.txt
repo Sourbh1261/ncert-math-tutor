@@ -1,0 +1,93 @@
+T14  Thinking vs RAG vs Recite  (untrained Qwen3-1.7B, 210 questions, strict accuracy = 'correct')
+Tests: question-level paired sign-flip permutation (10,000) + bootstrap CI over questions (5,000), as in T9.
+Effects are percentage points. 'gained' = right in the first variant and wrong in the second; 'lost' = the reverse.
+Thinking runs use sampling (temp 0.6, seed 42); non-thinking baselines are greedy (temp 0). Thinking that did
+not finish counts as wrong.
+
+=== 1. Accuracy per condition (Wilson 95% CI) ===
+  Base closed (no think)        71.9%  (151/210)  [65.5, 77.5]   partial 14
+  Base RAG-3 (no think)         61.0%  (128/210)  [54.2, 67.3]   partial 10
+  Recite (no think)             67.6%  (142/210)  [61.0, 73.6]   partial 11
+  Think closed                  88.6%  (186/210)  [83.6, 92.2]   partial 11
+  Think RAG-3                   91.0%  (191/210)  [86.3, 94.1]   partial 5
+  Think + recite                82.4%  (173/210)  [76.7, 86.9]   partial 12
+  Think rag_k1 (seed 42)        85.2%  (179/210)  [79.8, 89.4]   partial 12
+  Think rag_k5 (seed 42)        86.2%  (181/210)  [80.9, 90.2]   partial 12
+  Think closed_book (seed 7)    89.0%  (187/210)  [84.1, 92.6]   partial 11
+  Think closed_book (seed 13)   91.0%  (191/210)  [86.3, 94.1]   partial 11
+
+=== 2. Paired comparisons ===
+[thinking vs no thinking, closed book]
+  Think closed             minus Base closed (no think)    +16.7  [+11.0, +22.4]  p=0.0001   gained  38  lost   3  (McNemar p=0.0000)
+[thinking vs no thinking, RAG-3]
+  Think RAG-3              minus Base RAG-3 (no think)     +30.0  [+23.8, +36.7]  p=0.0001   gained  65  lost   2  (McNemar p=0.0000)
+[RAG vs closed, no thinking (earlier result)]
+  Base RAG-3 (no think)    minus Base closed (no think)    -11.0  [-17.6,  -4.8]  p=0.0016   gained  13  lost  36  (McNemar p=0.0014)
+[RAG vs closed, thinking]
+  Think RAG-3              minus Think closed               +2.4  [ -1.4,  +6.2]  p=0.3264   gained  11  lost   6  (McNemar p=0.3323)
+[recite vs closed, no thinking]
+  Recite (no think)        minus Base closed (no think)     -4.3  [-10.0,  +1.9]  p=0.2129   gained  16  lost  25  (McNemar p=0.2110)
+[recite vs RAG-3, no thinking]
+  Recite (no think)        minus Base RAG-3 (no think)      +6.7  [ -0.5, +13.3]  p=0.0756   gained  34  lost  20  (McNemar p=0.0759)
+[thinking+recite vs thinking closed]
+  Think + recite           minus Think closed               -6.2  [-11.4,  -1.4]  p=0.0219   gained   8  lost  21  (McNemar p=0.0241)
+[thinking+recite vs thinking RAG-3]
+  Think + recite           minus Think RAG-3                -8.6  [-13.3,  -4.3]  p=0.0004   gained   3  lost  21  (McNemar p=0.0003)
+[thinking effect when recitation is supplied]
+  Think + recite           minus Recite (no think)         +14.8  [ +9.5, +20.0]  p=0.0001   gained  34  lost   3  (McNemar p=0.0000)
+[thinking+recite vs plain closed book]
+  Think + recite           minus Base closed (no think)    +10.5  [ +4.3, +16.7]  p=0.0015   gained  34  lost  12  (McNemar p=0.0016)
+
+=== 3. Success rule (fixed in advance): gain >= 3.0 points over the best baseline AND p < 0.05 ===
+Baseline for a variant = the best of the other variants that do not use that variant's new ingredient.
+  Think closed           vs best baseline 'Base closed (no think)' (71.9%): +16.7 [+11.4, +22.4] p=0.0001  -> SUCCESS   (ingredient: thinking)
+  Think RAG-3            vs best baseline 'Think closed' (88.6%): +2.4 [-1.4, +6.2] p=0.3285  -> not met   (ingredient: retrieval on top of thinking)
+  Recite (no think)      vs best baseline 'Base closed (no think)' (71.9%): -4.3 [-10.5, +1.4] p=0.2079  -> not met   (ingredient: recitation)
+  Think + recite         vs best baseline 'Think RAG-3' (91.0%): -8.6 [-12.9, -4.3] p=0.0004  -> not met   (ingredient: recitation on top of thinking (baseline includes every other variant))
+
+=== 4. Recitation audit sensitivity: questions whose recitation shares NO 2+-digit number with the question,
+      no number of the reference answer, and does not contain the reference answer (n=114 of 210) ===
+  Base closed (no think)        72.8%  (83/114)  [64.0, 80.1]
+  Base RAG-3 (no think)         64.0%  (73/114)  [54.9, 72.3]
+  Recite (no think)             70.2%  (80/114)  [61.2, 77.8]
+  Think closed                  88.6%  (101/114)  [81.5, 93.2]
+  Think + recite                84.2%  (96/114)  [76.4, 89.8]
+  [clean subset] Recite (no think)        minus Base closed (no think)     -2.6  [-10.5,  +5.3]  p=0.6668   gained   9  lost  12  (McNemar p=0.6636)
+  [clean subset] Think + recite           minus Think closed               -4.4  [-10.5,  +1.8]  p=0.2679   gained   4  lost   9  (McNemar p=0.2668)
+  Leaky recitations (n=96): recite accuracy 64.6% vs base closed 70.8% on the same questions
+
+=== 5. Thinking cost (per answer) ===
+  Think closed     output tokens mean   1560 median    821 max  6861 | time mean  25.2s median  14.3s max   109s total 1.47 h | thinking words mean   955 | thinking NOT finished 0/210 (0.0%)
+  Think RAG-3      output tokens mean   1665 median   1008 max  7168 | time mean  28.4s median  17.7s max   125s total 1.66 h | thinking words mean  1013 | thinking NOT finished 3/210 (1.4%)
+  Think + recite   output tokens mean   1603 median    861 max  7168 | time mean  27.7s median  15.7s max   129s total 1.62 h | thinking words mean   982 | thinking NOT finished 4/210 (1.9%)
+  Recite (no think) output tokens mean    220 | time mean   6.0s total 0.35 h
+  Base closed (no think) time mean 9.0s  -> thinking closed is 2.8x slower
+  Unfinished (counted wrong): 7 -> RAG-3:CH7_Q005, RAG-3:CH9_Q011, RAG-3:CH11_Q013, recite:CH8_Q011, recite:CH8_Q013, recite:CH11_Q006, recite:CH12_Q012
+
+=== 6. Where thinking helps: accuracy by chapter (Base closed -> Think closed -> Think RAG-3) ===
+  CH1   n=15   73.3 ->  93.3 -> 100.0   recite  60.0  think+recite  93.3
+  CH2   n=15  100.0 -> 100.0 -> 100.0   recite  80.0  think+recite 100.0
+  CH3   n=15  100.0 -> 100.0 -> 100.0   recite  93.3  think+recite 100.0
+  CH4   n=15   93.3 -> 100.0 -> 100.0   recite  93.3  think+recite  93.3
+  CH5   n=15   60.0 -> 100.0 -> 100.0   recite  53.3  think+recite  93.3
+  CH6   n=15   86.7 ->  86.7 ->  86.7   recite  93.3  think+recite  86.7
+  CH7   n=15   80.0 ->  93.3 ->  93.3   recite  73.3  think+recite  93.3
+  CH8   n=15   53.3 ->  80.0 ->  86.7   recite  46.7  think+recite  53.3
+  CH9   n=15   80.0 ->  93.3 ->  80.0   recite  86.7  think+recite  80.0
+  CH10  n=15   86.7 -> 100.0 -> 100.0   recite  93.3  think+recite 100.0
+  CH11  n=15   60.0 ->  86.7 ->  86.7   recite  46.7  think+recite  60.0
+  CH12  n=15   33.3 ->  46.7 ->  66.7   recite  40.0  think+recite  53.3
+  CH13  n=15   33.3 ->  60.0 ->  80.0   recite  20.0  think+recite  53.3
+  CH14  n=15   66.7 -> 100.0 ->  93.3   recite  66.7  think+recite  93.3
+
+=== 7. Extras: seed noise (thinking closed book) and retrieval depth under thinking ===
+  Thinking closed book, seeds Think closed, Think closed_book (seed 7), Think closed_book (seed 13): 88.6, 89.0, 91.0  mean 89.5  sd 1.3
+  [seed noise] Think closed_book (seed 7) minus Think closed               +0.5  [ -3.3,  +4.3]  p=1.0000   gained   9  lost   8  (McNemar p=1.0000)
+  [seed noise] Think closed_book (seed 13) minus Think closed               +2.4  [ -1.4,  +6.2]  p=0.3380   gained  11  lost   6  (McNemar p=0.3323)
+  Think rag_k1 (seed 42)   minus Think closed               -3.3  [ -7.6,  +1.0]  p=0.1916   gained   7  lost  14  (McNemar p=0.1892)
+  Think RAG-3              minus Think closed               +2.4  [ -1.4,  +6.2]  p=0.3250   gained  11  lost   6  (McNemar p=0.3323)
+  Think rag_k5 (seed 42)   minus Think closed               -2.4  [ -7.1,  +1.9]  p=0.4117   gained   9  lost  14  (McNemar p=0.4049)
+  success rule for Think rag_k1 (seed 42) vs Think closed: -3.3 p=0.1856 -> not met
+  success rule for Think rag_k5 (seed 42) vs Think closed: -2.4 p=0.3992 -> not met
+  Think rag_k1 (seed 42): thinking not finished 2/210
+  Think rag_k5 (seed 42): thinking not finished 3/210

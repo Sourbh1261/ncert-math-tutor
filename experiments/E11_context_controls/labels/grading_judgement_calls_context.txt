@@ -1,0 +1,2 @@
+CH3_Q009 'consistent and coincident' labelled i (judgement call, no exact precedent); CH13_Q012 mode 1847.85 vs 1847.83 labelled c (arithmetic slip, relative error 1e-5)
+CH7_Q002 '39 cm' (km expected) labelled c by value precedent; CH6_Q015 #326 'hypotenuses and one leg equal' labelled i (says equal not proportional)

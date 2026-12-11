@@ -1,0 +1,184 @@
+0 C10_MATH_CH10_Q003 | REF: D (sqrt(119) cm) | ANS: d) √119 cm | S: c
+1 C10_MATH_CH10_Q006 | REF: A | ANS: final answer: (d) 80° | S: i
+2 C10_MATH_CH10_Q006 | REF: A | ANS: the correct answer is not among the given options. | S: 
+3 C10_MATH_CH10_Q010 | REF: 8 cm | ANS: final answer: $ 5\sqrt{2} $ | S: i
+4 C10_MATH_CH10_Q012 | REF: Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = 90 degree | ANS: ∠ aob = 90°. | S: c
+5 C10_MATH_CH10_Q012 | REF: Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = 90 degree | ANS: ∠aob = 90°. | S: c
+6 C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: ab + ac = 14 cm | S: i
+7 C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: the lengths of ab and ac cannot be determined from the given information. | S: 
+8 C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: the problem is underspecified. | S: 
+9 C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: final answer: $\frac{809}{56}$ | S: 
+10 C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: final answer: $\frac{847}{88}$ | S: c
+11 C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: final answer: the area of a quadrant of a circle whose circumference is 22 cm is $ \frac{77}{8} $ cm². | S: 
+12 C10_MATH_CH11_Q003 | REF: 154/3 cm^2 | ANS: the area swept by the minute hand in 5 minutes is $ \frac{1}{12} \times \pi \times 14^2 $ cm². | S: c
+13 C10_MATH_CH11_Q003 | REF: 154/3 cm^2 | ANS: the area swept by the minute hand in 5 minutes is $ \frac{1}{2} \times 14^2 \times \frac{\pi \times 30}{360} $ | S: 
+14 C10_MATH_CH11_Q004 | REF: (i) 28.5 cm^2; (ii) 235.5 cm^2. | ANS: (i) the area of the minor segment is 46.1 cm² and (ii) the area of the major sector is 46.1 cm². | S: 
+15 C10_MATH_CH11_Q004 | REF: (i) 28.5 cm^2; (ii) 235.5 cm^2. | ANS: the area of the minor segment is 78.5 cm² and the area of the major sector is 314 cm². | S: 
+16 C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: final answer: 73.5π - (441√3)/4 cm² | S: p
+17 C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: 14.2875 and 692.2125 | S: i
+18 C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: 194.625, 511.875 | S: 
+19 C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: the area of the minor segment is 14.85 cm² and the area of the major segment is 691.65 cm². | S: 
+20 C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: final answer: 127.14 | S: 
+21 C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: final answer: 150.72 cm² | S: 
+22 C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: final answer: 272.16 cm² | S: 
+23 C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: 235.5 | S: 
+24 C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: final answer: the area between the two consecutive ribs of the umbrella is $ \pi \times (45^2 - 22.5^2) $ cm². | S: i
+25 C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: final answer: the area between the two consecutive ribs of the umbrella is $ \pi \times (45^2 - 22.5^2) $ square centimeters. | S: i
+26 C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: the area between the two consecutive ribs of the umbrella is $ \frac{1}{8} \times \pi \times (45)^2 $ | S: 
+27 C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: $ \frac{14375\pi}{72} $ | S: i
+28 C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: $\frac{115}{360} \times \pi \times 25^2$ | S: i
+29 C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: $\frac{14375\pi}{36}$ | S: c
+30 C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: final answer: 187.25 | S: 
+31 C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: final answer: 189.34 | S: 
+32 C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: final answer: 349.86 | S: 
+33 C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: final answer: 6 × (60/360 × π × 28²) × 0.35 = 6 × (π × 28² × 0.35) = 6 × (π × 784 × 0.35) = 6 × (2744 × 0.35) = 6 × 960.4 = 5762.4 | S: 
+34 C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: final answer: 862.176 | S: 
+35 C10_MATH_CH11_Q015 | REF: (theta/360) * pi * r^2. | ANS: $ \frac{1}{2} \times r \times \theta \times \pi $ | S: i
+36 C10_MATH_CH11_Q015 | REF: (theta/360) * pi * r^2. | ANS: $\frac{1}{2} r^2 \theta \times \frac{\pi}{180}$ | S: 
+37 C10_MATH_CH12_Q002 | REF: 572 cm^2 | ANS: final answer: 308 | S: i
+38 C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: final answer: 214.35 | S: 
+39 C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: final answer: the total surface area of the toy is $ 25.12 \, \text{cm}^2 $. | S: 
+40 C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: the total surface area of the toy is 35.34 cm². | S: 
+41 C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter the hemisphere can have is 7 cm. | S: p
+42 C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the surface area of the solid is approximately 308.08 cm². | S: 
+43 C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: 163.86 | S: 
+44 C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: 163.86 cm² | S: 
+45 C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: 294 - 17.5π | S: 
+46 C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: $70\pi$ | S: c
+47 C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: $95\pi$ | S: i
+48 C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: 250 + 180 = 430 (mm²) | S: 
+49 C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas used for making the tent is $ 2\pi r h + \pi r l $, where $ r = 2 $ m and $ l = 2.8 $ m. | S: i
+50 C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: final answer: 111.1 | S: 
+51 C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: final answer: 40.92 | S: 
+52 C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: 358.28 | S: i
+53 C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: 458.2857 | S: 
+54 C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: 66 cm² | S: i
+55 C10_MATH_CH12_Q011 | REF: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*pi*r^2*(2*h | ANS: final answer: $ 36\pi $ | S: 
+56 C10_MATH_CH12_Q011 | REF: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*pi*r^2*(2*h | ANS: final answer: volume of air contained in the model is $ 30\pi $ cm³. | S: i
+57 C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: 45 * (volume of one gulab jamun) * 0.3 | S: 
+58 C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: the amount of syrup in 45 gulab jamuns is approximately 569.745 cm³. | S: 
+59 C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: the volume of syrup in 45 gulab jamuns is approximately $ 181.692 \pi $ cm³. | S: 
+60 C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: $\frac{7853}{15}$ | S: c
+61 C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: 525 - 14.666... = 510.333... final answer: 510.33 | S: 
+62 C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: final answer: 525 - (4 × $\frac{1}{3}$ × $\frac{22}{7}$ × 0.5² × 1.4) | S: c
+63 C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: NOFINAL::4 \times 31680 = 100, 3.14 \times 31680 = 100, 3.14 \times 31680 = 100, 3.14 \times 31680 = 100, 3.14 \times 31680 = 100, 3.14 \times 31680 = 100, 3.14 | S: i
+64 C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: final answer: 10482.88 g | S: 
+65 C10_MATH_CH13_Q002 | REF: Rs. 545.20. | ANS: final answer: 3.2 | S: 
+66 C10_MATH_CH13_Q003 | REF: f = 20 | ANS: final answer: $ f = 130 $ | S: 
+67 C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: 72.61 | S: 
+68 C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: 76.23 | S: 
+69 C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: the mean heartbeats per minute for these women is 73. | S: 
+70 C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: 12 | S: 
+71 C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: 191 | S: i
+72 C10_MATH_CH13_Q007 | REF: 0.099 ppm | ANS: final answer: the mean concentration of so₂ in the air is 0.102 ppm. | S: i
+73 C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in the hospital | ANS: the mode is 35-45 years and the mean is 40. the mode represents the most common age group of patients, while the mean provides an average age that takes into ac | S: 
+74 C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in the hospital | ANS: the mode is 35-45 years and the mean is approximately 22.07 years. | S: 
+75 C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in the hospital | ANS: the mode is 35-45 years and the mean is approximately 23.7. | S: 
+76 C10_MATH_CH13_Q011 | REF: 65.625 hours. | ANS: the modal lifetime cannot be determined from the given data. | S: 
+77 C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: modal monthly expenditure is 1500 - 2000 rs. | S: i
+78 C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: the modal monthly expenditure of the families is 1500 - 2000. | S: i
+79 C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: the modal monthly expenditure of the families is rs. 1500 - 2000. | S: i
+80 C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6 and on an  | ANS: final answer: the mode is 20 - 25 and the mean is approximately 26.36. | S: 
+81 C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6 and on an  | ANS: final answer: the mode of the data is 30 - 35 and the mean is approximately 26.36. the mode indicates the most common teacher-student ratio, while the mean give | S: i
+82 C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6 and on an  | ANS: final answer: the mode of the data is approximately 25.42 and the mean is approximately 26.36. the mode indicates the most common teacher-student ratio, while t | S: 
+83 C10_MATH_CH14_Q001 | REF: (i) 1; (ii) 0, impossible event; (iii) 1, sure/certain event; (iv) 1; (v) 0 <= P(E) <= 1. | ANS: 1, 0, sure event, impossible event, 1 | S: c
+84 C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: the fairness of tossing a coin lies in the equal probability of getting a head or a tail, which ensures that neither outcome is favored. | S: 
+85 C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: the probability of getting a head or a tail is equal, making it a fair way to decide. | S: 
+86 C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: tossing a coin is fair because each outcome (head or tail) has an equal probability of 1/2, ensuring a fair decision for the teams. | S: c
+87 C10_MATH_CH14_Q004 | REF: B (-1.5) | ANS: final answer: -1.5 is not a valid probability. | S: c
+88 C10_MATH_CH14_Q008 | REF: (i) 3/8; (ii) 5/8. | ANS: $\frac{3}{8}, \frac{5}{8}$ | S: c
+89 C10_MATH_CH14_Q008 | REF: (i) 3/8; (ii) 5/8. | ANS: final answer: $ \frac{3}{8} $ and $ \frac{5}{8} $ | S: c
+90 C10_MATH_CH14_Q010 | REF: (i) 5/9; (ii) 17/18. | ANS: $ \frac{17}{18} $ | S: p
+91 C10_MATH_CH14_Q010 | REF: (i) 5/9; (ii) 17/18. | ANS: final answer: $ \frac{5}{9} $ | S: p
+92 C10_MATH_CH14_Q013 | REF: (i) 1/2; (ii) 1/2; (iii) 1/2. | ANS: $ \frac{1}{2} $. | S: c
+93 C10_MATH_CH14_Q014 | REF: (i) 1/26; (ii) 3/13; (iii) 3/26; (iv) 1/52; (v) 1/4; (vi) 1/52. | ANS: the probability of getting a king of red colour is $\frac{2}{52}$, the probability of getting a face card is $\frac{12}{52}$, the probability of getting a red f | S: c
+94 C10_MATH_CH14_Q015 | REF: (i) 1/5; (ii) (a) 1/4; (b) 0. | ANS: (i) $\frac{1}{5}$, (ii) (a) $\frac{1}{4}$, (b) 0 | S: c
+95 C10_MATH_CH1_Q005 | REF: 17 * 19 * 23 | ANS: 7429 is a prime number and cannot be expressed as a product of smaller prime factors. | S: i
+96 C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: final answer: lcm is 182, hcf is 13, and $ \text{lcm} \times \text{hcf} = \text{product of the two numbers} $. | S: c
+97 C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: hcf (26, 91) × lcm (26, 91) = 26 × 91 | S: p
+98 C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: hcf(510, 92) = 2, lcm(510, 92) = 2² × 3 × 5 × 17 × 23, and hcf × lcm = 510 × 92. | S: c
+99 C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: final answer: lcm = 3024, hcf = 6, lcm × hcf = 18144, which equals the product of the two numbers. | S: c
+100 C10_MATH_CH1_Q011 | REF: LCM = 1800; HCF = 1 | ANS: final answer: hcf = 1, lcm = $2^3 \times 3^2 \times 5^2$ | S: 
+101 C10_MATH_CH1_Q012 | REF: 22338 | ANS: NOFINAL::200, 306 \times 657 = 200, 306 \times 657 = 200, 306 \times 657 = 200, 306 \times 657 = 200, 306 \times 657 = 200, 306 \times 657 = 200, 306 \times 657 | S: i
+102 C10_MATH_CH1_Q012 | REF: 22338 | ANS: lcm(306, 657) = 22526. | S: 
+103 C10_MATH_CH2_Q002 | REF: They are the x-coordinates of the points where the graph y = ax^2 + bx + c intersects the  | ANS: the zeroes of a quadratic polynomial ax² + bx + c represent the x-coordinates of the points where the graph of the polynomial intersects the x-axis. | S: 
+104 C10_MATH_CH2_Q003 | REF: At most n zeroes. | ANS: the maximum number of zeroes a polynomial of degree n can have is n. | S: 
+105 C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes of $ x^2 - 2x - 8 $ are $ 4 $ and $ -2 $, and the relationship between the zeroes and the coefficients is verified as follows: sum of zeroes = 2, pro | S: c
+106 C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes of $ x^2 - 2x - 8 $ are $ 4 $ and $ -2 $, and the relationship between the zeroes and the coefficients is verified as follows: sum of zeroes is $ 2 $ | S: c
+107 C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes of $ x^2 - 2x - 8 $ are 4 and -2, and the relationship between the zeroes and the coefficients is verified as follows: sum of zeroes = 2 and product  | S: c
+108 C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: final answer: the zero of the polynomial $ 4s^2 - 4s + 1 $ is $ s = \frac{1}{2} $. | S: c
+109 C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes of $4s^2 - 4s + 1$ are both $\frac{1}{2}$, and the sum of the zeroes is $1$, the product of the zeroes is $\frac{1}{4}$. | S: c
+110 C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: final answer: the zeroes of $ 6x^2 - 7x - 3 $ are $ -\frac{1}{3} $ and $ \frac{3}{2} $. the sum of the zeroes is $ \frac{7}{6} $ and the product of the zeroes i | S: c
+111 C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: final answer: the zeroes of $ 6x^2 - 7x - 3 $ are $ \frac{3}{2} $ and $ -\frac{1}{3} $, and the relationship between the zeroes and the coefficients is verified | S: c
+112 C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: final answer: the zeroes of $6x^2 - 7x - 3$ are $\frac{3}{2}$ and $-\frac{1}{3}$, and the relationship between the zeroes and the coefficients is verified. | S: c
+113 C10_MATH_CH2_Q007 | REF: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a. | ANS: the zeroes are $ 0 $ and $ -2 $, and the relationship between the zeroes and the coefficients is verified. | S: c
+114 C10_MATH_CH2_Q007 | REF: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a. | ANS: the zeroes are $ 0 $ and $ -2 $, and the relationship is verified. | S: c
+115 C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of $ t^2 - 15 $ are $ \sqrt{15} $ and $ -\sqrt{15} $, and the sum of the zeroes is 0, while the product of the zeroes is $ -15 $. | S: c
+116 C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of $ t^2 - 15 $ are $ t = \sqrt{15} $ and $ t = -\sqrt{15} $. the sum of the zeroes is $ 0 $, and the product of the zeroes is $ -15 $. this matches  | S: c
+117 C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: final answer: the sum of the zeroes is $ \frac{1}{3} $ and the product of the zeroes is $ -\frac{4}{3} $. | S: i
+118 C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: final answer: the zeroes of $ 3x^2 - x - 4 $ are $ \frac{4}{3} $ and $ -1 $, and the relationship between the zeroes and the coefficients is verified as stated. | S: c
+119 C10_MATH_CH2_Q010 | REF: 4x^2 - x - 4 | ANS: final answer: $ x^2 + \frac{1}{4}x - 1 $ | S: c
+120 C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: final answer: 2x + 3y - 10 = 0 | S: i
+121 C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: the lines $ 2x + 3y - 8 = 0 $ and $ 2x + 3y - 10 = 0 $ form an intersecting pair. | S: i
+122 C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: the lines 2x + 3y - 8 = 0 and 2x - 3y - 6 = 0 intersect. | S: 
+123 C10_MATH_CH4_Q003 | REF: No | ANS: the equation (x - 2)(x + 1) = (x - 1)(x + 3) is not a quadratic equation. | S: c
+124 C10_MATH_CH4_Q012 | REF: 3/2 and -2 | ANS: final answer: the roots of $2x^2 + x - 6 = 0$ are $x = -\frac{3}{2}$ and $x = 2$. | S: 
+125 C10_MATH_CH4_Q012 | REF: 3/2 and -2 | ANS: final answer: the roots of the equation are $x = \frac{3}{2}$ and $x = -2$. | S: c
+126 C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation $ 2x^2 - x + \frac{1}{8} = 0 $ cannot be solved by factorisation. | S: i
+127 C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation $ 2x^2 - x + \frac{1}{8} = 0 $ does not factor neatly with integer coefficients, so the roots cannot be found by factorisation. | S: i
+128 C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation $ 2x^2 - x + \frac{1}{8} = 0 $ does not factor neatly, and the factorisation method is not applicable here. | S: i
+129 C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1/2; (v) -1 | ANS: -1.25, -1.5, -1.75, -2 | S: p
+130 C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1/2; (v) -1 | ANS: the first four terms of the ap are 10, 20, 30, 40 for (i), -2, -2, -2, -2 for (ii), 4, 1, -2, -5 for (iii), -1, 0, 1/2, 1 for (iv), and -1.25, -1.5, -1.75, -2 f | S: p
+131 C10_MATH_CH5_Q004 | REF: (i) C; (ii) B. | ANS: c) -77 | S: p
+132 C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: -22, 38, -82, -142, -22, -22 | S: 
+133 C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: the missing terms are 26, 14, 2, -10. | S: 
+134 C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: $\frac{187}{30}$ | S: 
+135 C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: (i) the sum of the ap is 185. (ii) the sum of the ap is 216. (iii) the sum of the ap is 5050. (iv) the sum of the ap is 138. | S: 
+136 C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: (i) the sum of the ap is 185. (ii) the sum of the ap is 234. (iii) the sum of the ap is 5030. (iv) the sum of the ap is 115. | S: 
+137 C10_MATH_CH6_Q007 | REF: Two figures are similar if they have the same shape, though not necessarily the same size. | ANS: figures are similar if they have the same shape but not necessarily the same size, and their corresponding angles are equal, and their corresponding sides are i | S: 
+138 C10_MATH_CH6_Q007 | REF: Two figures are similar if they have the same shape, though not necessarily the same size. | ANS: figures are similar if they have the same shape but not necessarily the same size, meaning their corresponding angles are equal and their corresponding sides ar | S: 
+139 C10_MATH_CH6_Q008 | REF: Their corresponding angles are equal and their corresponding sides are in the same ratio. | ANS: the two conditions are (i) corresponding angles are equal and (ii) corresponding sides are proportional. | S: 
+140 C10_MATH_CH6_Q008 | REF: Their corresponding angles are equal and their corresponding sides are in the same ratio. | ANS: the two conditions are corresponding angles are equal and corresponding sides are proportional. | S: 
+141 C10_MATH_CH6_Q009 | REF: If the corresponding angles of two triangles are equal, the triangles are similar (AAA). | ANS: if two angles of one triangle are respectively equal to two angles of another triangle, then the two triangles are similar. | S: 
+142 C10_MATH_CH6_Q009 | REF: If the corresponding angles of two triangles are equal, the triangles are similar (AAA). | ANS: the aaa similarity criterion states that if two angles of one triangle are respectively equal to two angles of another triangle, then the two triangles are simi | S: 
+143 C10_MATH_CH6_Q012 | REF: If one angle of a triangle equals one angle of another triangle and the sides including th | ANS: the sas similarity criterion states that if one angle of a triangle is equal to one angle of another triangle and the sides including these angles are in the sa | S: 
+144 C10_MATH_CH6_Q013 | REF: AD/DB = AE/EC (the two sides are divided in the same ratio). | ANS: the ratio property is that if a line divides any two sides of a triangle in the same ratio, then the line is parallel to the third side. | S: 
+145 C10_MATH_CH7_Q002 | REF: 39; 39 km | ANS: final answer: 39 | S: c
+146 C10_MATH_CH7_Q003 | REF: No | ANS: the points (1, 5), (2, 3) and (-2, -11) are not collinear. | S: c
+147 C10_MATH_CH7_Q004 | REF: Yes | ANS: the triangle with vertices (5, -2), (6, 4), and (7, -2) is isosceles. | S: c
+148 C10_MATH_CH7_Q007 | REF: - 9, 3 | ANS: final answer: $ y = 3 $ and $ y = -9 $ | S: c
+149 C10_MATH_CH7_Q007 | REF: - 9, 3 | ANS: y = 3 or y = -6 | S: 
+150 C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = -4. | ANS: final answer: $ x = \pm 4 $, $ pr = \sqrt{82} $, $ qr = \sqrt{41} $ | S: p
+151 C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = -4. | ANS: final answer: $ x = \pm 4 $, $ qr = \sqrt{41} $, $ pr = \sqrt{17} $ or $ \sqrt{97} $ | S: 
+152 C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = -4. | ANS: the values of x are 6 and -6, and the distances qr and pr are $\sqrt{61}$ and $\sqrt{82}$ respectively. | S: 
+153 C10_MATH_CH7_Q010 | REF: (1, 3). | ANS: final answer: the coordinates are (1, 3). | S: c
+154 C10_MATH_CH7_Q011 | REF: (2, -5/3) and (0, -7/3). | ANS: (2, -1), (-1, -2) | S: i
+155 C10_MATH_CH7_Q011 | REF: (2, -5/3) and (0, -7/3). | ANS: the coordinates of the points of trisection are $ \left(2, \frac{-5}{3}\right) $ and $ \left(0, \frac{-7}{3}\right) $. | S: c
+156 C10_MATH_CH7_Q011 | REF: (2, -5/3) and (0, -7/3). | ANS: the coordinates of the points of trisection are $\left(2, \frac{-5}{3}\right)$ and $\left(0, \frac{-7}{3}\right)$. | S: c
+157 C10_MATH_CH8_Q001 | REF: (i) sin A = 7/25, cos A = 24/25; (ii) sin C = 24/25, cos C = 7/25. | ANS: (i) sin a = 7/25 and cos a = 24/25; (ii) sin c = 24/25 and cos c = 7/25. | S: c
+158 C10_MATH_CH8_Q002 | REF: 0 | ANS: final answer: $ \tan p - \cot r = 0 $ | S: c
+159 C10_MATH_CH8_Q004 | REF: sin A = 15/17; sec A = 17/8. | ANS: final answer: sin a = 15/17 and sec a = 17/8. | S: c
+160 C10_MATH_CH8_Q004 | REF: sin A = 15/17; sec A = 17/8. | ANS: final answer: sin a = 8/17, sec a = 17/15 | S: c
+161 C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cosec(theta)  | ANS: final answer: sin(theta) = 5/13, cos(theta) = 12/13, tan(theta) = 5/12, cot(theta) = 12/5, cosec(theta) = 13/5. | S: c
+162 C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cosec(theta)  | ANS: final answer: sin(theta) = 5/13, cos(theta) = 12/13, tan(theta) = 5/12, cot(theta) = 12/5, sec(theta) = 13/12, cosec(theta) = 13/5. | S: c
+163 C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cosec(theta)  | ANS: final answer: sin(theta) = 5/13, cos(theta) = 12/13, tan(theta) = 5/12, cot(theta) = 12/5, sec(theta) = 13/12, csc(theta) = 13/5 | S: c
+164 C10_MATH_CH8_Q008 | REF: Yes. | ANS: lhs = rhs. | S: 
+165 C10_MATH_CH8_Q009 | REF: (i) 1; (ii) 0. | ANS: (i) sin a cos c + cos a sin c = 1/3; (ii) cos a cos c - sin a sin c = 1/3 | S: i
+166 C10_MATH_CH8_Q009 | REF: (i) 1; (ii) 0. | ANS: final answer: $ \sin a \cos c + \cos a \sin c = \frac{3}{5} $ and $ \cos a \cos c - \sin a \sin c = 0 $. | S: p
+167 C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12. | ANS: (i) 1, (ii) 2, (iii) √2(4 - √3)/13, (iv) (-1 + 3√3)/26, (v) 79/2 | S: 
+168 C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12. | ANS: (i) 1, (ii) 2, (iii) √2(4 - √3)/13, (iv) -√3(2√3 - 1)/11, (v) 30.5 | S: 
+169 C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12. | ANS: (i) 1, (ii) 2, (iii) √6 / [2(1 + 2√3)], (iv) -√3(2 - 3√3)/23, (v) 17/3 | S: 
+170 C10_MATH_CH8_Q012 | REF: (i) A; (ii) D; (iii) A; (iv) C. | ANS: $ \sin 60^\circ $. | S: i
+171 C10_MATH_CH8_Q012 | REF: (i) A; (ii) D; (iii) A; (iv) C. | ANS: (b) sin 60° | S: i
+172 C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 26.57 degrees (arctan(1/2) = 26.565 degrees). | ANS: a and b are such that $\tan(a + b) = 3$ and $\tan(a - b) = \frac{1}{3}$, with $a + b = \arctan(3)$ and $a - b = \arctan\left(\frac{1}{3}\right)$. | S: 
+173 C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 26.57 degrees (arctan(1/2) = 26.565 degrees). | ANS: final answer: $a = \arctan\left(\frac{1}{2}\right)$, $b = 45^\circ$ | S: c
+174 C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: final answer: $\sin a = \frac{1}{\sqrt{\cot^2 a + 1}}$, $\sec a = \frac{\sqrt{\cot^2 a + 1}}{\cot a}$, $\tan a = \frac{1}{\cot a}$ | S: i
+175 C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: final answer: $\sin a = \frac{\cot a}{\sqrt{\cot^2 a + 1}}, \sec a = \sqrt{\cot^2 a + 1}, \tan a = \frac{1}{\cot a}$ | S: i
+176 C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: final answer: sin a = 1 / cot a, sec a = cot a / sin a, tan a = 1 / cot a | S: i
+177 C10_MATH_CH9_Q002 | REF: 8*sqrt(3) m | ANS: final answer: $ \frac{16\sqrt{3}}{3} $ | S: i
+178 C10_MATH_CH9_Q002 | REF: 8*sqrt(3) m | ANS: final answer: $ \frac{8\sqrt{3}}{3} $ | S: i
+179 C10_MATH_CH9_Q012 | REF: 7*(sqrt(3) + 1) m | ANS: final answer: $7\sqrt{3} - 7$ | S: c
+180 C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: final answer: the distance travelled by the balloon during the interval is approximately 100.02 meters. | S: 
+181 C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: final answer: the distance travelled by the balloon during the interval is approximately 100.23 meters. | S: 
+182 C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: final answer: 18 | S: 
+183 C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: final answer: the time taken by the car to reach the foot of the tower from this point is $ \frac{2}{3} $ seconds. | S: i

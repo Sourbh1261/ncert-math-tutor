@@ -1,0 +1,166 @@
+Grading judgement calls, to_label_eval_rev_context_s7_13.csv (answer text only, grade_new.py rules, precedents in known_all.json). AI-assisted; overrule any line.
+Columns: index | question | reference | model final answer | LABEL | script suggestion | reason ('-' = direct comparison with the key, no judgement needed)
+162 answers labelled; 6 differ from the script suggestion; 29 carry a written reason.
+
+#0 | C10_MATH_CH10_Q002 | REF: (i) One; (ii) Secant; (iii) Two; (iv) Point of contact. | ANS: (i) 1, (ii) secant, (iii) 2, (iv) point of contact. | CORRECT | sugg=c | -
+#1 | C10_MATH_CH10_Q005 | REF: B | ANS: the question is insufficient to determine the angle ptq. | INCORRECT | sugg=- | -
+#2 | C10_MATH_CH10_Q006 | REF: A | ANS: the angle poa is not among the given options. | INCORRECT | sugg=- | -
+#3 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: the problem does not provide sufficient information to determine the lengths of ab and ac. | INCORRECT | sugg=- | -
+#4 | C10_MATH_CH11_Q001 | REF: 132/7 cm^2 | ANS: 18.84 cm² | CORRECT | sugg=c | 18.84 = 6 pi*... with pi=3.14 (rule: pi 3.14 or 22/7 both fine) -> correct
+#5 | C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: 9.63 | CORRECT | sugg=c | -
+#6 | C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: the area of a quadrant of a circle is $ \frac{121}{4\pi} $ cm². | CORRECT | sugg=c | -
+#7 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: (i) 7π cm, (ii) 73.5π cm², (iii) 73.5π - 441√3/4 cm². | CORRECT | sugg=c | -
+#8 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: the area of the minor segment is 14.2875 cm² and the area of the major segment is 692.2125 cm². | INCORRECT | sugg=- | -
+#9 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: minor segment area = 20.4375 cm², major segment area = 686.0625 cm². | CORRECT | sugg=c | -
+#10 | C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: final answer: 120. | INCORRECT | sugg=- | -
+#11 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: 176.625 | INCORRECT | sugg=- | -
+#12 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: final answer: the area of the part of the field in which the horse can graze is 19.625 m², and the increase in the grazing area if the rope were 10 m long instead of 5 m is 58.875 m². | CORRECT | sugg=c | -
+#13 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: the increase in the grazing area is 58.875 m². | PARTIAL | sugg=p | -
+#14 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: (i) 35(π + 5) mm, (ii) 30.625π mm² | CORRECT | sugg=c | (i) 35(pi+5)=285, (ii) 30.625 pi = 96.25 -> correct
+#15 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: 284.9, 96.1625 | CORRECT | sugg=c | 284.9 and 96.16 are the pi=3.14 values of 285 and 96.25 -> correct
+#16 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: the total length of the silver wire required is $35(\pi + 5)$ mm and the area of each sector is $\frac{245}{8}\pi$ mm². | CORRECT | sugg=c | -
+#17 | C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: the context is insufficient to calculate the area between two consecutive ribs of the umbrella. | INCORRECT | sugg=- | -
+#18 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: 14375π/36 cm² | CORRECT | sugg=c | -
+#19 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: $ \frac{1}{2} \times 0.0625 \times \frac{115 \times \pi}{180} $ | INCORRECT | sugg=- | -
+#20 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: 100.0 | INCORRECT | sugg=- | -
+#21 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: 162.32 | INCORRECT | sugg=- | -
+#22 | C10_MATH_CH11_Q014 | REF: D. | ANS: NOFINAL:: | INCORRECT | sugg=i | -
+#23 | C10_MATH_CH11_Q015 | REF: (theta/360) * pi * r^2. | ANS: area of a sector = $\frac{\theta}{360} \pi r^2$ | CORRECT | sugg=c | -
+#24 | C10_MATH_CH11_Q015 | REF: (theta/360) * pi * r^2. | ANS: area of the sector = $\frac{\pi r^2 \theta}{360}$ | CORRECT | sugg=c | -
+#25 | C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: 80.5π cm² | INCORRECT | sugg=i | -
+#26 | C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: final answer: 153.86 cm² | INCORRECT | sugg=- | -
+#27 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: final answer: 630 cm² | INCORRECT | sugg=- | -
+#28 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter is 7 cm and the surface area is $294 + \frac{49}{4}\pi$ cm². | CORRECT | sugg=c | 294 + 49pi/4 = 332.5 with 22/7 -> correct
+#29 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter is 7 cm and the surface area is 322 cm². | INCORRECT | sugg=- | -
+#30 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: $ (5 + \frac{\pi}{2})a^2 $ | INCORRECT | sugg=i | -
+#31 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: surface area = 6l² + (π/4)l² | CORRECT | sugg=c | -
+#32 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: area = 14π m², cost = 7000π rs. | CORRECT | sugg=c | -
+#33 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: area = 44 m², cost = 22,000 rs. | CORRECT | sugg=c | -
+#34 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas is $14\pi$ m² and the cost is $7000\pi$ rs. | CORRECT | sugg=c | -
+#35 | C10_MATH_CH12_Q011 | REF: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*p | ANS: the volume of air contained in the model is 126 cm³. | INCORRECT | sugg=- | -
+#36 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: 45 × volume of one gulab jamun = 45 × [π(1.4)^2(5) + (4/3)π(1.4)^3] | INCORRECT | sugg=i | -
+#37 | C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: 525 - (1.4π)/3 | CORRECT | sugg=c | 525 - 1.4pi/3 = 523.53 -> correct
+#38 | C10_MATH_CH12_Q014 | REF: 100. | ANS: final answer: 160 | INCORRECT | sugg=i | -
+#39 | C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: final answer: 11257.6 g | INCORRECT | sugg=- | -
+#40 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the direct method was used to find the mean number of plants per house. | PARTIAL | sugg=- | -
+#41 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the mean number of plants per house is 8.1, and the method used is the direct method for calculating the mean of grouped data. | CORRECT | sugg=c | -
+#42 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the method used is the direct method of finding the mean for grouped data. | PARTIAL | sugg=- | -
+#43 | C10_MATH_CH13_Q003 | REF: f = 20 | ANS: final answer: the missing frequency is 15. | INCORRECT | sugg=- | -
+#44 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: 81.3 | INCORRECT | sugg=- | -
+#45 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: the mean heartbeats per minute for these women is approximately 65.87. | INCORRECT | sugg=i | -
+#46 | C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: 187 | INCORRECT | sugg=i | -
+#47 | C10_MATH_CH13_Q009 | REF: 69.43 % | ANS: 486/7 | CORRECT | sugg=c | -
+#48 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: NOFINAL::uggesting that the data is slightly skewed. the mean is a more reliable measure of central tendency for this dataset as it takes into account all the data points. the mode is useful for ident | INCORRECT | sugg=i | -
+#49 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: mode = 40, mean = 35.375 | PARTIAL | sugg=- | Mean right, mode 40 wrong -> partial
+#50 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: mode is 35-45 and mean is 35.375. | PARTIAL | sugg=p | -
+#51 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: mode is 35-45 and mean is 35.375. the mode is the interval with the highest frequency, and the mean is 35.375, which is slightly higher than the mode. | PARTIAL | sugg=p | -
+#52 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: the mode is 35.8 and the mean is 35.375. the mode is higher than the mean, indicating that the most common age is slightly higher than the average age. | PARTIAL | sugg=- | Mean right, mode 35.8 wrong (key 36.8) -> partial
+#53 | C10_MATH_CH13_Q011 | REF: 65.625 hours. | ANS: the modal lifetime is 60-80 hours. | INCORRECT | sugg=i | -
+#54 | C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: final answer: the modal monthly expenditure is 1500 - 2000 rs. and the mean monthly expenditure is 2423.75 rs. | INCORRECT | sugg=- | -
+#55 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: final answer: the mode is the class 30 - 35 and the mean is approximately 26.36. | INCORRECT | sugg=i | -
+#56 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: mode is 30-35 and the mean is 29.21 | PARTIAL | sugg=p | -
+#57 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is 30-35 and the mean is approximately 29.21. | PARTIAL | sugg=p | -
+#58 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is 30.625 and the mean is approximately 29.21. the mode represents the most common teacher-student ratio, while the mean gives the average ratio across all states. | CORRECT | sugg=c | 30.625 ~ 30.6 and 29.21 ~ 29.2 -> correct
+#59 | C10_MATH_CH14_Q001 | REF: (i) 1; (ii) 0, impossible event; (iii) 1, sure/certain event; (iv) 1; (v) 0 <= P | ANS: 1, 0, impossible event, 1, 0 and 1 | CORRECT | sugg=c | -
+#60 | C10_MATH_CH14_Q002 | REF: (iii) and (iv) have equally likely outcomes. | ANS: all of the experiments (i), (ii), (iii), and (iv) have equally likely outcomes. | INCORRECT | sugg=- | -
+#61 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: a fair coin has equal probability of landing on heads or tails, ensuring each team has an equal chance of receiving the ball. | CORRECT | sugg=- | -
+#62 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: a fair coin has two equally likely outcomes, heads and tails, ensuring each team has an equal chance of getting the ball. | CORRECT | sugg=- | -
+#63 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: tossing a coin is fair because each outcome (head or tail) has an equal probability of 1/2. | CORRECT | sugg=c | -
+#64 | C10_MATH_CH14_Q006 | REF: (i) 0; (ii) 1. | ANS: probability of orange is 0 and probability of lemon is 1. | CORRECT | sugg=c | -
+#65 | C10_MATH_CH14_Q008 | REF: (i) 3/8; (ii) 5/8. | ANS: probability of red is 3/8 and not red is 5/8. | CORRECT | sugg=c | -
+#66 | C10_MATH_CH14_Q009 | REF: (i) 5/17; (ii) 8/17; (iii) 13/17. | ANS: 13/17 | PARTIAL | sugg=- | Only part (iii) -> partial
+#67 | C10_MATH_CH14_Q009 | REF: (i) 5/17; (ii) 8/17; (iii) 13/17. | ANS: the probability of drawing a red marble is 5/17, the probability of drawing a white marble is 8/17, and the probability of not drawing a green marble is 13/17. | CORRECT | sugg=c | -
+#68 | C10_MATH_CH14_Q014 | REF: (i) 1/26; (ii) 3/13; (iii) 3/26; (iv) 1/52; (v) 1/4; (vi) 1/52. | ANS: (i) 1/26, (ii) 3/13, (iii) 3/26, (iv) 1/52, (v) 1/4, (vi) 1/52. | CORRECT | sugg=p | All six right; script suggestion p overridden
+#69 | C10_MATH_CH14_Q015 | REF: (i) 1/5; (ii) (a) 1/4; (b) 0. | ANS: (i) 1/5; (ii) (a) 1/4, (b) 0 | CORRECT | sugg=c | -
+#70 | C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: lcm is 182, hcf is 13, and lcm × hcf equals 2366 which is equal to 26 × 91. | CORRECT | sugg=c | -
+#71 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: lcm = 23460, hcf = 2 | CORRECT | sugg=c | -
+#72 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: lcm is 23460, hcf is 2, and lcm × hcf = 46920, which equals 510 × 92. | CORRECT | sugg=c | -
+#73 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: hcf of 336 and 54 is 6, lcm is 3024, and 6 × 3024 = 336 × 54. | CORRECT | sugg=c | -
+#74 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: lcm * hcf = 336 * 54 | INCORRECT | sugg=i | States only 'lcm*hcf = 336*54' without values -> incorrect (suggestion kept)
+#75 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: lcm is 3024, hcf is 6, and lcm × hcf = 336 × 54 = 18144. | CORRECT | sugg=c | -
+#76 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: lcm is 3024, hcf is 6, and lcm × hcf equals the product of the two numbers, which is 18144. | CORRECT | sugg=c | -
+#77 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: the statement is false. | INCORRECT | sugg=- | -
+#78 | C10_MATH_CH1_Q010 | REF: LCM = 11339; HCF = 1 | ANS: hcf is 1 and lcm is 11339 | CORRECT | sugg=c | -
+#79 | C10_MATH_CH1_Q012 | REF: 22338 | ANS: NOFINAL::06 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = 202, 306 \times 657 = | INCORRECT | sugg=i | -
+#80 | C10_MATH_CH1_Q013 | REF: No | ANS: no, $ 6^n $ cannot end with the digit 0 for any natural number $ n $. | CORRECT | sugg=c | -
+#81 | C10_MATH_CH1_Q014 | REF: 13*(7*11 + 1) = 13*78 = 1014, so the first number is composite. 5*(7*6*4*3*2*1 + | ANS: 7*11*13 + 13 is composite because it factors into 13*(7*11 + 1) = 13*78 = 2*3*13², and 7*6*5*4*3*2*1 + 5 is composite because it factors into 5*1009, where 1009 is a prime number. | CORRECT | sugg=c | -
+#82 | C10_MATH_CH1_Q014 | REF: 13*(7*11 + 1) = 13*78 = 1014, so the first number is composite. 5*(7*6*4*3*2*1 + | ANS: both expressions are composite numbers because the first is 13*(7*11 + 1) = 13*78, which factors into 13*2*3*13, and the second is 5*1009, which is the product of 5 and a prime number 1009. | CORRECT | sugg=- | -
+#83 | C10_MATH_CH1_Q014 | REF: 13*(7*11 + 1) = 13*78 = 1014, so the first number is composite. 5*(7*6*4*3*2*1 + | ANS: both numbers are composite numbers because they can be factored into products of primes. | CORRECT | sugg=- | Conclusion 'both composite' correct, no factorisation; proofs graded on stated conclusion -> correct
+#84 | C10_MATH_CH2_Q002 | REF: They are the x-coordinates of the points where the graph y = ax^2 + bx + c inter | ANS: the zeroes of a quadratic polynomial ax² + bx + c represent the x-intercepts of the parabola. | CORRECT | sugg=- | -
+#85 | C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes of the equation are $ x = 4 $ and $ x = -2 $. | CORRECT | sugg=c | -
+#86 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes are both 1/2, and the sum is 1, product is 1/4, which matches the coefficients. | CORRECT | sugg=c | -
+#87 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes are both 1/2, and the sum is 1, product is 1/4. | CORRECT | sugg=c | -
+#88 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes of 4s² - 4s + 1 are both 1/2, and the sum of the zeroes is 1 which equals -b/a, and the product of the zeroes is 1/4 which equals c/a. | CORRECT | sugg=c | -
+#89 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes are $ \frac{3}{2} $ and $ -\frac{1}{3} $, and the sum of the zeroes is $ \frac{7}{6} $, the product is $ -\frac{1}{2} $, verifying the relationships with the coefficients. | CORRECT | sugg=c | -
+#90 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes are $ \frac{3}{2} $ and $ -\frac{1}{3} $, with sum $ \frac{7}{6} $ and product $ -\frac{1}{2} $, matching the coefficients. | CORRECT | sugg=c | -
+#91 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes are -1/3 and 3/2, and the sum is 7/6, product is -1/2. | CORRECT | sugg=c | -
+#92 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes of 6x² - 7x - 3 are 3/2 and -1/3. the sum of the zeroes is 7/6 and the product is -1/2, which match the coefficients. | CORRECT | sugg=c | -
+#93 | C10_MATH_CH2_Q007 | REF: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a. | ANS: the zeroes are 0 and -2, and the relationships are verified as sum is -2 and product is 0. | CORRECT | sugg=c | -
+#94 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes are √15 and -√15, and the sum of the zeroes is 0, and the product is -15, which matches the coefficients. | CORRECT | sugg=c | -
+#95 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of $ t^2 - 15 $ are $ \sqrt{15} $ and $ -\sqrt{15} $. the sum of the zeroes is 0 and the product of the zeroes is $ -15 $, which matches the coefficients of the quadratic equation. | CORRECT | sugg=c | -
+#96 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of t² - 15 are √15 and -√15, and the sum is 0, product is -15, which matches the coefficients. | CORRECT | sugg=c | -
+#97 | C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: the zeroes are -1 and 4/3, and the sum is 1/3, product is -4/3. | CORRECT | sugg=c | -
+#98 | C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: the zeroes are 4/3 and -1, and the sum is 1/3, product is -4/3, which matches the coefficients. | CORRECT | sugg=c | -
+#99 | C10_MATH_CH2_Q013 | REF: 4x^2 + x + 1 | ANS: x² + (1/4)x + 1/4 = 0 | CORRECT | sugg=- | -
+#100 | C10_MATH_CH3_Q010 | REF: Consistent; infinitely many solutions, y = 5 - x | ANS: the equations are consistent with infinitely many solutions. | CORRECT | sugg=- | -
+#101 | C10_MATH_CH3_Q010 | REF: Consistent; infinitely many solutions, y = 5 - x | ANS: the pair of equations is consistent with infinitely many solutions. | CORRECT | sugg=- | -
+#102 | C10_MATH_CH3_Q014 | REF: Length = 20 m; Breadth = 16 m | ANS: final answer: the dimensions of the garden are 16 m (width) and 20 m (length). | CORRECT | sugg=c | -
+#103 | C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: 2x + 4y - 10 = 0 | CORRECT | sugg=- | 2x+4y-10=0 is not parallel to 2x+3y-8=0, so it intersects -> correct (suggestion blank)
+#104 | C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: 2x - 3y = 0 | CORRECT | sugg=c | -
+#105 | C10_MATH_CH4_Q001 | REF: Yes | ANS: the equation (x + 1)² = 2(x - 3) is a quadratic equation. | CORRECT | sugg=c | -
+#106 | C10_MATH_CH4_Q003 | REF: No | ANS: the equation (x - 2)(x + 1) = (x - 1)(x + 3) simplifies to a linear equation, so it is not a quadratic equation. | CORRECT | sugg=c | -
+#107 | C10_MATH_CH4_Q006 | REF: No | ANS: the equation x² + 3x + 1 = (x - 2)² is not a quadratic equation as it simplifies to a linear equation. | CORRECT | sugg=c | -
+#108 | C10_MATH_CH4_Q008 | REF: Yes | ANS: no, the equation is not a quadratic equation. | INCORRECT | sugg=- | -
+#109 | C10_MATH_CH4_Q012 | REF: 3/2 and -2 | ANS: the roots of the equation are $ x = \frac{3}{2} $ and $ x = -2 $. | CORRECT | sugg=c | -
+#110 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation has a repeated root $ x = \frac{1}{4} $. | CORRECT | sugg=c | -
+#111 | C10_MATH_CH4_Q015 | REF: Two distinct real roots: (3 + sqrt3)/2 and (3 - sqrt3)/2. | ANS: the equation has two real roots, which are $\frac{3 \pm \sqrt{3}}{2}$. | CORRECT | sugg=c | -
+#112 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: (i) 10, 20, 30, 40; (ii) -2, 0, 2, 4; (iii) 4, 1, -2, -5; (iv) -1, -1.5, -2, -2.5; (v) -1.25, -1.5, -1.75, -2.0 | PARTIAL | sugg=- | -
+#113 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: 10, 20, 30, 40; -2, -2, -2, -2; 4, 1, -2, -5; -1, -0.5, 0, 0.5; -1.25, -1.5, -1.75, -2 | CORRECT | sugg=c | -
+#114 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: 10, 20, 30, 40; -2, -2, -2, -2; 4, 1, -2, -5; -1, -1/2, 0, 1/2; -1.25, -1.5, -1.75, -2. | CORRECT | sugg=p | All parts right incl. -1,-1/2,0,1/2; suggestion p overridden -> correct
+#115 | C10_MATH_CH5_Q003 | REF: (i) a = 3, d = -2; (ii) a = -5, d = 4; (iii) a = 1/3, d = 4/3; (iv) a = 0.6, d = | ANS: (i) first term: 3, common difference: -2 | PARTIAL | sugg=i | Only (i) given -> partial (suggestion i overridden); 116 only (iv) -> partial
+#116 | C10_MATH_CH5_Q003 | REF: (i) a = 3, d = -2; (ii) a = -5, d = 4; (iii) a = 1/3, d = 4/3; (iv) a = 0.6, d = | ANS: (iv) first term is 0.6, common difference is 1.1. | PARTIAL | sugg=p | -
+#117 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: (i) 14, (ii) 8, 18, (iii) 5, 6.5, 8, 9 1/2, (iv) -4, -2, 0, 2, 4, (v) 53, 23, 8, -7 | PARTIAL | sugg=- | Gives full sequences for (iii),(iv) rather than the missing terms; ambiguous -> partial (judgement call)
+#118 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: 14, 8, 18, 13/2, 8, -2, 0, 2, 4, 53, 23, 8, -7 | CORRECT | sugg=- | 13/2 = 6 1/2; all parts match -> correct
+#119 | C10_MATH_CH5_Q006 | REF: 16th term | ANS: the 16th term is 78. | CORRECT | sugg=c | -
+#120 | C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: (i) the sum of the ap is 155. (ii) the sum of the ap is 180. (iii) the sum of the ap is 5005. (iv) the sum of the ap is 110. | INCORRECT | sugg=- | -
+#121 | C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: 245, -180, 5455, 33/20 | PARTIAL | sugg=p | -
+#122 | C10_MATH_CH6_Q001 | REF: (i) Similar (ii) Similar (iii) Equilateral (iv) Equal, Proportional | ANS: (i) similar, (ii) similar, (iii) similar, (iv)(a) equal, (iv)(b) proportional | PARTIAL | sugg=- | -
+#123 | C10_MATH_CH6_Q001 | REF: (i) Similar (ii) Similar (iii) Equilateral (iv) Equal, Proportional | ANS: similar, similar, not similar, equal, proportional | PARTIAL | sugg=- | -
+#124 | C10_MATH_CH6_Q002 | REF: Let D be the midpoint of AB and let DE be drawn parallel to BC, meeting AC at E. | ANS: the context is insufficient for proving the midline theorem. | INCORRECT | sugg=- | -
+#125 | C10_MATH_CH6_Q007 | REF: Two figures are similar if they have the same shape, though not necessarily the  | ANS: two figures are similar if their corresponding angles are equal and the corresponding sides are in proportion. | CORRECT | sugg=- | Definition via angles and proportional sides is a correct characterisation for polygons -> correct
+#126 | C10_MATH_CH6_Q009 | REF: If the corresponding angles of two triangles are equal, the triangles are simila | ANS: if the three angles of one triangle are equal to the three angles of another triangle, then the triangles are similar. | CORRECT | sugg=- | -
+#127 | C10_MATH_CH6_Q010 | REF: If two angles of one triangle are respectively equal to two angles of another tr | ANS: the context is insufficient. | INCORRECT | sugg=- | -
+#128 | C10_MATH_CH6_Q011 | REF: If the corresponding sides of two triangles are in the same ratio, the triangles | ANS: if in two triangles, the corresponding sides are in the same ratio, then their corresponding angles are equal and hence the two triangles are similar. | CORRECT | sugg=- | -
+#129 | C10_MATH_CH6_Q012 | REF: If one angle of a triangle equals one angle of another triangle and the sides in | ANS: if one angle of a triangle is equal to one angle of another triangle and the sides including these angles are proportional, then the two triangles are similar. | CORRECT | sugg=- | -
+#130 | C10_MATH_CH6_Q012 | REF: If one angle of a triangle equals one angle of another triangle and the sides in | ANS: if two triangles have their corresponding angles equal and the sides including the angle are proportional, then the triangles are similar by sas similarity criterion. | PARTIAL | sugg=- | 'corresponding angles equal and sides including the angle proportional' conflates SAS with AA -> partial
+#131 | C10_MATH_CH6_Q012 | REF: If one angle of a triangle equals one angle of another triangle and the sides in | ANS: sas similarity criterion states that if two triangles have two sides in proportion and the included angle equal, then the triangles are similar. | CORRECT | sugg=- | -
+#132 | C10_MATH_CH6_Q013 | REF: AD/DB = AE/EC (the two sides are divided in the same ratio). | ANS: if a line is drawn parallel to one side of a triangle, it divides the other two sides in the same ratio. | CORRECT | sugg=- | -
+#133 | C10_MATH_CH6_Q013 | REF: AD/DB = AE/EC (the two sides are divided in the same ratio). | ANS: the line divides the sides proportionally, so the ratio of the segments on the two sides is equal. | CORRECT | sugg=- | -
+#134 | C10_MATH_CH6_Q013 | REF: AD/DB = AE/EC (the two sides are divided in the same ratio). | ANS: the ratio of the segments into which the line divides the sides of the triangle is equal to the ratio of the corresponding sides of the triangle. | INCORRECT | sugg=- | Claims segment ratio equals ratio of sides (wrong statement) -> incorrect
+#135 | C10_MATH_CH6_Q015 | REF: RHS Similarity Criterion: If in two right triangles, the hypotenuse and one side | ANS: the rhs similarity criterion is not mentioned in the provided passages. | INCORRECT | sugg=- | -
+#136 | C10_MATH_CH7_Q002 | REF: 39; 39 km | ANS: the distance between the points (0, 0) and (36, 15) is 39 cm. | CORRECT | sugg=c | '39 cm' precedent labelled correct
+#137 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: (i) square, (ii) not a parallelogram, (iii) parallelogram | PARTIAL | sugg=- | (ii) 'not a parallelogram' vs 'no quadrilateral' -> partial; 138/139 -> partial
+#138 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: rhombus, trapezoid, parallelogram | PARTIAL | sugg=- | -
+#139 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: square, trapezoid, parallelogram | PARTIAL | sugg=- | -
+#140 | C10_MATH_CH7_Q006 | REF: (- 7, 0) | ANS: -7 | CORRECT | sugg=- | '-7' for a point on the x-axis; coordinate given, (-7,0) implied -> correct (judgement call)
+#141 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: final answer: $ x = 9, 1 $, $ pr = \sqrt{97} $, $ qr = \sqrt{26} $ | INCORRECT | sugg=i | -
+#142 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: x = 4 and -4, qr = √41, pr = √82 and 9√2 | CORRECT | sugg=c | -
+#143 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: x = 4 and -4, qr = √41, pr = √82 or 9√2 | CORRECT | sugg=c | -
+#144 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: x = 4, -4 and qr = pr = √41 | PARTIAL | sugg=p | -
+#145 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: x = 4, -4; qr = √41 cm; pr = √82 cm or √162 cm. | CORRECT | sugg=c | -
+#146 | C10_MATH_CH7_Q014 | REF: x = 6, y = 3. | ANS: final answer: x = 6, y = 3 | CORRECT | sugg=c | -
+#147 | C10_MATH_CH8_Q003 | REF: cos A = sqrt(7)/4; tan A = 3/sqrt(7). | ANS: cos a = √7⁄4 and tan a = 3√7⁄7 | CORRECT | sugg=c | -
+#148 | C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cos | ANS: sin(theta) = 5/13, cos(theta) = 12/13, tan(theta) = 5/12, cot(theta) = 12/5, csc(theta) = 13/5, sec(theta) = 13/12. | CORRECT | sugg=p | All five ratios right (sec also given) -> correct; suggestion p overridden
+#149 | C10_MATH_CH8_Q008 | REF: Yes. | ANS: the equation holds true, so (1 - tan² a)/(1 + tan² a) equals cos² a - sin² a. | CORRECT | sugg=c | -
+#150 | C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 15 degrees. | ANS: NOFINAL::$ $$ a - b = \arctan\left(\frac{1}{3}\right) \quad \text{(ii)} $$ add (i) and (ii): $$ 2a = \arctan(3) + \arctan\left(\frac{1}{3}\right) $$ $$ a = \frac{1}{2} \left( \arctan(3) + \arctan\left | INCORRECT | sugg=i | No final answer -> incorrect
+#151 | C10_MATH_CH8_Q014 | REF: (i) False; (ii) True; (iii) False; (iv) False; (v) True. | ANS: (i) false; (ii) false; (iii) false; (iv) false; (v) true. | PARTIAL | sugg=- | (ii) false vs key True -> partial
+#152 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: the trigonometric ratios sin a, sec a, and tan a in terms of cot a are $\sin a = \frac{1}{\sqrt{\cot^2 a + 1}}$, $\sec a = \sqrt{\cot^2 a + 1}$, and $\tan a = \frac{1}{\cot a}$. | PARTIAL | sugg=i | sec A lacks /cot A; precedent for this exact error -> partial
+#153 | C10_MATH_CH9_Q001 | REF: 10 m | ANS: 10 m | CORRECT | sugg=c | -
+#154 | C10_MATH_CH9_Q003 | REF: 3 m, 2*sqrt(3) m | ANS: 3 meters and 2√3 meters | CORRECT | sugg=c | -
+#155 | C10_MATH_CH9_Q003 | REF: 3 m, 2*sqrt(3) m | ANS: final answer: the length of the slide for children below the age of 5 years is 3 m, and for elder children, it is $2\sqrt{3}$ m. | CORRECT | sugg=c | -
+#156 | C10_MATH_CH9_Q010 | REF: 20*sqrt(3) m, 20 m, 60 m | ANS: the height of the poles is $20\sqrt{3}$ meters, and the distances are 20 meters and 60 meters from the point. | CORRECT | sugg=c | -
+#157 | C10_MATH_CH9_Q012 | REF: 7*(sqrt(3) + 1) m | ANS: final answer: $ 7\sqrt{3} $ | INCORRECT | sugg=c | 7 sqrt3 is not 7(sqrt3+1) -> incorrect; script suggestion c overridden
+#158 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: 100.46 | CORRECT | sugg=- | 100.46 = 58 sqrt3 -> correct
+#159 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: NOFINAL:: | INCORRECT | sugg=i | -
+#160 | C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: 9 seconds. | INCORRECT | sugg=i | -
+#161 | C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: final answer: 6 seconds. | INCORRECT | sugg=i | -

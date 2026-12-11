@@ -1,0 +1,12 @@
+﻿entry,question,key,answer,old_label,new_label,reason
+1247,C10_MATH_CH13_Q002,Rs. 545.20.,final answer: the mean daily wages of the workers of the factory is 544.8 rs.,i,c,A: within the tolerance rule
+1272,C10_MATH_CH13_Q004,75.9,75.83,i,c,A: within the tolerance rule
+1861,C10_MATH_CH13_Q007,0.099 ppm,0.10,c,i,B: outside the tolerance rule
+3020,C10_MATH_CH11_Q013,Rs. 162.68.,rs. 162.46,c,i,B: outside the tolerance rule
+3270,C10_MATH_CH12_Q015,892.26 kg.,892.032 kg,i,c,A: within the tolerance rule
+4651,C10_MATH_CH13_Q002,Rs. 545.20.,544.8,i,c,A: within the tolerance rule
+4660,C10_MATH_CH13_Q004,75.9,final answer: 75.83,i,c,A: within the tolerance rule
+7921,C10_MATH_CH11_Q013,Rs. 162.68.,161.896,c,i,B: outside the tolerance rule
+7971,C10_MATH_CH13_Q007,0.099 ppm,0.1,c,i,B: outside the tolerance rule
+7972,C10_MATH_CH13_Q007,0.099 ppm,final answer: the mean concentration of so₂ in the air is 0.10 ppm.,c,i,B: outside the tolerance rule
+9379,C10_MATH_CH13_Q002,Rs. 545.20.,final answer: 544.8,i,c,A: within the tolerance rule

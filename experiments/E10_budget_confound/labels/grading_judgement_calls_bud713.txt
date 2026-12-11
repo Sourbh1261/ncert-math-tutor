@@ -1,0 +1,255 @@
+Grading judgement calls, to_label_eval_rev_budget_s7_13.csv (answer text only, grade_new.py rules, precedents in known_all.json). AI-assisted; overrule any line.
+Columns: index | question | reference | model final answer | LABEL | script suggestion | reason ('-' = direct comparison with the key, no judgement needed)
+251 answers labelled; 8 differ from the script suggestion; 47 carry a written reason.
+
+#0 | C10_MATH_CH10_Q001 | REF: Infinitely many. | ANS: the number of tangents a circle can have is infinitely many. | CORRECT | sugg=- | -
+#1 | C10_MATH_CH10_Q005 | REF: B | ANS: b) 70 degrees. | CORRECT | sugg=c | -
+#2 | C10_MATH_CH10_Q006 | REF: A | ANS: (a) 50°. | CORRECT | sugg=c | -
+#3 | C10_MATH_CH10_Q006 | REF: A | ANS: final answer: 40 degrees. | INCORRECT | sugg=i | -
+#4 | C10_MATH_CH10_Q009 | REF: 3 cm | ANS: final answer: 3 cm | CORRECT | sugg=c | -
+#5 | C10_MATH_CH10_Q010 | REF: 8 cm | ANS: final answer: $2\sqrt{21}$ | INCORRECT | sugg=i | -
+#6 | C10_MATH_CH10_Q010 | REF: 8 cm | ANS: final answer: the length of the chord is 4 cm. | INCORRECT | sugg=i | -
+#7 | C10_MATH_CH10_Q012 | REF: Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = | ANS: final answer: $ \angle aob = 90^\circ $. | CORRECT | sugg=c | -
+#8 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: final answer: ab = 12 cm, ac = 10 cm. | INCORRECT | sugg=i | -
+#9 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: final answer: ab = 4 cm, ac = 4 cm | INCORRECT | sugg=i | -
+#10 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: final answer: the sides ab and ac are both 14 cm. | INCORRECT | sugg=i | -
+#11 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: the problem as stated is underdetermined and cannot be solved with the given information. | INCORRECT | sugg=- | -
+#12 | C10_MATH_CH11_Q001 | REF: 132/7 cm^2 | ANS: the area of the sector is $ \frac{60}{360} \times \pi \times 6^2 = 12\pi $ cm². | INCORRECT | sugg=- | -
+#13 | C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: final answer: 9.49 | INCORRECT | sugg=- | 9.49 vs 9.625 not a rounding of the key -> incorrect
+#14 | C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: the area of a quadrant of a circle whose circumference is 22 cm is $ \frac{121}{4\pi} $. | CORRECT | sugg=c | 121/(4 pi) = 9.625 with pi = 22/7 -> correct
+#15 | C10_MATH_CH11_Q003 | REF: 154/3 cm^2 | ANS: 46.666... | INCORRECT | sugg=- | -
+#16 | C10_MATH_CH11_Q003 | REF: 154/3 cm^2 | ANS: final answer: $ \frac{1078}{21} $ | CORRECT | sugg=- | 1078/21 = 154/3 -> correct
+#17 | C10_MATH_CH11_Q003 | REF: 154/3 cm^2 | ANS: final answer: $ \frac{49\pi}{3} $ | CORRECT | sugg=c | 49 pi/3 = 154/3 with 22/7 -> correct
+#18 | C10_MATH_CH11_Q004 | REF: (i) 28.5 cm^2; (ii) 235.5 cm^2. | ANS: (i) the area of the minor segment is 154 cm² and (ii) the area of the major sector is 308 cm². | INCORRECT | sugg=- | -
+#19 | C10_MATH_CH11_Q004 | REF: (i) 28.5 cm^2; (ii) 235.5 cm^2. | ANS: final answer: 28.5, 235.5 | CORRECT | sugg=c | -
+#20 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: final answer: $ 73.5\pi - \frac{441\sqrt{3}}{4} $ cm² | PARTIAL | sugg=p | Only part (iii) -> partial
+#21 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: final answer: $ 7\pi, 73.5\pi, 73.5\pi - \frac{441\sqrt{3}}{4} $ | CORRECT | sugg=c | -
+#22 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: 13.275, 693.225 | INCORRECT | sugg=- | -
+#23 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: the area of the minor segment is $ 14.2875 \, \text{cm}^2 $ and the area of the major segment is $ 692.2125 \, \text{cm}^2 $. | INCORRECT | sugg=- | -
+#24 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: the area of the minor segment is 17.8875 cm² and the area of the major segment is 688.6125 cm². | INCORRECT | sugg=- | -
+#25 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: final answer: the area of the minor segment is 20.44 cm² and the area of the major segment is 686.06 cm². | CORRECT | sugg=c | -
+#26 | C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: final answer: $ \frac{1}{2} \times 12 \times 12 \times \frac{\sqrt{3}}{2} + \frac{1}{2} \times 12 \times 12 \times \frac{\sqrt{3}}{2} = 12 \times 12 \times \frac{\sqrt{3}}{2} = 72 \times 1.73 = 124.56 | INCORRECT | sugg=- | -
+#27 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: $ \frac{75}{4} \pi $ | PARTIAL | sugg=- | 75 pi/4 = 58.875 is part (ii) only, unlabelled -> partial
+#28 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: final answer: the area of the field in which the horse can graze is 19.625 m², and the increase in the grazing area if the rope were 10 m long instead of 5 m is 58.875 m². | CORRECT | sugg=c | -
+#29 | C10_MATH_CH11_Q008 | REF: (i) 19.625 m^2; (ii) 58.875 m^2. | ANS: the area of the part of the field in which the horse can graze is 58.9 m². | INCORRECT | sugg=- | 58.9 given for part (i) (key 19.625) -> incorrect
+#30 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: $ \frac{\pi \times \left(\frac{35}{2}\right)^2}{10} $ | PARTIAL | sugg=p | Only part (ii) as an expression (pi*(35/2)^2/10 = 96.25) -> partial
+#31 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: $ \frac{\pi \times \left(\frac{35}{2}\right)^2}{10} $ mm² | PARTIAL | sugg=p | -
+#32 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: 192.5 mm² | INCORRECT | sugg=- | -
+#33 | C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: final answer: the area between the two consecutive ribs is $ \pi (45^2) - \pi (22.5^2) $. | INCORRECT | sugg=- | -
+#34 | C10_MATH_CH11_Q010 | REF: 22275/28 cm^2. | ANS: final answer: the area between two consecutive ribs is $ \frac{\pi \times 45^2}{8} $ cm². | CORRECT | sugg=- | pi*45^2/8 = 795.5 = key 22275/28 -> correct
+#35 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: $ \frac{14375}{72} \pi $ | INCORRECT | sugg=i | -
+#36 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: 2 × $\frac{1}{2} \times \frac{115 \pi}{180} \times 625$ | INCORRECT | sugg=i | -
+#37 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: final answer: the total area cleaned at each sweep of the blades is approximately 607.64 cm². | INCORRECT | sugg=- | -
+#38 | C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: final answer: $ \frac{80}{360} \times 3.14 \times (16.5)^2 $ | CORRECT | sugg=c | -
+#39 | C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: final answer: 189.0133... | INCORRECT | sugg=- | -
+#40 | C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: final answer: 189.525 | INCORRECT | sugg=- | -
+#41 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: 1234.84 | INCORRECT | sugg=- | -
+#42 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: final answer: 692.16 | INCORRECT | sugg=- | -
+#43 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: the cost of making the six designs is rs. 0.35 per cm². final answer: 0.35 × 409.5 = 143.325, but this is not possible due to miscalculation. final answer: 0.35 × 2056 = 719.6, but this is not possibl | INCORRECT | sugg=- | -
+#44 | C10_MATH_CH11_Q014 | REF: D. | ANS: (b) (p/360)*2*pi*r | INCORRECT | sugg=i | -
+#45 | C10_MATH_CH12_Q002 | REF: 572 cm^2 | ANS: 308 cm² | INCORRECT | sugg=i | -
+#46 | C10_MATH_CH12_Q002 | REF: 572 cm^2 | ANS: final answer: $ 2\pi (7^2) + 2\pi (7)(6) $ | CORRECT | sugg=- | 2 pi 7^2 + 2 pi 7*6 = 182 pi = 572 with 22/7 -> correct
+#47 | C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: the total surface area of the toy is $ 2\pi r(h + r) = 2 \times \frac{22}{7} \times 3.5 \times (12 + 3.5) = 308 $ cm². | INCORRECT | sugg=- | -
+#48 | C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: the total surface area of the toy is $308 + 154 = 462$ cm². | INCORRECT | sugg=- | -
+#49 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: final answer: $245 + 8.1667 \pi$ | INCORRECT | sugg=- | -
+#50 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: final answer: the greatest diameter of the hemisphere is 7 cm, and the surface area of the solid is approximately $245 + 8.1667\pi$ cm². | PARTIAL | sugg=p | Diameter right, area wrong -> partial (51 same)
+#51 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter the hemisphere can have is 7 cm. final answer: the surface area of the solid is 150 + 49 cm². | PARTIAL | sugg=- | -
+#52 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: 332.5 | INCORRECT | sugg=- | -
+#53 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: final answer: $ 5l^2 + \frac{\pi l^2}{4} $ | INCORRECT | sugg=- | -
+#54 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: the surface area of the remaining solid is $ 6a^2 - \frac{\pi a^2}{2} $. | INCORRECT | sugg=i | -
+#55 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: $ 132.5\pi $ | INCORRECT | sugg=- | -
+#56 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: 220 | CORRECT | sugg=c | -
+#57 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: the surface area of the capsule is $ 70\pi $ square millimeters. | CORRECT | sugg=c | -
+#58 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: final answer: $ 14\pi $ m² (or approximately 43.98 m²) | PARTIAL | sugg=- | 14 pi = 44 right, cost missing -> partial
+#59 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas used for making the tent is $ 2\pi rh + \pi r l $, where $ r = 2 $ m and $ l = 2.8 $ m. | INCORRECT | sugg=- | -
+#60 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas used for making the tent is 26.4 m². | INCORRECT | sugg=- | -
+#61 | C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: final answer: $ 4.34\pi \approx 13.62 $ cm² (to the nearest cm²) | INCORRECT | sugg=- | -
+#62 | C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: final answer: 38.114 cm² | INCORRECT | sugg=- | -
+#63 | C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: the total surface area of the remaining solid is 11.2 cm². | INCORRECT | sugg=- | -
+#64 | C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: $ 21\pi $ | INCORRECT | sugg=i | -
+#65 | C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: $ 2\pi r h + 4\pi r^2 $ | INCORRECT | sugg=- | -
+#66 | C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: final answer: 2π(3.5)(10) + 2×2π(3.5)² | CORRECT | sugg=i | Unevaluated expression 70pi+49pi = 119pi = 374; precedent (same expression labelled c); suggestion i overridden
+#67 | C10_MATH_CH12_Q011 | REF: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*p | ANS: the volume of air contained in the model is $ \frac{128}{3} \pi $ cm³. | INCORRECT | sugg=i | -
+#68 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: 30% of the total volume of 45 gulab jamuns is the amount of syrup. | INCORRECT | sugg=- | -
+#69 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: 45 × (π(1.4)²(5) + (4/3)π(1.4)³) × 0.3 | INCORRECT | sugg=i | -
+#70 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: 499.95 cm³ | INCORRECT | sugg=- | -
+#71 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: the total amount of syrup in 45 gulab jamuns is approximately 45 × (π × 9.8 + (4/3)π × 2.744) cubic centimeters. | INCORRECT | sugg=- | -
+#72 | C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: final answer: 525 - [4 × (1/3) × (22/7) × (0.5)² × 1.4] | CORRECT | sugg=- | Unevaluated expression equal to key 523.53; consistent with precedent for expressions equal to the key; correct
+#73 | C10_MATH_CH12_Q014 | REF: 100. | ANS: final answer: 350 | INCORRECT | sugg=i | -
+#74 | C10_MATH_CH12_Q014 | REF: 100. | ANS: the number of lead shots dropped in the vessel is 40. | INCORRECT | sugg=- | -
+#75 | C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: NOFINAL::680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14 = 100, 31680 \times 3.14  | INCORRECT | sugg=i | -
+#76 | C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: final answer: 33000 cm³ of iron, so the mass is $ 33000 \times 8 = 264000 $ g, which is 264 kg. | INCORRECT | sugg=i | -
+#77 | C10_MATH_CH12_Q015 | REF: 892.26 kg. | ANS: final answer: 900,177.6 g | INCORRECT | sugg=- | -
+#78 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the mean number of plants per house is 6. | INCORRECT | sugg=- | -
+#79 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the mean number of plants per house is calculated using the direct method, as it is suitable for grouped data with uniform class intervals. | PARTIAL | sugg=- | Names the direct method (key part) but gives no mean -> partial
+#80 | C10_MATH_CH13_Q001 | REF: 8.1 plants. The direct method is appropriate because the numerical values of xi  | ANS: the method used for finding the mean is the assumed mean method for grouped data. | INCORRECT | sugg=- | -
+#81 | C10_MATH_CH13_Q002 | REF: Rs. 545.20. | ANS: final answer: 533.2 | INCORRECT | sugg=- | -
+#82 | C10_MATH_CH13_Q002 | REF: Rs. 545.20. | ANS: final answer: 543.2 | INCORRECT | sugg=- | -
+#83 | C10_MATH_CH13_Q002 | REF: Rs. 545.20. | ANS: the mean daily wages of the workers of the factory is 558. | INCORRECT | sugg=- | -
+#84 | C10_MATH_CH13_Q003 | REF: f = 20 | ANS: final answer: $ f = 32 $ | INCORRECT | sugg=- | -
+#85 | C10_MATH_CH13_Q003 | REF: f = 20 | ANS: final answer: the missing frequency is $ f = 12 $. | INCORRECT | sugg=i | -
+#86 | C10_MATH_CH13_Q003 | REF: f = 20 | ANS: final answer: the missing frequency is $ f = 2 $. | INCORRECT | sugg=- | -
+#87 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: 75.3167 | INCORRECT | sugg=- | -
+#88 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: 75.91 | CORRECT | sugg=- | 75.91 rounds to 75.9 -> correct
+#89 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: final answer: 76.08 | INCORRECT | sugg=- | -
+#90 | C10_MATH_CH13_Q004 | REF: 75.9 | ANS: the mean heartbeats per minute for these women is 75.5. | INCORRECT | sugg=i | -
+#91 | C10_MATH_CH13_Q005 | REF: 57.19 | ANS: final answer: the mean number of mangoes kept in a packing box is approximately 37.29. | INCORRECT | sugg=- | -
+#92 | C10_MATH_CH13_Q005 | REF: 57.19 | ANS: the mean number of mangoes kept in a packing box is 57. | INCORRECT | sugg=- | -
+#93 | C10_MATH_CH13_Q005 | REF: 57.19 | ANS: the mean number of mangoes kept in a packing box is 59.5875. | INCORRECT | sugg=- | -
+#94 | C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: 184 | INCORRECT | sugg=i | -
+#95 | C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: 216 | INCORRECT | sugg=- | -
+#96 | C10_MATH_CH13_Q006 | REF: Rs. 211. | ANS: final answer: the mean daily expenditure on food is 191 rupees. | INCORRECT | sugg=i | -
+#97 | C10_MATH_CH13_Q008 | REF: 12.48 days | ANS: final answer: 20.4 | INCORRECT | sugg=- | -
+#98 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: final answer: the mode is 35-45 years and the mean is 34.125 years. the mode indicates the most common age group, while the mean gives the average age of the patients. | INCORRECT | sugg=i | -
+#99 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: the mode is 35-45 and the mean is 34.125. the mode represents the most frequent age, while the mean is the average age. the mean is slightly less than the mode, indicating that the data is slightly sk | INCORRECT | sugg=i | -
+#100 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: the mode is 35-45 and the mean is 35.375. the mode indicates the most frequent age group, while the mean provides an average age. the mean is slightly higher than the mode, suggesting a slight skew in | PARTIAL | sugg=p | Mean 35.375 ~ 35.37 right, mode as a class -> partial
+#101 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: the mode is 35-45 years and the mean is approximately 37.5 years. | INCORRECT | sugg=i | -
+#102 | C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: final answer: the modal monthly expenditure is rs. 1750 to rs. 2000, and the mean monthly expenditure is approximately rs. 2326.19. | INCORRECT | sugg=- | -
+#103 | C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: final answer: the modal monthly expenditure is rs. 1750 to rs. 2000, and the mean monthly expenditure is rs. 737.5. | INCORRECT | sugg=- | -
+#104 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: final answer: the mode is approximately 27.03 and the mean is 30. | INCORRECT | sugg=- | -
+#105 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: final answer: the mode is approximately 32.92 and the mean is approximately 26.36. | INCORRECT | sugg=- | -
+#106 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is 30 - 35 and the mean is 26.5. the mode indicates the most common teacher-student ratio, while the mean gives the average ratio. | INCORRECT | sugg=i | -
+#107 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is 30 - 35 and the mean is approximately 26.36. the mode indicates the most common teacher-student ratio, while the mean gives the average ratio. | INCORRECT | sugg=- | -
+#108 | C10_MATH_CH13_Q014 | REF: Mode = 4608.7 runs | ANS: the mode is 4000 - 5000 runs. | INCORRECT | sugg=i | -
+#109 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: the coin toss is fair because it has two equally likely outcomes, ensuring an unbiased decision. | CORRECT | sugg=- | -
+#110 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: tossing a coin is fair because it has two equally likely outcomes, ensuring a random and unbiased decision. | CORRECT | sugg=- | -
+#111 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: tossing a coin is fair because it has two equally likely outcomes, head and tail. | CORRECT | sugg=- | -
+#112 | C10_MATH_CH14_Q004 | REF: B (-1.5) | ANS: final answer: (b) -1.5 | CORRECT | sugg=c | -
+#113 | C10_MATH_CH14_Q006 | REF: (i) 0; (ii) 1. | ANS: probability of lemon flavoured candy is 1. | PARTIAL | sugg=p | Only part (ii) (1) -> partial
+#114 | C10_MATH_CH14_Q009 | REF: (i) 5/17; (ii) 8/17; (iii) 13/17. | ANS: NOFINAL::marble taken out is white is $\frac{8}{17}$, since there are 8 white marbles out of 17 total marbles. (iii) the probability that the marble taken out is not green is $1 - \frac{4}{17} = \frac | INCORRECT | sugg=i | -
+#115 | C10_MATH_CH14_Q009 | REF: (i) 5/17; (ii) 8/17; (iii) 13/17. | ANS: final answer: the probability that the marble taken out will be red is 5/17, the probability that it will be white is 8/17, and the probability that it will not be green is 13/17. | CORRECT | sugg=c | -
+#116 | C10_MATH_CH14_Q009 | REF: (i) 5/17; (ii) 8/17; (iii) 13/17. | ANS: the probability that the marble taken out will be red is 5/17, white is 8/17, and not green is 13/17. | CORRECT | sugg=c | -
+#117 | C10_MATH_CH14_Q010 | REF: (i) 5/9; (ii) 17/18. | ANS: $\frac{17}{18}$ | PARTIAL | sugg=p | Only part (ii) -> partial
+#118 | C10_MATH_CH14_Q011 | REF: 5/13. | ANS: final answer: probability = 5/13 | CORRECT | sugg=c | -
+#119 | C10_MATH_CH14_Q011 | REF: 5/13. | ANS: final answer: probability is $\frac{5}{13}$ | CORRECT | sugg=c | -
+#120 | C10_MATH_CH14_Q011 | REF: 5/13. | ANS: probability = 5/13 | CORRECT | sugg=c | -
+#121 | C10_MATH_CH14_Q013 | REF: (i) 1/2; (ii) 1/2; (iii) 1/2. | ANS: final answer: the probability of getting a prime number is 1/2, the probability of getting a number between 2 and 6 is 1/2, and the probability of getting an odd number is 1/2. | CORRECT | sugg=c | -
+#122 | C10_MATH_CH14_Q014 | REF: (i) 1/26; (ii) 3/13; (iii) 3/26; (iv) 1/52; (v) 1/4; (vi) 1/52. | ANS: (i) $\frac{1}{26}$, (ii) $\frac{3}{13}$, (iii) $\frac{3}{26}$, (iv) $\frac{1}{52}$, (v) $\frac{1}{4}$, (vi) $\frac{1}{52}$ | CORRECT | sugg=p | -
+#123 | C10_MATH_CH14_Q014 | REF: (i) 1/26; (ii) 3/13; (iii) 3/26; (iv) 1/52; (v) 1/4; (vi) 1/52. | ANS: final answer: $\frac{2}{52}, \frac{12}{52}, \frac{6}{52}, \frac{1}{52}, \frac{13}{52}, \frac{1}{52}$ | CORRECT | sugg=c | -
+#124 | C10_MATH_CH14_Q015 | REF: (i) 1/5; (ii) (a) 1/4; (b) 0. | ANS: (a) the probability that the second card is an ace is $ \frac{1}{4} $. (b) the probability that the second card is a queen is $ 0 $. | PARTIAL | sugg=- | Only (ii)(a),(b) given, (i) missing -> partial
+#125 | C10_MATH_CH14_Q015 | REF: (i) 1/5; (ii) (a) 1/4; (b) 0. | ANS: 0. | INCORRECT | sugg=i | '0.' alone, ambiguous which part -> incorrect (suggestion kept)
+#126 | C10_MATH_CH1_Q003 | REF: 3^2 * 5^2 * 17 | ANS: final answer: 3825 = 3 × 5² × 17 | INCORRECT | sugg=c | -
+#127 | C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: final answer: hcf = 13, lcm = 182, and hcf × lcm = 2366, which is equal to the product of 26 and 91. | CORRECT | sugg=c | -
+#128 | C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: final answer: lcm = 182, hcf = 13, and $ \text{lcm} \times \text{hcf} = 2366 $ | CORRECT | sugg=c | -
+#129 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: final answer: the lcm of 510 and 92 is 23460 and the hcf is 2. the product of lcm and hcf is 46920, which is not equal to the product of the two numbers, indicating an error in the calculation. | CORRECT | sugg=c | -
+#130 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: lcm = 23460, hcf = 2, lcm × hcf = 46920. | CORRECT | sugg=c | -
+#131 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: lcm × hcf = 46620 | INCORRECT | sugg=- | -
+#132 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: final answer: lcm is 3024, hcf is 6, and $ \text{lcm} \times \text{hcf} = 18144 $, which equals the product of the two numbers. | CORRECT | sugg=c | -
+#133 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: final answer: lcm of 336 and 54 is 3024 and hcf is 6, and $ \text{lcm} \times \text{hcf} = 336 \times 54 $. | CORRECT | sugg=c | -
+#134 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: lcm = 3024, hcf = 6, and $ \text{lcm} \times \text{hcf} = 18144 $. | CORRECT | sugg=c | -
+#135 | C10_MATH_CH1_Q010 | REF: LCM = 11339; HCF = 1 | ANS: final answer: hcf = 1, lcm = 11339 | CORRECT | sugg=c | -
+#136 | C10_MATH_CH1_Q011 | REF: LCM = 1800; HCF = 1 | ANS: final answer: 1800 | PARTIAL | sugg=p | LCM only -> partial
+#137 | C10_MATH_CH1_Q011 | REF: LCM = 1800; HCF = 1 | ANS: final answer: lcm = 1800, hcf = 1 | CORRECT | sugg=c | -
+#138 | C10_MATH_CH1_Q011 | REF: LCM = 1800; HCF = 1 | ANS: final answer: lcm is 1800 and hcf is 1. | CORRECT | sugg=c | -
+#139 | C10_MATH_CH1_Q012 | REF: 22338 | ANS: $\frac{306 \times 657}{9}$ | CORRECT | sugg=c | 306*657/9 = 22338 -> correct
+#140 | C10_MATH_CH1_Q012 | REF: 22338 | ANS: final answer: 22429 | INCORRECT | sugg=- | -
+#141 | C10_MATH_CH1_Q012 | REF: 22338 | ANS: final answer: 22438 | INCORRECT | sugg=i | -
+#142 | C10_MATH_CH1_Q015 | REF: 36 minutes | ANS: the time after which sonia and ravi will meet again at the starting point is 36 minutes. | CORRECT | sugg=c | -
+#143 | C10_MATH_CH2_Q002 | REF: They are the x-coordinates of the points where the graph y = ax^2 + bx + c inter | ANS: the zeroes of a quadratic polynomial represent the x-values where the graph intersects the x-axis. | CORRECT | sugg=- | -
+#144 | C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: final answer: the zeroes of $ x^2 - 2x - 8 $ are $ 4 $ and $ -2 $, and the relationship between the zeroes and the coefficients is verified as stated. | CORRECT | sugg=c | -
+#145 | C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes are $ x = 4 $ and $ x = -2 $, and the relationship between the zeroes and the coefficients is verified. | CORRECT | sugg=c | -
+#146 | C10_MATH_CH2_Q004 | REF: Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a. | ANS: the zeroes of $ x^2 - 2x - 8 $ are $ x = 4 $ and $ x = -2 $, and the sum of the zeroes is 2, while the product of the zeroes is -8. | CORRECT | sugg=c | -
+#147 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: final answer: the zero of the polynomial $ 4s^2 - 4s + 1 $ is $ s = \frac{1}{2} $, and the relationship between the zeroes and the coefficients is verified. | CORRECT | sugg=c | -
+#148 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zero of the quadratic expression is $ \frac{1}{2} $, and the relationship between the zeroes and the coefficients is verified. | CORRECT | sugg=c | -
+#149 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes of the polynomial are $ \frac{1}{2} $ and $ \frac{1}{2} $, and the relationship between the zeroes and the coefficients is verified. | CORRECT | sugg=c | -
+#150 | C10_MATH_CH2_Q005 | REF: Zeroes: 1/2, 1/2. Sum = 1 = -b/a; product = 1/4 = c/a. | ANS: the zeroes of the quadratic expression are both $ \frac{1}{2} $, and the relationship between the zeroes and the coefficients is verified. | CORRECT | sugg=c | -
+#151 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: final answer: the zeroes of $6x^2 - 7x - 3$ are $\frac{3}{2}$ and $-\frac{1}{3}$, and the sum of the zeroes is $\frac{7}{6}$, while the product of the zeroes is $-\frac{1}{2}$. | CORRECT | sugg=c | -
+#152 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: final answer: the zeroes of $6x^2 - 7x - 3$ are $\frac{3}{2}$ and $-\frac{1}{3}$, and they satisfy the relationship $\text{sum} = \frac{7}{6}$ and $\text{product} = -\frac{1}{2}$. | CORRECT | sugg=c | -
+#153 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes of the quadratic equation are $ \frac{3}{2} $ and $ -\frac{1}{3} $. | CORRECT | sugg=c | -
+#154 | C10_MATH_CH2_Q007 | REF: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a. | ANS: final answer: the zeroes of $ 4u^2 + 8u $ are $ 0 $ and $ -2 $, and the relationship between the zeroes and the coefficients is verified as shown above. | CORRECT | sugg=c | -
+#155 | C10_MATH_CH2_Q007 | REF: Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a. | ANS: the zeroes are $ u = 0 $ and $ u = -2 $, and the sum of the zeroes is $ -2 $, the product of the zeroes is $ 0 $. | CORRECT | sugg=c | -
+#156 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes are $ \sqrt{15} $ and $ -\sqrt{15} $, and the sum of the zeroes is 0, while the product of the zeroes is -15. | CORRECT | sugg=c | -
+#157 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of $ t^2 - 15 $ are $ \sqrt{15} $ and $ -\sqrt{15} $, and the sum of the zeroes is 0, the product of the zeroes is $ -15 $. | CORRECT | sugg=c | -
+#158 | C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: final answer: the zeroes of $ 3x^2 - x - 4 $ are $ \frac{4}{3} $ and $ -1 $, and the sum of the zeroes is $ \frac{1}{3} $, while the product of the zeroes is $ -\frac{4}{3} $. | CORRECT | sugg=c | -
+#159 | C10_MATH_CH2_Q009 | REF: Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a. | ANS: final answer: the zeroes of $ 3x^2 - x - 4 $ are $ \frac{4}{3} $ and $ -1 $. | CORRECT | sugg=c | -
+#160 | C10_MATH_CH2_Q012 | REF: x^2 - x + 1 | ANS: final answer: $ x^2 - x + 1 = 0 $ | CORRECT | sugg=c | -
+#161 | C10_MATH_CH2_Q013 | REF: 4x^2 + x + 1 | ANS: final answer: $ x^2 + \frac{1}{4}x + \frac{1}{4} $ | CORRECT | sugg=c | Scalar multiple of 4x^2+x+1 accepted as in earlier labels
+#162 | C10_MATH_CH3_Q002 | REF: Pencil = Rs.3; Pen = Rs.5 | ANS: final answer: the cost of one pencil is `3 and the cost of one pen is `5. | CORRECT | sugg=c | -
+#163 | C10_MATH_CH3_Q006 | REF: Consistent | ANS: the pair of linear equations is consistent. | CORRECT | sugg=- | -
+#164 | C10_MATH_CH3_Q009 | REF: Consistent | ANS: the pair of linear equations is consistent. | CORRECT | sugg=- | 'consistent' matches key 'Consistent' (the earlier 'consistent and coincident' remains incorrect)
+#165 | C10_MATH_CH3_Q010 | REF: Consistent; infinitely many solutions, y = 5 - x | ANS: the pair is consistent, and the solution set is all real numbers $ (x, y) $ such that $ x + y = 5 $. | CORRECT | sugg=c | -
+#166 | C10_MATH_CH3_Q012 | REF: Consistent; x = 2, y = 2 | ANS: final answer: the pair of equations is consistent, and the solution is $ x = 2 $, $ y = 2 $. | CORRECT | sugg=c | -
+#167 | C10_MATH_CH3_Q012 | REF: Consistent; x = 2, y = 2 | ANS: the pair of equations has a unique solution, and the solution is $ x = 2 $, $ y = 2 $. | CORRECT | sugg=c | 'unique solution' implies consistent -> correct
+#168 | C10_MATH_CH3_Q012 | REF: Consistent; x = 2, y = 2 | ANS: the pair of equations is inconsistent, and there is no solution. | INCORRECT | sugg=- | -
+#169 | C10_MATH_CH3_Q014 | REF: Length = 20 m; Breadth = 16 m | ANS: final answer: the dimensions of the garden are 16 meters by 20 meters. | CORRECT | sugg=c | -
+#170 | C10_MATH_CH3_Q014 | REF: Length = 20 m; Breadth = 16 m | ANS: the dimensions of the garden are 16 m and 20 m. | CORRECT | sugg=c | -
+#171 | C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: final answer: the lines $ 2x + 3y - 8 = 0 $ and $ 2x + 3y - 10 = 0 $ are intersecting. | INCORRECT | sugg=- | 2x+3y-10=0 is parallel to the given line -> incorrect (172 same)
+#172 | C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: the equation $ 2x + 3y - 10 = 0 $ forms an intersecting pair with $ 2x + 3y - 8 = 0 $. | INCORRECT | sugg=- | -
+#173 | C10_MATH_CH4_Q001 | REF: Yes | ANS: (x + 1)² = 2(x − 3) is a quadratic equation. | CORRECT | sugg=c | -
+#174 | C10_MATH_CH4_Q003 | REF: No | ANS: the equation is not a quadratic equation, as it simplifies to a linear equation. | CORRECT | sugg=- | -
+#175 | C10_MATH_CH4_Q003 | REF: No | ANS: the given equation is a quadratic equation. | INCORRECT | sugg=- | -
+#176 | C10_MATH_CH4_Q008 | REF: Yes | ANS: the equation $ x^3 - 4x^2 - x + 1 = (x - 2)^3 $ simplifies to a quadratic equation $ 2x^2 - 13x + 9 = 0 $. | CORRECT | sugg=- | 2x^2-13x+9=0 is a correct quadratic form -> correct
+#177 | C10_MATH_CH4_Q010 | REF: x^2 + x - 306 = 0, where x is the smaller integer. | ANS: final answer: the quadratic equation is $ x^2 + x - 306 = 0 $. | CORRECT | sugg=c | -
+#178 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: final answer: $ x = \frac{2 \pm \sqrt{2}}{8} $ | INCORRECT | sugg=- | -
+#179 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: final answer: the roots of the equation are $ \frac{1}{2} $ and $ \frac{1}{4} $. | INCORRECT | sugg=i | -
+#180 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation has a repeated root } x = \frac{1}{4} | CORRECT | sugg=c | Repeated root 1/4 (stray brace in text) -> correct
+#181 | C10_MATH_CH5_Q001 | REF: (i) Yes. 15, 23, 31, ... forms an AP with common difference 8. (ii) No. The volu | ANS: (i) no, because the fare increases by a fixed amount (rs. 8) for each additional km, so it is an arithmetic progression. (ii) no, because the amount of air remaining in the cylinder decreases by a fix | PARTIAL | sugg=- | (i) says 'no' though the reasoning says AP; (ii)-(iv) right -> partial
+#182 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, 0, 0.5, 1; (v) -1.25, -1.5, -1.75, -2 | PARTIAL | sugg=- | (iv) wrong -> partial (184 same); 183 only part (v) -> partial
+#183 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: final answer: -1.25, -1.5, -1.75, -2 | PARTIAL | sugg=p | -
+#184 | C10_MATH_CH5_Q002 | REF: (i) 10, 20, 30, 40; (ii) -2, -2, -2, -2; (iii) 4, 1, -2, -5; (iv) -1, -1/2, 0, 1 | ANS: the first four terms of the ap are 10, 20, 30, 40; -2, -2, -2, -2; 4, 1, -2, -5; -1, 0, 0.5, 1; -1.25, -1.5, -1.75, -2.0. | PARTIAL | sugg=- | -
+#185 | C10_MATH_CH5_Q004 | REF: (i) C; (ii) B. | ANS: final answer: c. -77 | PARTIAL | sugg=p | Only (i) C given -> partial
+#186 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: -22, -82, -142, -202 | INCORRECT | sugg=- | -
+#187 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: 38, 38 | INCORRECT | sugg=- | -
+#188 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: the sequence is -22, 38, -82, -142, -202, -22. | INCORRECT | sugg=i | -
+#189 | C10_MATH_CH5_Q007 | REF: (i) 34 (ii) 27 | ANS: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: final answer: fina | INCORRECT | sugg=- | -
+#190 | C10_MATH_CH5_Q007 | REF: (i) 34 (ii) 27 | ANS: the number of terms is 34. | PARTIAL | sugg=p | Only (i) -> partial
+#191 | C10_MATH_CH5_Q010 | REF: 64 | ANS: 84 | INCORRECT | sugg=- | -
+#192 | C10_MATH_CH6_Q006 | REF: Let D and M be the midpoints of BC and QR. Since triangle ABC is similar to tria | ANS: final answer: $\frac{ab}{pq} = \frac{ad}{pm}$. | CORRECT | sugg=- | -
+#193 | C10_MATH_CH6_Q008 | REF: Their corresponding angles are equal and their corresponding sides are in the sa | ANS: the two conditions are corresponding angles being equal and corresponding sides being proportional. | CORRECT | sugg=- | -
+#194 | C10_MATH_CH6_Q008 | REF: Their corresponding angles are equal and their corresponding sides are in the sa | ANS: two polygons with the same number of sides are similar if and only if their corresponding angles are equal and their corresponding sides are in proportion. | CORRECT | sugg=- | -
+#195 | C10_MATH_CH6_Q015 | REF: RHS Similarity Criterion: If in two right triangles, the hypotenuse and one side | ANS: the rhs similarity criterion states that if the ratio of the corresponding sides of two triangles is equal and their corresponding angles are equal, then the triangles are similar. | INCORRECT | sugg=- | States an SAS/AAA-style rule, not RHS -> incorrect (196 SSS -> incorrect)
+#196 | C10_MATH_CH6_Q015 | REF: RHS Similarity Criterion: If in two right triangles, the hypotenuse and one side | ANS: the rhs similarity criterion states that two triangles are similar if their corresponding sides are proportional and their corresponding angles are equal. | INCORRECT | sugg=- | -
+#197 | C10_MATH_CH7_Q002 | REF: 39; 39 km | ANS: final answer: $ \sqrt{36^2 + 15^2} $ | PARTIAL | sugg=- | Unevaluated sqrt(36^2+15^2), second part missing -> partial
+#198 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: (i) rhombus, (ii) not a parallelogram, (iii) rectangle. | INCORRECT | sugg=- | -
+#199 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: (i) rhombus, (ii) not a quadrilateral, (iii) parallelogram. | PARTIAL | sugg=- | (i) wrong, (ii)(iii) right -> partial
+#200 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: the quadrilateral is not a parallelogram, not a square, and not a rectangle. | INCORRECT | sugg=- | -
+#201 | C10_MATH_CH7_Q006 | REF: (- 7, 0) | ANS: final answer: the point on the x-axis which is equidistant from (2, -5) and (-2, 9) is (-7, 0). | CORRECT | sugg=c | -
+#202 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: final answer: x = 4, -4, qr = √41, pr = √17 or √97 | PARTIAL | sugg=p | x and QR right, PR wrong -> partial (203 same)
+#203 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: the values of $ x $ are $ \pm 4 $, and the distances qr and pr are both $ \sqrt{41} $. | PARTIAL | sugg=p | -
+#204 | C10_MATH_CH7_Q009 | REF: 3x + y - 5 = 0 | ANS: final answer: $3x + y = 5$ | CORRECT | sugg=c | -
+#205 | C10_MATH_CH7_Q009 | REF: 3x + y - 5 = 0 | ANS: the relation between $ x $ and $ y $ is $ -12x - 4y + 20 = 0 $. | CORRECT | sugg=- | -
+#206 | C10_MATH_CH7_Q011 | REF: (2, -5/3) and (0, -7/3). | ANS: the coordinates of the points of trisection are $ (2, -\frac{5}{3}) $ and $ (0, -\frac{7}{3}) $. | CORRECT | sugg=c | -
+#207 | C10_MATH_CH7_Q012 | REF: 2 : 7. | ANS: final answer: the point (-1, 6) divides the line segment joining (-3, 10) and (6, -8) in the ratio 2:5. | INCORRECT | sugg=- | -
+#208 | C10_MATH_CH7_Q012 | REF: 2 : 7. | ANS: the ratio is $2:7$. | CORRECT | sugg=c | -
+#209 | C10_MATH_CH7_Q012 | REF: 2 : 7. | ANS: the ratio is 2 : 7. | CORRECT | sugg=c | -
+#210 | C10_MATH_CH7_Q013 | REF: 1 : 1; division point = (-3/2, 0). | ANS: final answer: the point of division is $ \left( -\frac{3}{2}, 0 \right) $ and the ratio is $ 1:1 $. | CORRECT | sugg=c | -
+#211 | C10_MATH_CH7_Q013 | REF: 1 : 1; division point = (-3/2, 0). | ANS: the ratio in which the x-axis divides the line segment is 1:1, and the coordinates of the point of division are $ \left( -\frac{3}{2}, 0 \right) $. | CORRECT | sugg=c | -
+#212 | C10_MATH_CH7_Q014 | REF: x = 6, y = 3. | ANS: x = 2, y = 3 | PARTIAL | sugg=- | y = 3 right, x = 2 wrong -> partial
+#213 | C10_MATH_CH8_Q003 | REF: cos A = sqrt(7)/4; tan A = 3/sqrt(7). | ANS: $\cos a = \frac{\sqrt{7}}{4}$ and $\tan a = \frac{3}{\sqrt{7}}$ | CORRECT | sugg=c | -
+#214 | C10_MATH_CH8_Q004 | REF: sin A = 15/17; sec A = 17/8. | ANS: final answer: $ \sin a = \frac{15}{17}, \sec a = \frac{17}{8} $ | CORRECT | sugg=c | -
+#215 | C10_MATH_CH8_Q004 | REF: sin A = 15/17; sec A = 17/8. | ANS: final answer: $\sin a = \frac{15}{17}$ and $\sec a = \frac{17}{8}$ | CORRECT | sugg=c | -
+#216 | C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cos | ANS: final answer: $\sec(\theta) = \frac{13}{12}, \cos(\theta) = \frac{12}{13}, \sin(\theta) = \pm \frac{5}{13}, \tan(\theta) = \pm \frac{5}{12}, \cot(\theta) = \mp \frac{12}{5}, \csc(\theta) = \pm \frac{1 | PARTIAL | sugg=p | Signs written as +/- and -/+ (ambiguous) -> partial
+#217 | C10_MATH_CH8_Q005 | REF: sin(theta) = 5/13; cos(theta) = 12/13; tan(theta) = 5/12; cot(theta) = 12/5; cos | ANS: final answer: cos(theta) = 12/13, sin(theta) = 5/13, tan(theta) = 5/12, cot(theta) = 12/5, cosec(theta) = 13/5 | CORRECT | sugg=p | All five ratios right -> correct (suggestion p overridden)
+#218 | C10_MATH_CH8_Q007 | REF: (i) 49/64; (ii) 49/64. | ANS: cot²(theta) = 49/64 | PARTIAL | sugg=p | Only (ii) -> partial
+#219 | C10_MATH_CH8_Q008 | REF: Yes. | ANS: $ \frac{1 - \tan^2 a}{1 + \tan^2 a} = \cos^2 a - \sin^2 a $, so the statement is true. | CORRECT | sugg=c | -
+#220 | C10_MATH_CH8_Q008 | REF: Yes. | ANS: both sides are equal. | CORRECT | sugg=- | -
+#221 | C10_MATH_CH8_Q009 | REF: (i) 1; (ii) 0. | ANS: final answer: 3/5, 4/5 | INCORRECT | sugg=i | -
+#222 | C10_MATH_CH8_Q009 | REF: (i) 1; (ii) 0. | ANS: final answer: sin a cos c + cos a sin c = 1, cos a cos c - sin a sin c = 0 | CORRECT | sugg=c | -
+#223 | C10_MATH_CH8_Q010 | REF: sin P = 12/13; cos P = 5/13; tan P = 12/5. | ANS: final answer: sin p = 24/7, cos p = 5/7, tan p = 24/5 | INCORRECT | sugg=- | -
+#224 | C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/ | ANS: (i) 1; (ii) 2; (iii) √3/2; (iv) 0; (v) 2 | PARTIAL | sugg=- | (iii),(iv),(v) wrong -> partial (225 same)
+#225 | C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/ | ANS: (i) 1; (ii) 2; (iii) √3; (iv) 0; (v) 5 | PARTIAL | sugg=- | -
+#226 | C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/ | ANS: final answer: $\frac{67}{6}$ | INCORRECT | sugg=i | -
+#227 | C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 15 degrees. | ANS: final answer: a = 45°, b = arctan(1/2) | CORRECT | sugg=c | B = arctan(1/2) = 26.565 deg is the correct value for the question text as stored; key says B=15 (see key_audit.md). Labelled c by precedent (earlier answers 26.565 were labelled c). TO BE REVISITED after key decision
+#228 | C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 15 degrees. | ANS: final answer: a = 60°, b = 30° | INCORRECT | sugg=i | -
+#229 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: $\sin a = \frac{1}{\sqrt{1 + \cot^2 a}}$, $\sec a = \sqrt{1 + \frac{1}{\cot^2 a}}$, $\tan a = \frac{1}{\cot a}$ | PARTIAL | sugg=i | sec A = sqrt(1+1/cot^2) wrong -> partial (precedent for sin and tan right, sec wrong)
+#230 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: final answer: $\sin a = \frac{1}{\cot a \sqrt{1 + \frac{1}{\cot^2 a}}}$, $\sec a = \frac{\sqrt{1 + \cot^2 a}}{\cot a}$, $\tan a = \frac{1}{\cot a}$ | CORRECT | sugg=i | sin A = 1/(cot A sqrt(1+1/cot^2 A)) = 1/sqrt(1+cot^2 A); all three right -> correct (suggestion i overridden); 231 same
+#231 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: final answer: $\sin a = \frac{1}{\sqrt{1 + \cot^2 a}}$, $\tan a = \frac{1}{\cot a}$, $\sec a = \frac{\sqrt{1 + \cot^2 a}}{\cot a}$ | CORRECT | sugg=i | -
+#232 | C10_MATH_CH9_Q001 | REF: 10 m | ANS: the height of the pole is $ 20 \times \sin 30^\circ = 10 $ meters. | CORRECT | sugg=- | -
+#233 | C10_MATH_CH9_Q002 | REF: 8*sqrt(3) m | ANS: final answer: the height of the tree is $ \frac{8\sqrt{3}}{3} $ meters. | INCORRECT | sugg=i | -
+#234 | C10_MATH_CH9_Q004 | REF: 10*sqrt(3) m | ANS: final answer: $10\sqrt{3}$ | CORRECT | sugg=c | -
+#235 | C10_MATH_CH9_Q006 | REF: 19*sqrt(3) m | ANS: final answer: $ 9.5 \sqrt{3} $ | INCORRECT | sugg=i | -
+#236 | C10_MATH_CH9_Q006 | REF: 19*sqrt(3) m | ANS: final answer: 19√3 | CORRECT | sugg=c | -
+#237 | C10_MATH_CH9_Q006 | REF: 19*sqrt(3) m | ANS: final answer: the distance he walked towards the building is approximately 33.03 meters. | INCORRECT | sugg=- | -
+#238 | C10_MATH_CH9_Q007 | REF: 20*(sqrt(3) - 1) m | ANS: final answer: $ 20\sqrt{3} $ | INCORRECT | sugg=i | -
+#239 | C10_MATH_CH9_Q008 | REF: 0.8*(sqrt(3) + 1) m | ANS: final answer: $ h = 0.8 (\sqrt{3} + 1) $ | CORRECT | sugg=c | -
+#240 | C10_MATH_CH9_Q008 | REF: 0.8*(sqrt(3) + 1) m | ANS: final answer: the height of the pedestal is $ 0.8 (\sqrt{3} + 1) $ meters. | CORRECT | sugg=c | -
+#241 | C10_MATH_CH9_Q010 | REF: 20*sqrt(3) m, 20 m, 60 m | ANS: the height of the poles is $ 20\sqrt{3} $ meters, and the distances of the point from the poles are 20 meters and 60 meters. | CORRECT | sugg=c | -
+#242 | C10_MATH_CH9_Q012 | REF: 7*(sqrt(3) + 1) m | ANS: final answer: $ 7 + 7\sqrt{3} $ | CORRECT | sugg=c | -
+#243 | C10_MATH_CH9_Q013 | REF: 75*(sqrt(3) - 1) m | ANS: final answer: $ 75 - \frac{75}{\sqrt{3}} $ | INCORRECT | sugg=i | 75 - 75/sqrt3 = 31.7 vs 54.9 -> incorrect
+#244 | C10_MATH_CH9_Q013 | REF: 75*(sqrt(3) - 1) m | ANS: final answer: $ 75(1 - \sqrt{3}) $ | INCORRECT | sugg=c | 75(1-sqrt3) is negative, a distance; sign wrong -> incorrect (suggestion c overridden)
+#245 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: final answer: the distance travelled by the balloon during the interval is 100.92 meters. | INCORRECT | sugg=- | -
+#246 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: final answer: the distance travelled by the balloon during the interval is approximately 100.92 meters. | INCORRECT | sugg=- | -
+#247 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: the balloon did not travel any distance. | INCORRECT | sugg=- | -
+#248 | C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: final answer: the time taken by the car to reach the foot of the tower from this point is 3 seconds. | CORRECT | sugg=c | -
+#249 | C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: final answer: the time taken by the car to reach the foot of the tower from this point is 9 seconds. | INCORRECT | sugg=i | -
+#250 | C10_MATH_CH9_Q015 | REF: 3 seconds | ANS: the problem is missing information to calculate the time taken by the car to reach the foot of the tower from the point where the angle of depression is 60 degrees. | INCORRECT | sugg=i | -

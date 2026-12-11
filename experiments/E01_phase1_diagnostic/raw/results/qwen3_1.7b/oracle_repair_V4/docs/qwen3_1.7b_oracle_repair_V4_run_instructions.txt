@@ -1,0 +1,70 @@
+Qwen3:1.7B Oracle Repair V4 — Local execution instructions
+
+Purpose
+-------
+Create a homogeneous, source-verified oracle condition for the previously insufficient oracle contexts without modifying the original 1,218-run experiment.
+
+Source policy
+-------------
+Only the supplied NCERT Class 10 Mathematics chapter PDFs and the NCERT-derived source chunks already used in this project were used.
+No web source, outside textbook, LLM-generated textbook passage, or new mathematical content was introduced.
+The original V3/V2 model outputs remain untouched.
+
+Repair scope
+------------
+155 repairable questions:
+  155 oracle runs
+  59 oracle_plus_distractor runs
+  = 214 expected new Qwen3:1.7B runs
+
+One question is intentionally unresolved:
+  C10_MATH_CH12_Q001
+It depends on the Class IX cuboid total-surface-area formula, which the supplied Class 10 Ch12 PDF only identifies as prior knowledge and does not explicitly provide. Do not fabricate that formula into the oracle context.
+
+STEP A — smoke test
+-------------------
+Use the smoke benchmark:
+  qwen3_1.7b_oracle_repair_smoke10_V4.csv
+
+Run:
+
+python run_pilot.py --benchmark qwen3_1.7b_oracle_repair_smoke10_V4.csv --models qwen3:1.7b --conditions oracle,oracle_plus_distractor --out qwen3_1.7b_oracle_repair_smoke10_V4_results.csv --seed 42 --num-ctx 8192
+
+Expected smoke rows:
+  10 oracle
+  10 oracle_plus_distractor
+  total = 20 rows
+
+Before continuing, manually inspect the 10 repaired oracle contexts. Each must contain directly applicable NCERT method/formula/theorem evidence and no exact copy of the target exercise question.
+
+STEP B — full repair
+--------------------
+Run:
+
+python run_pilot.py --benchmark qwen3_1.7b_oracle_repair_benchmark_V4.csv --models qwen3:1.7b --conditions oracle,oracle_plus_distractor --out qwen3_1.7b_oracle_repair_V4_raw.csv --seed 42 --num-ctx 8192
+
+Expected rows:
+  155 oracle
+  59 oracle_plus_distractor
+  total = 214 rows
+
+Do not overwrite V3 or any earlier results file.
+
+STEP C — validate
+-----------------
+Check:
+  214 rows
+  214 unique run_ids
+  155 oracle
+  59 oracle_plus_distractor
+  0 empty model_response
+  0 API/error rows
+  0 unexpected question IDs
+  0 unexpected conditions
+  0 truncation unless explicitly observed and investigated
+
+Then manually inspect the new oracle responses before merging them into a V4 analysis dataset.
+
+Important
+---------
+These new runs are a repair experiment. They are not a replacement for the historical original 1,218 rows.

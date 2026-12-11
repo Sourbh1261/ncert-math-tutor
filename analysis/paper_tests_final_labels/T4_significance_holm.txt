@@ -1,0 +1,63 @@
+McNemar exact tests (two-sided). b/c = questions only the first / only the second model got right.
+Holm correction is applied within each family of comparisons.
+
+=== F1: Ours vs every other model, pooled over all 7 conditions ===
+  Ours vs Base                                   143/154  p=0.5618  p_holm=1.0000
+  Ours vs Plain SFT                              166/123  p=0.0134  p_holm=0.1335
+  Ours vs RAFT                                    95/107  p=0.4390  p_holm=1.0000
+  Ours vs CoN                                    105/104  p=1.0000  p_holm=1.0000
+  Ours vs Trust-Align                             88/121  p=0.0266  p_holm=0.2396
+  Ours vs No-labels                               84/121  p=0.0117  p_holm=0.1291
+  Ours vs Ours-3ep                               133/111  p=0.1787  p_holm=1.0000
+  Ours vs No-labels (seed 7)                      83/109  p=0.0709  p_holm=0.4964
+  Ours vs Ours (seed 7)                          170/96   p=0.0000  p_holm=0.0001 *
+  Ours vs No-labels (seed 13)                    108/115  p=0.6879  p_holm=1.0000
+  Ours vs Ours (seed 13)                         130/118  p=0.4849  p_holm=1.0000
+  Ours vs Plain SFT (seed 7)                     177/115  p=0.0003  p_holm=0.0041 *
+  Ours vs Plain SFT (seed 13)                    171/136  p=0.0521  p_holm=0.4172
+
+=== F2: Ours vs Base, per condition ===
+  Closed                                          16/33   p=0.0213  p_holm=0.1491
+  RAG-1                                           28/29   p=1.0000  p_holm=1.0000
+  RAG-3                                           28/24   p=0.6778  p_holm=1.0000
+  RAG-5                                           28/29   p=1.0000  p_holm=1.0000
+  Oracle                                          19/21   p=0.8746  p_holm=1.0000
+  Distr                                           10/10   p=1.0000  p_holm=1.0000
+  Orc+Dis                                         14/8    p=0.2863  p_holm=1.0000
+
+=== F3: retrieval effect within each model (RAG-3 vs own closed book) ===
+  Base: closed->RAG-3 (lost/gained)               36/13   p=0.0014  p_holm=0.0252 *
+  Plain SFT: closed->RAG-3 (lost/gained)          29/17   p=0.1038  p_holm=1.0000
+  RAFT: closed->RAG-3 (lost/gained)               15/23   p=0.2559  p_holm=1.0000
+  CoN: closed->RAG-3 (lost/gained)                14/19   p=0.4869  p_holm=1.0000
+  Trust-Align: closed->RAG-3 (lost/gained)        16/21   p=0.5114  p_holm=1.0000
+  No-labels: closed->RAG-3 (lost/gained)          14/21   p=0.3105  p_holm=1.0000
+  Ours: closed->RAG-3 (lost/gained)               19/17   p=0.8679  p_holm=1.0000
+  Ours-3ep: closed->RAG-3 (lost/gained)           25/18   p=0.3604  p_holm=1.0000
+  No-labels (seed 7): closed->RAG-3 (lost/gained)   16/19   p=0.7359  p_holm=1.0000
+  Ours (seed 7): closed->RAG-3 (lost/gained)      16/28   p=0.0961  p_holm=1.0000
+  No-labels (seed 13): closed->RAG-3 (lost/gained)   19/16   p=0.7359  p_holm=1.0000
+  Ours (seed 13): closed->RAG-3 (lost/gained)     21/28   p=0.3916  p_holm=1.0000
+  Plain SFT (seed 7): closed->RAG-3 (lost/gained)   31/14   p=0.0161  p_holm=0.2736
+  Plain SFT (seed 13): closed->RAG-3 (lost/gained)   30/29   p=1.0000  p_holm=1.0000
+  Llama Base: closed->RAG-3 (lost/gained)         28/17   p=0.1352  p_holm=1.0000
+  Llama Plain SFT: closed->RAG-3 (lost/gained)    36/18   p=0.0198  p_holm=0.3173
+  Llama No-labels: closed->RAG-3 (lost/gained)    23/24   p=1.0000  p_holm=1.0000
+  Plain SFT 4ep: closed->RAG-3 (lost/gained)      27/15   p=0.0884  p_holm=1.0000
+
+=== F4: 41 wrong-method questions, Oracle+Distractor, Ours vs others ===
+  Ours vs Base                                    11/2    p=0.0225  p_holm=0.1572
+  Ours vs Plain SFT                               11/0    p=0.0010  p_holm=0.0117 *
+  Ours vs RAFT                                     6/1    p=0.1250  p_holm=0.2500
+  Ours vs CoN                                      6/0    p=0.0312  p_holm=0.1875
+  Ours vs Trust-Align                              6/0    p=0.0312  p_holm=0.1875
+  Ours vs No-labels                                7/0    p=0.0156  p_holm=0.1250
+  Ours vs Ours-3ep                                10/1    p=0.0117  p_holm=0.1055
+  Ours vs No-labels (seed 7)                       5/1    p=0.2188  p_holm=0.2500
+  Ours vs Ours (seed 7)                           13/0    p=0.0002  p_holm=0.0032 *
+  Ours vs No-labels (seed 13)                      5/0    p=0.0625  p_holm=0.2500
+  Ours vs Ours (seed 13)                           7/1    p=0.0703  p_holm=0.2500
+  Ours vs Plain SFT (seed 7)                       8/0    p=0.0078  p_holm=0.0781
+  Ours vs Plain SFT (seed 13)                     11/0    p=0.0010  p_holm=0.0117 *
+
+* = significant at 0.05 after Holm correction

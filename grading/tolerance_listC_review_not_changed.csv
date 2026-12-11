@@ -1,0 +1,144 @@
+﻿entry,question,key,"answer (label c, outside rule, several numbers)"
+62,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"final answer: the hcf of 17, 23, and 29 is 1, and the lcm is 17 × 23 × 29."
+64,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"the hcf of 17, 23, and 29 is 1 and the lcm is 17 × 23 × 29."
+65,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"hcf = 1, lcm = 17 × 23 × 29"
+66,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"final answer: hcf = 1, lcm = 17 × 23 × 29"
+67,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"final answer: the hcf of 17, 23, and 29 is 1 and the lcm is 17 × 23 × 29."
+253,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent with infinitely many solutions.
+604,C10_MATH_CH7_Q006,"(- 7, 0)","(-7, 0)"
+607,C10_MATH_CH7_Q007,"- 9, 3",final answer: $ y = 3 $ or $ y = -9 $
+608,C10_MATH_CH7_Q007,"- 9, 3",final answer: the values of $ y $ are 3 and -9.
+609,C10_MATH_CH7_Q007,"- 9, 3","3, -9"
+620,C10_MATH_CH7_Q009,3x + y - 5 = 0,the relation between x and y is $ 3x + y = 5 $.
+623,C10_MATH_CH7_Q009,3x + y - 5 = 0,3x + y = 5
+683,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,final answer: $ \sin a = \frac{15}{17} $ and $ \sec a = \frac{17}{8} $
+685,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,final answer: $ \sin a = \frac{15}{17} $ and $ \sec a = \frac{17}{8} $.
+724,C10_MATH_CH8_Q010,sin P = 12/13; cos P = 5/13; tan P = 12/5.,"final answer: sin p = $\frac{12}{13}$, cos p = $\frac{5}{13}$, tan p = $\frac{12}{5}$"
+829,C10_MATH_CH9_Q009,50/3 m,final answer: the height of the building is $ \frac{50}{3} $ meters.
+830,C10_MATH_CH9_Q009,50/3 m,final answer: $ \frac{50}{3} $
+1411,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,final answer: the probability of drawing a red ball is $ \frac{3}{8} $ and the probability of drawin
+1412,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,final answer: the probability that the ball drawn is red is $ \frac{3}{8} $ and the probability that
+1413,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,final answer: the probability that the ball drawn is red is $\frac{3}{8}$ and the probability that t
+1415,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"final answer: the probability that the marble taken out is red is $\frac{5}{17}$, the probability th"
+1416,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"final answer: $\frac{5}{17}, \frac{8}{17}, \frac{13}{17}$"
+1418,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"final answer: the probability that the marble taken out will be red is $ \frac{5}{17} $, white is $ "
+1420,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,"(i) $\frac{5}{9}$, (ii) $\frac{17}{18}$"
+1422,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,final answer: the probability that the coin will be a 50 p coin is $ \frac{5}{9} $ and the probabili
+1423,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,"(i) $\frac{100}{180}$, (ii) $\frac{170}{180}$"
+1427,C10_MATH_CH14_Q011,5/13.,final answer: probability that the fish taken out is a male fish is $\frac{5}{13}$.
+1428,C10_MATH_CH14_Q011,5/13.,probability that the fish taken out is a male fish is $\frac{5}{13}$.
+1429,C10_MATH_CH14_Q011,5/13.,$\frac{5}{13}$
+1430,C10_MATH_CH14_Q011,5/13.,probability that the fish taken out is a male fish is $ \frac{5}{13} $.
+1431,C10_MATH_CH14_Q011,5/13.,the probability that the fish taken out is a male fish is $\frac{5}{13}$.
+1442,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"final answer: the probability of getting a prime number is $ \frac{1}{2} $, the probability of getti"
+1444,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"final answer: the probability of getting a prime number is $ \frac{1}{2} $, the probability of getti"
+1445,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"final answer: the probability of getting a prime number is $\frac{1}{2}$, the probability of getting"
+1452,C10_MATH_CH14_Q015,(i) 1/5; (ii) (a) 1/4; (b) 0.,"(i) $ \frac{1}{5} $, (ii) (a) $ \frac{1}{4} $, (b) 0"
+1508,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent with infinite solutions.
+1510,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent with infinitely many solutions
+1612,C10_MATH_CH7_Q007,"- 9, 3",y = 3 or y = -9
+1962,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"lcm = 17 × 23 × 29, hcf = 1"
+1965,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"17, 23, 29; 1; 17 × 23 × 29"
+2110,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent; all real numbers
+2118,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x","consistent, infinitely many solutions"
+2119,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x","consistent, infinite solutions"
+2121,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x","consistent, infinite solutions."
+2421,C10_MATH_CH7_Q007,"- 9, 3","y = 3, -9"
+2422,C10_MATH_CH7_Q007,"- 9, 3",y = -3 + 6 or y = -3 - 6
+2443,C10_MATH_CH7_Q009,3x + y - 5 = 0,y = 5 - 3x
+2496,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,"sin a = (15)/(17), sec a = (17)/(8)"
+2526,C10_MATH_CH8_Q007,(i) 49/64; (ii) 49/64.,(i) (49)/(64) (ii) (49)/(64)
+3549,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,"(i) (5)/(9), (ii) (17)/(18)"
+3628,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",infinitely many solutions
+3629,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent; solution set is all real numbers.
+3655,C10_MATH_CH4_Q013,1/4 and 1/4,(1)/(4)
+3878,C10_MATH_CH9_Q009,50/3 m,(50)/(3)
+4271,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x","** consistent, infinite solutions."
+4276,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent; solution set: all real numbers
+4397,C10_MATH_CH7_Q009,3x + y - 5 = 0,** 3x + y = 5
+4793,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",infinitely many solutions.
+4846,C10_MATH_CH7_Q006,"(- 7, 0)","(−7, 0)"
+4847,C10_MATH_CH7_Q007,"- 9, 3","3,-9"
+4848,C10_MATH_CH7_Q007,"- 9, 3",-3 +6 = 3 and -3 -6 = -9
+5169,C10_MATH_CH5_Q010,64,12 + 26*(94 / 47)
+5207,C10_MATH_CH7_Q007,"- 9, 3","y = -9, 3"
+5208,C10_MATH_CH7_Q007,"- 9, 3","-9, 3"
+5401,C10_MATH_CH13_Q014,Mode = 4608.7 runs,(4000 + (14)/(23) * 1000)
+5413,C10_MATH_CH14_Q011,5/13.,(5)/(13)
+5512,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"17 × 23 × 29, hcf = 1"
+5706,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the pair is consistent and has infinitely many distinct common solutions.
+5713,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",consistent with infinite solutions
+5829,C10_MATH_CH4_Q012,3/2 and -2,"(3)/(2), (-2)"
+5840,C10_MATH_CH4_Q013,1/4 and 1/4,final answer: (1)/(4)
+6203,C10_MATH_CH7_Q006,"(- 7, 0)","(-7,0)"
+6207,C10_MATH_CH7_Q007,"- 9, 3",y = -9 or y = 3.
+6209,C10_MATH_CH7_Q007,"- 9, 3","(-9, 3)"
+6212,C10_MATH_CH7_Q007,"- 9, 3","y = 3, y = -9"
+6262,C10_MATH_CH7_Q012,2 : 7.,2/7
+6354,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,"(15)/(17), (17)/(8)"
+7514,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"(i) (5)/(17), (ii) (8)/(17), (iii) (13)/(17)"
+7547,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"(i) ½ , (ii) ½ , (iii) ½"
+7564,C10_MATH_CH14_Q015,(i) 1/5; (ii) (a) 1/4; (b) 0.,the probability that the card is the queen is 20% and the probability that the second card picked up
+8002,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,"(i) $ \frac{3}{8} $, (ii) $ \frac{5}{8} $"
+8005,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"(i) $\frac{5}{17}$, (ii) $\frac{8}{17}$, (iii) $\frac{13}{17}$"
+8009,C10_MATH_CH14_Q011,5/13.,$ \frac{5}{13} $
+8037,C10_MATH_CH1_Q012,22338,(306 × 657) / 9
+8110,C10_MATH_CH4_Q012,3/2 and -2,"$\frac{3}{2}, -2$"
+8112,C10_MATH_CH4_Q013,1/4 and 1/4,the roots are $\frac{1}{4}$ and $\frac{1}{4}$.
+8182,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,"final answer: sin a = $\frac{15}{17}$, sec a = $\frac{17}{8}$"
+8228,C10_MATH_CH9_Q009,50/3 m,the height of the building is $ \frac{50}{3} $ meters.
+8284,C10_MATH_CH4_Q012,3/2 and -2,the roots are $ \frac{3}{2} $ and $ -2 $.
+8369,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the pair is consistent with infinitely many solutions.
+8395,C10_MATH_CH7_Q007,"- 9, 3",the values of y are 3 and -9.
+8451,C10_MATH_CH7_Q007,"- 9, 3",y = 3 and y = -9
+8522,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,"(i) $\frac{3}{8}$, (ii) $\frac{5}{8}$"
+8556,C10_MATH_CH9_Q009,50/3 m,the height of the building is $\frac{50}{3}$ meters.
+8633,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,final answer: the probability of drawing a red ball is $\frac{3}{8}$ and the probability of drawing 
+8634,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"the probability that the marble taken out will be red is $ \frac{5}{17} $, the probability that it w"
+8635,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"the probability of getting a prime number is $ \frac{1}{2} $, the probability of getting a number be"
+8646,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"hcf = 1, lcm = 17 × 23 × 29."
+8666,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the pair is consistent and has infinitely many solutions.
+8693,C10_MATH_CH7_Q006,"(- 7, 0)","the point on the x-axis equidistant from $(2, -5)$ and $(-2, 9)$ is $(-7, 0)$."
+8711,C10_MATH_CH8_Q010,sin P = 12/13; cos P = 5/13; tan P = 12/5.,"final answer: $ \sin p = \frac{12}{13}, \cos p = \frac{5}{13}, \tan p = \frac{12}{5} $"
+8900,C10_MATH_CH13_Q009,69.43 %,486⁄7.
+8941,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,"(i) $ \frac{3}{8} $, (ii) $ \frac{5}{8} $."
+8946,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"(i) $ \frac{5}{17} $, (ii) $ \frac{8}{17} $, (iii) $ \frac{13}{17} $."
+8950,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,"(i) $ \frac{5}{9} $, (ii) $ \frac{17}{18} $."
+8966,C10_MATH_CH14_Q015,(i) 1/5; (ii) (a) 1/4; (b) 0.,"(i) $ \frac{1}{5} $, (ii) (a) $ \frac{1}{4} $, (b) $ 0 $"
+8997,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,hcf = 1 and lcm = 17×23×29.
+9116,C10_MATH_CH4_Q013,1/4 and 1/4,final answer: $\boxed{\dfrac{1}{4}}$
+9226,C10_MATH_CH7_Q007,"- 9, 3",y = 3 and y = -9.
+9231,C10_MATH_CH7_Q009,3x + y - 5 = 0,$ y = 5 - 3x $
+9234,C10_MATH_CH7_Q009,3x + y - 5 = 0,y = -3x + 5.
+9264,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,sin a = $\frac{15}{17}$ and sec a = $\frac{17}{8}$.
+9324,C10_MATH_CH9_Q009,50/3 m,final answer: $ \frac{50}{3} $ meters.
+9393,C10_MATH_CH14_Q011,5/13.,final answer: probability = $\frac{5}{13}$
+9600,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,final answer: the probability of drawing a red ball is $ \frac{3}{8} $ and the probability of drawin
+9601,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"final answer: the probability of drawing a red marble is $ \frac{5}{17} $, the probability of drawin"
+9602,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"the probability that the marble taken out will be red is $ \frac{5}{17} $, the probability that the "
+9606,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,final answer: $\frac{5}{9}$ and $\frac{17}{18}$
+9608,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"final answer: the probability of getting a prime number is $\frac{1}{2}$, the probability of getting"
+9636,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"the lcm of 17, 23, and 29 is 17 × 23 × 29, and the hcf is 1."
+9685,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the pair of equations is consistent and has infinitely many solutions.
+9768,C10_MATH_CH7_Q007,"- 9, 3",$ y = 3 $ or $ y = -9 $
+9769,C10_MATH_CH7_Q007,"- 9, 3","final answer: $ y = 3, -9 $"
+9823,C10_MATH_CH9_Q009,50/3 m,the height of the building is $\dfrac{50}{3}$ meters.
+9922,C10_MATH_CH7_Q009,3x + y - 5 = 0,final answer: $ -12x - 4y + 20 = 0 $
+10062,C10_MATH_CH14_Q011,5/13.,final answer: probability is $\frac{5}{13}$
+10082,C10_MATH_CH1_Q012,22338,$\frac{306 \times 657}{9}$
+10147,C10_MATH_CH7_Q009,3x + y - 5 = 0,final answer: $3x + y = 5$
+10148,C10_MATH_CH7_Q009,3x + y - 5 = 0,the relation between $ x $ and $ y $ is $ -12x - 4y + 20 = 0 $.
+10157,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,"final answer: $ \sin a = \frac{15}{17}, \sec a = \frac{17}{8} $"
+10158,C10_MATH_CH8_Q004,sin A = 15/17; sec A = 17/8.,final answer: $\sin a = \frac{15}{17}$ and $\sec a = \frac{17}{8}$
+10294,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the equations are consistent with infinitely many solutions.
+10295,C10_MATH_CH3_Q010,"Consistent; infinitely many solutions, y = 5 - x",the pair of equations is consistent with infinitely many solutions.
+10334,C10_MATH_CH7_Q006,"(- 7, 0)",-7
+10511,C10_MATH_CH14_Q008,(i) 3/8; (ii) 5/8.,"final answer: $\frac{3}{8}, \frac{5}{8}$"
+10513,C10_MATH_CH14_Q009,(i) 5/17; (ii) 8/17; (iii) 13/17.,"final answer: $ \frac{5}{17}, \frac{8}{17}, \frac{13}{17} $"
+10516,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,"final answer: $\frac{5}{9}$, $\frac{17}{18}$"
+10517,C10_MATH_CH14_Q010,(i) 5/9; (ii) 17/18.,final answer: the probability that the coin will be a 50 p coin is $\frac{5}{9}$ and the probability
+10521,C10_MATH_CH14_Q013,(i) 1/2; (ii) 1/2; (iii) 1/2.,"final answer: the probability of getting a prime number, a number between 2 and 6, and an odd number"
+10550,C10_MATH_CH1_Q010,LCM = 11339; HCF = 1,"the hcf of 17, 23, and 29 is 1, and the lcm is 17 × 23 × 29."
+10629,C10_MATH_CH7_Q006,"(- 7, 0)",final answer: -7
+10630,C10_MATH_CH7_Q007,"- 9, 3",y = 3 \text{ or } y = -9
+10635,C10_MATH_CH7_Q009,3x + y - 5 = 0,final answer: $ 3x + y = 5 $

@@ -1,0 +1,19 @@
+Pooled over all available training seeds (each model x question counted once per seed).
+McNemar exact test; lost = right closed-book but wrong with retrieval.
+
+=== A. Closed book -> RAG, within each training style ===
+  Plain SFT (3 seeds)      RAG-1  lost   86  gained   57  p=0.01889
+  Plain SFT (3 seeds)      RAG-3  lost   90  gained   60  p=0.01760
+  Plain SFT (3 seeds)      RAG-5  lost  113  gained   51  p=0.00000
+  No-labels (3 seeds)      RAG-1  lost   40  gained   46  p=0.59004
+  No-labels (3 seeds)      RAG-3  lost   49  gained   56  p=0.55839
+  No-labels (3 seeds)      RAG-5  lost   50  gained   58  p=0.50077
+  Ours (3 seeds)           RAG-1  lost   60  gained   54  p=0.63977
+  Ours (3 seeds)           RAG-3  lost   56  gained   73  p=0.15865
+  Ours (3 seeds)           RAG-5  lost   64  gained   61  p=0.85812
+
+=== B. No-labels vs Plain SFT, same seed paired (passages in training vs not) ===
+  Closed book          No-labels only   67  Plain SFT only   65  p=0.93068
+  RAG-1/3/5 pooled     No-labels only  303  Plain SFT only  155  p=0.00000
+  Distractor           No-labels only   50  Plain SFT only   14  p=0.00001
+  Oracle               No-labels only   68  Plain SFT only   58  p=0.42279

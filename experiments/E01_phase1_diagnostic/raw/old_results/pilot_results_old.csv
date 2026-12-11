@@ -1,0 +1,879 @@
+run_id,timestamp,question_id,question_type,evidence_structure,model,condition,retrieval_method,top_k,retrieved_chunk_ids,retrieval_scores,gold_chunk_ids_auto,gold_in_top_k,gold_rank,context_text,prompt_tokens,truncated,model_response,final_answer_extracted,correctness_auto,correctness_manual,failure_type_manual,latency_s,notes
+qwen3:1.7b|pilot_q01|closed_book,2026-09-29T00:58:15,pilot_q01,conceptual_definition,definition,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,n/a,,,136,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a \neq 0 $ and $ a $, $ b $, $ c $ are real numbers. It is a second-degree polynomial equation, meaning the highest power of $ x $ is 2.
+
+Final answer: $ ax^2 + bx + c = 0 $, where $ a \neq 0 $.","$ ax^2 + bx + c = 0 $, where $ a \neq 0 $.",needs_manual,,,33.6,
+qwen3:1.7b|pilot_q01|rag_k1,2026-09-29T00:58:18,pilot_q01,conceptual_definition,definition,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH3_c0004,0.6632,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,yes,1,,310,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a $, $ b $, and $ c $ are real numbers and $ a \neq 0 $. 
+
+Final answer: $ ax^2 + bx + c = 0 $",$ ax^2 + bx + c = 0 $,needs_manual,,,3.31,
+qwen3:1.7b|pilot_q01|rag_k3,2026-09-29T00:58:21,pilot_q01,conceptual_definition,definition,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0003,0.6632;0.6358;0.583,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,yes,1,,696,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a $, $ b $, and $ c $ are real numbers and $ a \neq 0 $. This equation represents a parabola, and the solutions to the equation are the roots of the quadratic.
+
+Final answer: 2",2,needs_manual,,,3.27,
+qwen3:1.7b|pilot_q01|rag_k5,2026-09-29T00:58:25,pilot_q01,conceptual_definition,definition,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0003;C10_MATH_CH3_c0040;C10_MATH_CH3_c0029,0.6632;0.6358;0.583;0.5779;0.5502,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,yes,1,,1047,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a $, $ b $, and $ c $ are real numbers and $ a \neq 0 $. This equation represents a parabola, and the solutions to the equation are called the roots or solutions of the quadratic equation.
+
+Final answer: 2",2,needs_manual,,,3.32,
+qwen3:1.7b|pilot_q01|oracle,2026-09-29T00:58:28,pilot_q01,conceptual_definition,definition,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,n/a,,,239,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a $, $ b $, and $ c $ are real numbers and $ a \neq 0 $. 
+
+Final answer: $ ax^2 + bx + c = 0 $",$ ax^2 + bx + c = 0 $,needs_manual,,,3.01,
+qwen3:1.7b|pilot_q01|distractor,2026-09-29T00:58:31,pilot_q01,conceptual_definition,definition,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,n/a,,,218,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a \neq 0 $, and $ a $, $ b $, and $ c $ are constants. It is a second-degree polynomial equation in $ x $.
+
+Final answer: A quadratic equation in the variable $ x $ is of the form $ ax^2 + bx + c = 0 $, where $ a \neq 0 $.","A quadratic equation in the variable $ x $ is of the form $ ax^2 + bx + c = 0 $, where $ a \neq 0 $.",needs_manual,,,3.4,
+qwen3:1.7b|pilot_q01|oracle_plus_distractor,2026-09-29T00:58:34,pilot_q01,conceptual_definition,definition,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0000;C10_MATH_CH3_c0001;C10_MATH_CH3_c0002;C10_MATH_CH3_c0004;C10_MATH_CH3_c0005;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0017;C10_MATH_CH3_c0018;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040;C10_MATH_CH3_c0041,n/a,,,334,no,"A quadratic equation in the variable $ x $ is an equation of the form $ ax^2 + bx + c = 0 $, where $ a $, $ b $, and $ c $ are real numbers and $ a \neq 0 $.
+
+Final answer: $ ax^2 + bx + c = 0 $",$ ax^2 + bx + c = 0 $,needs_manual,,,3.17,
+qwen3:1.7b|pilot_q02|closed_book,2026-09-29T00:58:41,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,n/a,,,150,no,"To check whether the equation $(x - 2)^2 + 1 = 2x - 3$ is a quadratic equation, we need to simplify it and determine its highest power of $x$.
+
+### Step 1: Expand the left-hand side
+$$
+(x - 2)^2 + 1 = x^2 - 4x + 4 + 1 = x^2 - 4x + 5
+$$
+
+### Step 2: Rewrite the equation
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+### Step 3: Bring all terms to one side
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+$$
+x^2 - 6x + 8 = 0
+$$
+
+### Step 4: Identify the type of equation
+The equation is now in the form $ax^2 + bx + c = 0$, where $a = 1$, $b = -6$, and $c = 8$. Since the highest power of $x$ is 2, it is a **quadratic equation**.
+
+### Final answer:
+Final answer: 2",Final answer: 2,needs_manual,,,4.91,
+qwen3:1.7b|pilot_q02|rag_k1,2026-09-29T00:58:46,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH3_c0023,0.7026,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,no,,,344,no,"To determine whether the equation $(x - 2)^2 + 1 = 2x - 3$ is a quadratic equation, we simplify it step by step.
+
+### Step 1: Expand the left-hand side
+$$
+(x - 2)^2 + 1 = x^2 - 4x + 4 + 1 = x^2 - 4x + 5
+$$
+
+### Step 2: Rewrite the equation
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+### Step 3: Bring all terms to one side
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+$$
+x^2 - 6x + 8 = 0
+$$
+
+### Step 4: Identify the type of equation
+The equation is now in the standard quadratic form $ax^2 + bx + c = 0$, where $a = 1$, $b = -6$, and $c = 8$. Since it is a polynomial of degree 2, it is a **quadratic equation**.
+
+Final answer: $ \boxed{1} $",$ \boxed{1} $,needs_manual,,,4.79,
+qwen3:1.7b|pilot_q02|rag_k3,2026-09-29T00:58:50,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH3_c0023;C10_MATH_CH3_c0011;C10_MATH_CH3_c0014,0.7026;0.6562;0.6472,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,yes,2,,757,no,"To determine whether the equation $(x - 2)^2 + 1 = 2x - 3$ is a quadratic equation, we first simplify it:
+
+$$
+(x - 2)^2 + 1 = 2x - 3
+$$
+
+Expand the left-hand side:
+
+$$
+x^2 - 4x + 4 + 1 = 2x - 3
+$$
+
+Simplify:
+
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+Bring all terms to one side:
+
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+Combine like terms:
+
+$$
+x^2 - 6x + 8 = 0
+$$
+
+This is a quadratic equation in standard form $ax^2 + bx + c = 0$ with $a = 1$, $b = -6$, and $c = 8$. Therefore, it is a quadratic equation.
+
+Final answer: 2",2,needs_manual,,,4.56,
+qwen3:1.7b|pilot_q02|rag_k5,2026-09-29T00:58:55,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH3_c0023;C10_MATH_CH3_c0011;C10_MATH_CH3_c0014;C10_MATH_CH3_c0022;C10_MATH_CH3_c0010,0.7026;0.6562;0.6472;0.6117;0.6091,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,yes,2,,1181,no,"To determine whether the equation $(x - 2)^2 + 1 = 2x - 3$ is a quadratic equation, we first simplify it:
+
+$$
+(x - 2)^2 + 1 = 2x - 3
+$$
+
+Expanding the left-hand side:
+
+$$
+x^2 - 4x + 4 + 1 = 2x - 3
+$$
+
+Simplify:
+
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+Bring all terms to one side:
+
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+Combine like terms:
+
+$$
+x^2 - 6x + 8 = 0
+$$
+
+This is a quadratic equation in standard form $ax^2 + bx + c = 0$ with $a = 1$, $b = -6$, and $c = 8$. Therefore, it is a quadratic equation.
+
+Final answer: 1",1,needs_manual,,,4.64,
+qwen3:1.7b|pilot_q02|oracle,2026-09-29T00:58:59,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,n/a,,,257,no,"We are given the equation:  
+$$
+(x - 2)^2 + 1 = 2x - 3
+$$
+
+First, expand the left-hand side:
+$$
+(x - 2)^2 + 1 = x^2 - 4x + 4 + 1 = x^2 - 4x + 5
+$$
+
+Now, rewrite the equation:
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+Bring all terms to one side:
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+Simplify:
+$$
+x^2 - 6x + 8 = 0
+$$
+
+This is a quadratic equation in the form $ ax^2 + bx + c = 0 $, where $ a = 1 $, $ b = -6 $, and $ c = 8 $.
+
+Final answer: $ \boxed{0} $",$ \boxed{0} $,needs_manual,,,4.34,
+qwen3:1.7b|pilot_q02|distractor,2026-09-29T00:59:04,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,n/a,,,203,no,"To determine whether the equation $(x - 2)^2 + 1 = 2x - 3$ is a quadratic equation, we need to simplify it and check its highest degree term.
+
+### Step 1: Expand the left-hand side
+$$
+(x - 2)^2 + 1 = x^2 - 4x + 4 + 1 = x^2 - 4x + 5
+$$
+
+### Step 2: Rewrite the equation
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+### Step 3: Bring all terms to one side
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+$$
+x^2 - 6x + 8 = 0
+$$
+
+### Step 4: Identify the type of equation
+The equation is now in the form $ax^2 + bx + c = 0$, where $a = 1$, $b = -6$, and $c = 8$. Since the highest power of $x$ is 2, it is a **quadratic equation**.
+
+Final answer: $ \boxed{1} $",$ \boxed{1} $,needs_manual,,,4.81,
+qwen3:1.7b|pilot_q02|oracle_plus_distractor,2026-09-29T00:59:09,pilot_q02,worked_example,worked_derivation,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0010;C10_MATH_CH3_c0011;C10_MATH_CH3_c0012;C10_MATH_CH3_c0013;C10_MATH_CH3_c0014;C10_MATH_CH3_c0026,n/a,,,323,no,"We are given the equation:  
+$(x - 2)^2 + 1 = 2x - 3$
+
+First, expand the left-hand side:
+$$
+(x - 2)^2 + 1 = x^2 - 4x + 4 + 1 = x^2 - 4x + 5
+$$
+
+Now, rewrite the equation:
+$$
+x^2 - 4x + 5 = 2x - 3
+$$
+
+Bring all terms to one side:
+$$
+x^2 - 4x + 5 - 2x + 3 = 0
+$$
+
+Simplify:
+$$
+x^2 - 6x + 8 = 0
+$$
+
+This is a quadratic equation in the form $ax^2 + bx + c = 0$, where $a = 1$, $b = -6$, and $c = 8$. Since $a \neq 0$, it is indeed a quadratic equation.
+
+Final answer: 0",0,needs_manual,,,4.43,
+qwen3:1.7b|pilot_q03|closed_book,2026-09-29T01:06:30,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,n/a,,,154,no,"To find the discriminant of a quadratic equation of the form $ ax^2 + bx + c = 0 $, we use the formula:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+Given the equation:
+
+$$
+2x^2 - 4x + 3 = 0
+$$
+
+Here, $ a = 2 $, $ b = -4 $, and $ c = 3 $.
+
+Substitute into the discriminant formula:
+
+$$
+\Delta = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant $ \Delta < 0 $, the quadratic equation has **no real roots** and the roots are **complex**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,8.38,
+qwen3:1.7b|pilot_q03|rag_k1,2026-09-29T01:06:34,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH3_c0031,0.7151,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,yes,1,,323,no,"Given the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we identify the coefficients:
+
+- $ a = 2 $
+- $ b = -4 $
+- $ c = 3 $
+
+The discriminant $ D $ is calculated as:
+
+$$
+D = b^2 - 4ac
+$$
+
+Substituting the values:
+
+$$
+D = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant $ D = -8 < 0 $, the quadratic equation has **no real roots**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.11,
+qwen3:1.7b|pilot_q03|rag_k3,2026-09-29T01:06:39,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH3_c0031;C10_MATH_CH3_c0019;C10_MATH_CH3_c0029,0.7151;0.5939;0.5853,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,yes,1,,697,no,"To find the discriminant of the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we use the formula for the discriminant:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+Given:
+- $ a = 2 $
+- $ b = -4 $
+- $ c = 3 $
+
+Substitute into the formula:
+
+$$
+\Delta = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant $ \Delta = -8 < 0 $, the quadratic equation has **no real roots**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.61,
+qwen3:1.7b|pilot_q03|rag_k5,2026-09-29T01:06:44,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH3_c0031;C10_MATH_CH3_c0019;C10_MATH_CH3_c0029;C10_MATH_CH3_c0037;C10_MATH_CH3_c0022,0.7151;0.5939;0.5853;0.5835;0.5809,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,yes,1,,1121,no,"To find the discriminant of the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we use the formula for the discriminant of a quadratic equation $ ax^2 + bx + c = 0 $, which is $ \Delta = b^2 - 4ac $.
+
+Given:
+- $ a = 2 $
+- $ b = -4 $
+- $ c = 3 $
+
+Substitute into the discriminant formula:
+$$
+\Delta = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant $ \Delta = -8 < 0 $, the quadratic equation has **no real roots**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.95,
+qwen3:1.7b|pilot_q03|oracle,2026-09-29T01:06:48,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,n/a,,,259,no,"To find the discriminant of the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we use the formula for the discriminant of a quadratic equation $ ax^2 + bx + c = 0 $:
+
+$$
+\text{Discriminant} = b^2 - 4ac
+$$
+
+Given:
+- $ a = 2 $
+- $ b = -4 $
+- $ c = 3 $
+
+Substitute into the formula:
+
+$$
+\text{Discriminant} = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant is negative ($ -8 < 0 $), the quadratic equation has **no real roots**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.86,
+qwen3:1.7b|pilot_q03|distractor,2026-09-29T01:06:53,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,n/a,,,202,no,"To find the discriminant of the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we use the discriminant formula:
+
+$$
+\Delta = b^2 - 4ac
+$$
+
+Here, $ a = 2 $, $ b = -4 $, and $ c = 3 $.
+
+Substitute into the formula:
+
+$$
+\Delta = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant is negative, the quadratic equation has **no real roots** and the roots are **complex**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.14,
+qwen3:1.7b|pilot_q03|oracle_plus_distractor,2026-09-29T01:06:57,pilot_q03,direct_numerical,formula_plus_interpretation,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0011;C10_MATH_CH3_c0028;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0031;C10_MATH_CH3_c0032;C10_MATH_CH3_c0035;C10_MATH_CH3_c0037;C10_MATH_CH3_c0041;C10_MATH_CH4_c0010,n/a,,,320,no,"To find the discriminant of the quadratic equation $ 2x^2 - 4x + 3 = 0 $, we use the formula for the discriminant of a quadratic equation $ ax^2 + bx + c = 0 $:
+
+$$
+\text{Discriminant} = b^2 - 4ac
+$$
+
+Given:
+- $ a = 2 $
+- $ b = -4 $
+- $ c = 3 $
+
+Substitute into the discriminant formula:
+
+$$
+\text{Discriminant} = (-4)^2 - 4(2)(3) = 16 - 24 = -8
+$$
+
+Since the discriminant is negative ($ -8 < 0 $), the quadratic equation has **no real roots**.
+
+Final answer: $ \boxed{-8} $",$ \boxed{-8} $,needs_manual,,,4.74,
+qwen3:1.7b|pilot_q04|closed_book,2026-09-29T01:07:11,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,n/a,,,187,no,"To determine if it is possible to erect a pole on the boundary of a circular park such that the difference between its distances from two diametrically opposite gates A and B is 7 m, we can analyze the situation geometrically.
+
+Let the center of the circular park be at point O, and let the radius of the park be $ \frac{13}{2} = 6.5 $ m. Let the two diametrically opposite gates A and B be on the boundary of the circle.
+
+Let the pole be erected at a point P on the boundary of the circle. Let the distances from P to A and B be $ PA $ and $ PB $, respectively.
+
+We are given that:
+
+$$
+|PA - PB| = 7
+$$
+
+This is a classic geometric problem involving the properties of circles and distances from a point on the circle to two fixed points (gates).
+
+### Key Geometric Insight:
+For any point on the boundary of a circle, the difference of distances from two fixed points (gates) is constant and depends on the position of the point relative to the line joining the two gates.
+
+Let the line joining A and B be a diameter of the circle. Let the center of the circle be O, and let the length of the diameter AB be 13 m, so the radius is 6.5 m.
+
+Let the pole be at point P on the boundary of the circle. The difference $ |PA - PB| $ is constant and depends on the position of P on the circle.
+
+### Geometric Property:
+For any point P on the circle, the difference $ |PA - PB| $ is constant and equal to the length of the chord joining the two points where the circle intersects the line perpendicular to AB at the center O.
+
+This difference is equal to the length of the chord that is perpendicular to AB at the center, and its length is $ 2r \sin(\theta) $, where $ \theta $ is half the angle subtended by the chord at the center.
+
+However, in this case, we are given that $ |PA - PB| = 7 $, and we are to determine if such a point P exists on the circle.
+
+### Analysis:
+Let’s consider the maximum and minimum possible values of $ |PA - PB| $ for a point P on the circle.
+
+- The maximum value of $ |PA - PB| $ occurs when P is at the point on the circle where the distance to A is maximum and the distance to B is minimum.
+- The minimum value of $ |PA - PB| $ occurs when P is at the point on the circle where the distance to A is minimum and the distance to B is maximum.
+
+The maximum and minimum values of $ |PA - PB| $ are both equal to the diameter of the circle, i.e., 13 m.
+
+Thus, the difference $ |PA - PB| $ can range from 0 to 13 m.
+
+Since 7 m is within this range, it is **possible** to erect the pole such that the difference between its distances from A and B is 7 m.
+
+### Finding the Distances:
+Let’s assume the pole is erected at a point P on the circle such that $ |PA - PB| = 7 $.
+
+Using the geometric property, we can find the distances PA and PB.
+
+Let’s assume that the pole is at a point P such that $ PA = x $ and $ PB = x + 7 $.
+
+Since A and B are diametrically opposite, the line AB is a diameter of the circle, and P lies on the circle.
+
+Using the law of cosines in triangle PAB, we can find the distances.
+
+However, a simpler approach is to use the fact that the difference $ |PA - PB| = 7 $ is possible if the pole is placed at a point on the circle such that the distances to A and B differ by 7 m.
+
+Thus, the pole can be erected at such a point, and the distances from A and B will be 7 m apart.
+
+### Final Answer:
+Final answer: 7 m",Final answer: 7 m,needs_manual,,,12.0,
+qwen3:1.7b|pilot_q04|rag_k1,2026-09-29T01:07:21,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH3_c0033,0.831,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,yes,1,,352,no,"To determine if it is possible to erect the pole such that the difference in its distances from the two diametrically opposite gates A and B is 7 m, we analyze the situation geometrically.
+
+Let the circular park have a diameter of 13 m, so the radius is $ \frac{13}{2} = 6.5 $ m. The two gates A and B are diametrically opposite, so the distance between them is 13 m.
+
+Let the pole be at a point P on the boundary of the circle. Let the distance from P to gate B be $ x $ m, and the distance from P to gate A be $ y $ m. The problem states that the difference between these distances is 7 m:
+
+$$
+|AP - BP| = 7
+$$
+
+Since A and B are diametrically opposite, the total distance between them is 13 m. The point P lies on the boundary of the circle, so it is at a distance of 6.5 m from the center of the circle.
+
+Using the triangle inequality and the properties of circles, we can consider the following:
+
+- The maximum possible difference in distances from two points on a circle is the diameter (13 m), and the minimum is 0 (when P is midway between A and B).
+- The difference of distances from two fixed points (A and B) on a circle can vary between 0 and 13 m.
+
+Given that the difference is 7 m, which is less than 13 m, it is **possible** to erect the pole such that the difference in distances from A and B is 7 m.
+
+To find the specific distances from A and B, we can consider the following:
+
+Let the distance from P to B be $ x $, and the distance from P to A be $ x + 7 $ (since the difference is 7 m). The total distance between A and B is 13 m, and since A and B are diametrically opposite, the point P lies on the line segment AB or its extension.
+
+Let’s assume P lies on the line segment AB. Then:
+
+- The distance from P to A is $ x + 7 $
+- The distance from P to B is $ x $
+
+The total distance between A and B is 13 m, so:
+
+$$
+(x + 7) + x = 13
+$$
+
+$$
+2x + 7 = 13
+$$
+
+$$
+2x = 6 \Rightarrow x = 3
+$$
+
+So, the distance from P to B is 3 m, and the distance from P to A is $ 3 + 7 = 10 $ m.
+
+Final answer: The pole can be erected at a distance of 3 m from gate B and 10 m from gate A.  
+Final answer: 3 m and 10 m",3 m and 10 m,needs_manual,,,9.37,
+qwen3:1.7b|pilot_q04|rag_k3,2026-09-29T01:07:27,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034;C10_MATH_CH3_c0035,0.831;0.6638;0.6567,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,yes,1,,755,no,"To determine if the pole can be erected, we analyze the quadratic equation derived from the geometric setup:
+
+$$
+x^2 + 7x - 60 = 0
+$$
+
+We calculate the discriminant:
+
+$$
+\Delta = b^2 - 4ac = 7^2 - 4(1)(-60) = 49 + 240 = 289
+$$
+
+Since the discriminant is positive, the equation has two real roots. Therefore, the pole can be erected on the boundary of the park.
+
+Solving the quadratic equation using the quadratic formula:
+
+$$
+x = \frac{-b \pm \sqrt{\Delta}}{2a} = \frac{-7 \pm \sqrt{289}}{2} = \frac{-7 \pm 17}{2}
+$$
+
+This gives two solutions:
+
+$$
+x = \frac{-7 + 17}{2} = \frac{10}{2} = 5 \quad \text{or} \quad x = \frac{-7 - 17}{2} = \frac{-24}{2} = -12
+$$
+
+Since $ x $ represents the distance from gate B, it must be non-negative. Thus, $ x = -12 $ is not valid. The only valid solution is $ x = 5 $.
+
+Therefore, the pole should be erected at a distance of **5 meters** from gate B and **13 - 5 = 8 meters** from gate A.
+
+Final answer: 5 meters from gate B and 8 meters from gate A.",5 meters from gate B and 8 meters from gate A.,needs_manual,,,6.38,
+qwen3:1.7b|pilot_q04|rag_k5,2026-09-29T01:07:34,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034;C10_MATH_CH3_c0035;C10_MATH_CH3_c0036;C10_MATH_CH3_c0032,0.831;0.6638;0.6567;0.6149;0.558,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,yes,1,,1108,no,"To determine if the pole can be erected, we analyze the given situation using the geometric properties of a circle and the Pythagorean theorem.
+
+Let the diameter of the circular park be 13 m, so the radius is $ \frac{13}{2} = 6.5 $ m. Let the pole be at a distance $ x $ from gate B. Then, the distance from the pole to gate A is $ x + 7 $ (since the difference is 7 m). Using the Pythagorean theorem in triangle APB (where AB is the diameter):
+
+$$
+(x + 7)^2 + x^2 = 13^2
+$$
+
+$$
+x^2 + 14x + 49 + x^2 = 169
+$$
+
+$$
+2x^2 + 14x - 120 = 0
+$$
+
+$$
+x^2 + 7x - 60 = 0
+$$
+
+Solving this quadratic equation using the quadratic formula:
+
+$$
+x = \frac{-7 \pm \sqrt{7^2 - 4(1)(-60)}}{2} = \frac{-7 \pm \sqrt{49 + 240}}{2} = \frac{-7 \pm \sqrt{289}}{2}
+$$
+
+$$
+x = \frac{-7 \pm 17}{2}
+$$
+
+$$
+x = \frac{10}{2} = 5 \quad \text{or} \quad x = \frac{-24}{2} = -12
+$$
+
+Since distance cannot be negative, $ x = 5 $ is the valid solution. Therefore, the pole should be erected at a distance of 5 m from gate B and $ 13 - 5 = 8 $ m from gate A.
+
+Final answer: 5 m from gate B and 8 m from gate A.",5 m from gate B and 8 m from gate A.,needs_manual,,,7.04,
+qwen3:1.7b|pilot_q04|oracle,2026-09-29T01:07:41,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,n/a,,,342,no,"We are given a circular park with diameter 13 m, so the radius is $ \frac{13}{2} = 6.5 $ m. A pole is to be erected on the boundary of the park such that the difference between its distances from two diametrically opposite gates A and B is 7 m.
+
+Let the distance from gate B be $ x $ m, so the distance from gate A is $ x + 7 $ m. Since AB is a diameter, the triangle APB is a right triangle with right angle at P, by the property of a circle (angle inscribed in a semicircle).
+
+Using the Pythagorean theorem:
+
+$$
+(x + 7)^2 + x^2 = 13^2
+$$
+
+$$
+x^2 + 14x + 49 + x^2 = 169
+$$
+
+$$
+2x^2 + 14x + 49 - 169 = 0
+$$
+
+$$
+2x^2 + 14x - 120 = 0
+$$
+
+Divide by 2:
+
+$$
+x^2 + 7x - 60 = 0
+$$
+
+Solve using the quadratic formula:
+
+$$
+x = \frac{-7 \pm \sqrt{49 + 240}}{2} = \frac{-7 \pm \sqrt{289}}{2} = \frac{-7 \pm 17}{2}
+$$
+
+$$
+x = \frac{10}{2} = 5 \quad \text{or} \quad x = \frac{-24}{2} = -12
+$$
+
+Since $ x $ represents a distance, it must be positive. Thus, $ x = 5 $.
+
+Therefore, the pole is 5 m from gate B and $ 5 + 7 = 12 $ m from gate A.
+
+Final answer: 5 m from gate B and 12 m from gate A.",5 m from gate B and 12 m from gate A.,needs_manual,,,6.9,
+qwen3:1.7b|pilot_q04|distractor,2026-09-29T01:07:49,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,n/a,,,225,no,"We are given a circular park with a diameter of 13 m, so the radius is:
+
+$$
+r = \frac{13}{2} = 6.5 \text{ m}
+$$
+
+A pole is to be erected on the boundary of the park such that the difference between its distances from two diametrically opposite gates A and B is 7 m.
+
+Let’s denote the center of the circle as O, and let the pole be at a point P on the boundary of the circle. Let the distances from P to gates A and B be $ PA $ and $ PB $, respectively.
+
+Since A and B are diametrically opposite, the line AB is a diameter of the circle. The pole P lies on the boundary of the circle, so the distances PA and PB are chords of the circle.
+
+We are told that:
+
+$$
+|PA - PB| = 7
+$$
+
+Let’s consider the geometry of the situation. The maximum possible difference between the distances from any point on the circle to two fixed points (A and B) is the length of the diameter, which is 13 m. Since 7 < 13, it is **possible** for such a point P to exist.
+
+To find the actual distances, we can use the following geometric property: for any point P on the circle, the difference between the distances to two fixed points (A and B) is constant and equal to the length of the chord joining the two points. However, in this case, we are not given the exact positions of A and B, so we cannot directly compute the distances.
+
+Instead, we can use the following approach:
+
+Let’s assume that the pole is at a point P on the circle such that $ PA - PB = 7 $. Since the circle has a radius of 6.5 m, the maximum distance between two points on the circle is 13 m (the diameter), and the minimum is 0 (when P is at A or B).
+
+We can use the **chord length formula**:
+
+$$
+\text{Chord length} = 2r \sin\left(\frac{\theta}{2}\right)
+$$
+
+Where $ \theta $ is the central angle subtended by the chord.
+
+However, without knowing the exact positions of A and B, we cannot determine the exact distances PA and PB.
+
+Thus, the problem is **possible**, and the pole can be erected at some point on the boundary of the circle such that the difference between its distances from A and B is 7 m.
+
+Final answer: $\boxed{\text{Yes}}$",$\boxed{\text{Yes}}$,needs_manual,,,8.05,
+qwen3:1.7b|pilot_q04|oracle_plus_distractor,2026-09-29T01:07:56,pilot_q04,application_word_problem,geometry_to_quadratic_to_selection,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0033;C10_MATH_CH3_c0034,n/a,,,393,no,"We are given a circular park with diameter 13 m, so the radius is $ \frac{13}{2} = 6.5 $ m. A pole is to be erected on the boundary such that the difference between its distances from two diametrically opposite gates A and B is 7 m.
+
+Let the distance from gate B be $ x $ m, so the distance from gate A is $ x + 7 $ m. Since AB is a diameter, triangle APB is a right triangle with right angle at P, by Thales' theorem. Using the Pythagorean theorem:
+
+$$
+(x + 7)^2 + x^2 = 13^2
+$$
+
+$$
+x^2 + 14x + 49 + x^2 = 169
+$$
+
+$$
+2x^2 + 14x + 49 - 169 = 0
+$$
+
+$$
+2x^2 + 14x - 120 = 0
+$$
+
+Divide by 2:
+
+$$
+x^2 + 7x - 60 = 0
+$$
+
+Solve using the quadratic formula:
+
+$$
+x = \frac{-7 \pm \sqrt{49 + 240}}{2} = \frac{-7 \pm \sqrt{289}}{2} = \frac{-7 \pm 17}{2}
+$$
+
+$$
+x = \frac{10}{2} = 5 \quad \text{or} \quad x = \frac{-24}{2} = -12
+$$
+
+Since distance cannot be negative, $ x = 5 $ m. Therefore, the pole is 5 m from gate B and $ 5 + 7 = 12 $ m from gate A.
+
+Final answer: 5 m from gate B and 12 m from gate A.",5 m from gate B and 12 m from gate A.,needs_manual,,,6.8,
+qwen3:1.7b|pilot_q05|closed_book,2026-09-29T01:08:04,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,n/a,,,156,no,"To solve the pair of linear equations graphically:
+
+1. **Equation 1:** $ x + 3y = 6 $
+2. **Equation 2:** $ 2x - 3y = 12 $
+
+### Step 1: Find the intercepts of each equation
+
+#### Equation 1: $ x + 3y = 6 $
+
+- **x-intercept:** Set $ y = 0 $: $ x = 6 $ → Point: $ (6, 0) $
+- **y-intercept:** Set $ x = 0 $: $ 3y = 6 $ → $ y = 2 $ → Point: $ (0, 2) $
+
+#### Equation 2: $ 2x - 3y = 12 $
+
+- **x-intercept:** Set $ y = 0 $: $ 2x = 12 $ → $ x = 6 $ → Point: $ (6, 0) $
+- **y-intercept:** Set $ x = 0 $: $ -3y = 12 $ → $ y = -4 $ → Point: $ (0, -4) $
+
+### Step 2: Plot the points and draw the lines
+
+- Plot the points from Equation 1: $ (6, 0) $ and $ (0, 2) $
+- Plot the points from Equation 2: $ (6, 0) $ and $ (0, -4) $
+
+### Step 3: Find the point of intersection
+
+- The two lines intersect at the point $ (6, 0) $
+
+### Final answer: $ \boxed{(6, 0)} $","$ \boxed{(6, 0)} $",needs_manual,,,6.1,
+qwen3:1.7b|pilot_q05|rag_k1,2026-09-29T01:08:10,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH4_c0009,0.7762,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,yes,1,,350,no,"To solve the pair of linear equations graphically, we need to plot the lines represented by the equations:
+
+1. $ x + 3y = 6 $  
+2. $ 2x - 3y = 12 $
+
+### Step 1: Find two solutions for each equation
+
+**Equation (1): $ x + 3y = 6 $**
+
+- When $ x = 0 $: $ 0 + 3y = 6 \Rightarrow y = 2 $ → Point: $ (0, 2) $
+- When $ y = 0 $: $ x + 0 = 6 \Rightarrow x = 6 $ → Point: $ (6, 0) $
+
+**Equation (2): $ 2x - 3y = 12 $**
+
+- When $ x = 0 $: $ 0 - 3y = 12 \Rightarrow y = -4 $ → Point: $ (0, -4) $
+- When $ y = 0 $: $ 2x = 12 \Rightarrow x = 6 $ → Point: $ (6, 0) $
+
+### Step 2: Plot the points and draw the lines
+
+- Plot the points $ A(0, 2) $, $ B(6, 0) $ for the first equation.
+- Plot the points $ P(0, -4) $, $ Q(6, 0) $ for the second equation.
+
+### Step 3: Identify the intersection point
+
+From the table, we see that both lines intersect at $ (6, 0) $.
+
+### Final answer:
+Final answer: $ (6, 0) $","Final answer: $ (6, 0) $",needs_manual,,,6.16,
+qwen3:1.7b|pilot_q05|rag_k3,2026-09-29T01:08:17,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH4_c0009;C10_MATH_CH4_c0019;C10_MATH_CH4_c0005,0.7762;0.6979;0.6488,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,yes,1,,751,no,"To solve the pair of linear equations graphically, we need to plot the lines represented by the equations:
+
+1. $ x + 3y = 6 $
+2. $ 2x - 3y = 12 $
+
+### Step 1: Find two solutions for each equation
+
+**Equation (1): $ x + 3y = 6 $**
+
+- When $ x = 0 $: $ 0 + 3y = 6 \Rightarrow y = 2 $ → Point: $ (0, 2) $
+- When $ y = 0 $: $ x + 0 = 6 \Rightarrow x = 6 $ → Point: $ (6, 0) $
+
+**Equation (2): $ 2x - 3y = 12 $**
+
+- When $ x = 0 $: $ 0 - 3y = 12 \Rightarrow y = -4 $ → Point: $ (0, -4) $
+- When $ y = 0 $: $ 2x - 0 = 12 \Rightarrow x = 6 $ → Point: $ (6, 0) $
+
+### Step 2: Plot the points and draw the lines
+
+- Plot the points $ A(0, 2) $, $ B(6, 0) $, $ P(0, -4) $, and $ Q(3, -2) $ on a graph.
+- Draw the lines $ AB $ and $ PQ $.
+
+### Step 3: Determine the intersection point
+
+From the graph, the lines intersect at the point $ (6, 0) $.
+
+### Final answer:
+Final answer: $ (6, 0) $","Final answer: $ (6, 0) $",needs_manual,,,6.48,
+qwen3:1.7b|pilot_q05|rag_k5,2026-09-29T01:08:24,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH4_c0009;C10_MATH_CH4_c0019;C10_MATH_CH4_c0005;C10_MATH_CH4_c0018;C10_MATH_CH4_c0010,0.7762;0.6979;0.6488;0.6248;0.6227,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,yes,1,,1144,no,"To solve the pair of linear equations graphically, we need to plot the lines represented by the equations:
+
+1. $ x + 3y = 6 $  
+2. $ 2x - 3y = 12 $
+
+### Step 1: Find two solutions for each equation
+
+**Equation (1): $ x + 3y = 6 $**  
+- When $ x = 0 $: $ 0 + 3y = 6 \Rightarrow y = 2 $ → Point (0, 2)  
+- When $ y = 0 $: $ x + 0 = 6 \Rightarrow x = 6 $ → Point (6, 0)
+
+**Equation (2): $ 2x - 3y = 12 $**  
+- When $ x = 0 $: $ 0 - 3y = 12 \Rightarrow y = -4 $ → Point (0, -4)  
+- When $ y = 0 $: $ 2x - 0 = 12 \Rightarrow x = 6 $ → Point (6, 0)
+
+### Step 2: Plot the points and draw the lines
+
+- Plot the points (0, 2), (6, 0), (0, -4), and (6, 0) on a graph.
+- Draw the line through (0, 2) and (6, 0) for the first equation.
+- Draw the line through (0, -4) and (6, 0) for the second equation.
+
+### Step 3: Determine the intersection
+
+- The two lines intersect at the point (6, 0).
+
+### Step 4: Conclusion
+
+The pair of linear equations has a **unique solution** and the solution is $ x = 6 $, $ y = 0 $.
+
+Final answer: $ (6, 0) $","$ (6, 0) $",needs_manual,,,7.08,
+qwen3:1.7b|pilot_q05|oracle,2026-09-29T01:08:30,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,n/a,,,228,no,"To solve the pair of linear equations graphically:
+
+1. **Equation 1:** $ x + 3y = 6 $
+2. **Equation 2:** $ 2x - 3y = 12 $
+
+### Step 1: Plot the first equation $ x + 3y = 6 $
+
+- Find two points on the line:
+  - When $ x = 0 $: $ 0 + 3y = 6 \Rightarrow y = 2 $. So, point $ (0, 2) $
+  - When $ y = 0 $: $ x + 0 = 6 \Rightarrow x = 6 $. So, point $ (6, 0) $
+
+Plot the points $ (0, 2) $ and $ (6, 0) $ and draw the line through them.
+
+### Step 2: Plot the second equation $ 2x - 3y = 12 $
+
+- Find two points on the line:
+  - When $ x = 0 $: $ 0 - 3y = 12 \Rightarrow y = -4 $. So, point $ (0, -4) $
+  - When $ y = 0 $: $ 2x = 12 \Rightarrow x = 6 $. So, point $ (6, 0) $
+
+Plot the points $ (0, -4) $ and $ (6, 0) $ and draw the line through them.
+
+### Step 3: Identify the intersection point
+
+- The two lines intersect at point $ (6, 0) $.
+
+### Conclusion:
+
+The lines intersect at $ (6, 0) $, so the solution to the system of equations is:
+
+$$
+x = 6, \quad y = 0
+$$
+
+Final answer: $ \boxed{(6, 0)} $","$ \boxed{(6, 0)} $",needs_manual,,,6.55,
+qwen3:1.7b|pilot_q05|distractor,2026-09-29T01:08:39,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,n/a,,,210,no,"To solve the pair of linear equations graphically:
+
+1. **Equation 1:** $ x + 3y = 6 $
+2. **Equation 2:** $ 2x - 3y = 12 $
+
+### Step 1: Rewrite each equation in slope-intercept form ($ y = mx + c $)
+
+**Equation 1:**  
+$ x + 3y = 6 $  
+$ 3y = -x + 6 $  
+$ y = -\frac{1}{3}x + 2 $
+
+**Equation 2:**  
+$ 2x - 3y = 12 $  
+$ -3y = -2x + 12 $  
+$ y = \frac{2}{3}x - 4 $
+
+### Step 2: Plot the lines
+
+- **Line 1:** $ y = -\frac{1}{3}x + 2 $
+  - When $ x = 0 $, $ y = 2 $
+  - When $ y = 0 $, $ x = -6 $
+  - So, two points: $ (0, 2) $ and $ (-6, 0) $
+
+- **Line 2:** $ y = \frac{2}{3}x - 4 $
+  - When $ x = 0 $, $ y = -4 $
+  - When $ y = 0 $, $ x = 6 $
+  - So, two points: $ (0, -4) $ and $ (6, 0) $
+
+### Step 3: Find the point of intersection
+
+From the equations:
+- Line 1: $ y = -\frac{1}{3}x + 2 $
+- Line 2: $ y = \frac{2}{3}x - 4 $
+
+Set the equations equal:
+$$
+-\frac{1}{3}x + 2 = \frac{2}{3}x - 4
+$$
+
+Multiply both sides by 3 to eliminate fractions:
+$$
+- x + 6 = 2x - 12
+$$
+
+Solve for $ x $:
+$$
+- x - 2x = -12 - 6 \Rightarrow -3x = -18 \Rightarrow x = 6
+$$
+
+Substitute $ x = 6 $ into Line 1:
+$$
+y = -\frac{1}{3}(6) + 2 = -2 + 2 = 0
+$$
+
+So, the lines intersect at $ (6, 0) $
+
+### Final answer:
+Final answer: $ \boxed{(6, 0)} $","Final answer: $ \boxed{(6, 0)} $",needs_manual,,,8.44,
+qwen3:1.7b|pilot_q05|oracle_plus_distractor,2026-09-29T01:08:45,pilot_q05,graphical_solution,worked_graphical_solution,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0027;C10_MATH_CH3_c0028;C10_MATH_CH3_c0032;C10_MATH_CH3_c0038;C10_MATH_CH4_c0001;C10_MATH_CH4_c0002;C10_MATH_CH4_c0003;C10_MATH_CH4_c0004;C10_MATH_CH4_c0008;C10_MATH_CH4_c0009;C10_MATH_CH4_c0010;C10_MATH_CH4_c0011;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0018;C10_MATH_CH4_c0019;C10_MATH_CH4_c0022;C10_MATH_CH4_c0025;C10_MATH_CH4_c0027;C10_MATH_CH4_c0028;C10_MATH_CH4_c0029;C10_MATH_CH4_c0030;C10_MATH_CH4_c0032;C10_MATH_CH4_c0037;C10_MATH_CH4_c0038;C10_MATH_CH4_c0041;C10_MATH_CH4_c0048;C10_MATH_CH4_c0049;C10_MATH_CH4_c0050,n/a,,,295,no,"To solve the pair of linear equations graphically:
+
+1. **Equation 1:** $ x + 3y = 6 $
+2. **Equation 2:** $ 2x - 3y = 12 $
+
+### Step 1: Plot the first equation $ x + 3y = 6 $
+
+- Find two points on the line:
+  - When $ x = 0 $: $ 0 + 3y = 6 \Rightarrow y = 2 $. So, point $ (0, 2) $
+  - When $ y = 0 $: $ x + 0 = 6 \Rightarrow x = 6 $. So, point $ (6, 0) $
+
+Draw the line through $ (0, 2) $ and $ (6, 0) $.
+
+### Step 2: Plot the second equation $ 2x - 3y = 12 $
+
+- Find two points on the line:
+  - When $ x = 0 $: $ 0 - 3y = 12 \Rightarrow y = -4 $. So, point $ (0, -4) $
+  - When $ y = 0 $: $ 2x = 12 \Rightarrow x = 6 $. So, point $ (6, 0) $
+
+Draw the line through $ (0, -4) $ and $ (6, 0) $.
+
+### Step 3: Identify the intersection point
+
+The two lines intersect at point $ (6, 0) $.
+
+### Final Answer:
+Final answer: $ x = 6 $, $ y = 0 $","Final answer: $ x = 6 $, $ y = 0 $",needs_manual,,,6.28,

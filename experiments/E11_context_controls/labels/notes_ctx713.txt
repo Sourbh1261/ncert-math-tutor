@@ -1,0 +1,29 @@
+4|18.84 = 6 pi*... with pi=3.14 (rule: pi 3.14 or 22/7 both fine) -> correct
+14|(i) 35(pi+5)=285, (ii) 30.625 pi = 96.25 -> correct
+15|284.9 and 96.16 are the pi=3.14 values of 285 and 96.25 -> correct
+28|294 + 49pi/4 = 332.5 with 22/7 -> correct
+37|525 - 1.4pi/3 = 523.53 -> correct
+49|Mean right, mode 40 wrong -> partial
+52|Mean right, mode 35.8 wrong (key 36.8) -> partial
+58|30.625 ~ 30.6 and 29.21 ~ 29.2 -> correct
+66|Only part (iii) -> partial
+68|All six right; script suggestion p overridden
+74|States only 'lcm*hcf = 336*54' without values -> incorrect (suggestion kept)
+83|Conclusion 'both composite' correct, no factorisation; proofs graded on stated conclusion -> correct
+103|2x+4y-10=0 is not parallel to 2x+3y-8=0, so it intersects -> correct (suggestion blank)
+114|All parts right incl. -1,-1/2,0,1/2; suggestion p overridden -> correct
+115|Only (i) given -> partial (suggestion i overridden); 116 only (iv) -> partial
+117|Gives full sequences for (iii),(iv) rather than the missing terms; ambiguous -> partial (judgement call)
+118|13/2 = 6 1/2; all parts match -> correct
+125|Definition via angles and proportional sides is a correct characterisation for polygons -> correct
+130|'corresponding angles equal and sides including the angle proportional' conflates SAS with AA -> partial
+134|Claims segment ratio equals ratio of sides (wrong statement) -> incorrect
+136|'39 cm' precedent labelled correct
+137|(ii) 'not a parallelogram' vs 'no quadrilateral' -> partial; 138/139 -> partial
+140|'-7' for a point on the x-axis; coordinate given, (-7,0) implied -> correct (judgement call)
+148|All five ratios right (sec also given) -> correct; suggestion p overridden
+150|No final answer -> incorrect
+151|(ii) false vs key True -> partial
+152|sec A lacks /cot A; precedent for this exact error -> partial
+157|7 sqrt3 is not 7(sqrt3+1) -> incorrect; script suggestion c overridden
+158|100.46 = 58 sqrt3 -> correct

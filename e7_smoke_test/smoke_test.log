@@ -1,0 +1,55 @@
+2026-12-04T06:35:54 start smoke; chroma_db chunks = 727; questions = 5
+
+=== qwen3-ncert-method-grounded-think  think  closed_book ===
+[1/5] C10_MATH_CH1_Q001 closed_book   11.0s tokens=106 THINKING CUT OFF final_line_clean=NO done=stop
+ollama ps:
+NAME                                        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3-ncert-method-grounded-think:latest    2280c511c659    3.2 GB    100% GPU     8192       4 minutes from now    
+
+[2/5] C10_MATH_CH3_Q013 closed_book    5.6s tokens=234 THINKING CUT OFF final_line_clean=NO done=stop
+[3/5] C10_MATH_CH6_Q010 closed_book    3.9s tokens=92 THINKING CUT OFF final_line_clean=NO done=stop
+[4/5] C10_MATH_CH9_Q007 closed_book    8.7s tokens=437 THINKING CUT OFF final_line_clean=NO done=stop
+[5/5] C10_MATH_CH12_Q004 closed_book    8.5s tokens=421 THINKING CUT OFF final_line_clean=NO done=stop
+
+=== qwen3-ncert-method-grounded-think  think  rag_k3 ===
+[1/5] C10_MATH_CH1_Q001 rag_k3         3.6s tokens=72 THINKING CUT OFF final_line_clean=NO done=stop
+ollama ps:
+NAME                                        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3-ncert-method-grounded-think:latest    2280c511c659    3.2 GB    100% GPU     8192       4 minutes from now    
+all-minilm:latest                           1b226e2802db    76 MB     100% GPU     256        4 minutes from now    
+
+[2/5] C10_MATH_CH3_Q013 rag_k3         5.0s tokens=181 THINKING CUT OFF final_line_clean=NO done=stop
+[3/5] C10_MATH_CH6_Q010 rag_k3       123.1s tokens=7168 THINKING CUT OFF final_line_clean=NO done=length
+[4/5] C10_MATH_CH9_Q007 rag_k3         4.9s tokens=146 THINKING CUT OFF final_line_clean=NO done=stop
+[5/5] C10_MATH_CH12_Q004 rag_k3         6.7s tokens=250 THINKING CUT OFF final_line_clean=NO done=stop
+
+=== qwen3-ncert-method-nolabels-think  think  closed_book ===
+[1/5] C10_MATH_CH1_Q001 closed_book   12.5s tokens=140 THINKING CUT OFF final_line_clean=NO done=stop
+ollama ps:
+NAME                                        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3-ncert-method-nolabels-think:latest    28f86f558b80    3.2 GB    100% GPU     8192       4 minutes from now    
+all-minilm:latest                           1b226e2802db    76 MB     100% GPU     256        4 minutes from now    
+
+[2/5] C10_MATH_CH3_Q013 closed_book    5.7s tokens=227 THINKING CUT OFF final_line_clean=NO done=stop
+[3/5] C10_MATH_CH6_Q010 closed_book  119.6s tokens=7168 THINKING CUT OFF final_line_clean=NO done=length
+[4/5] C10_MATH_CH9_Q007 closed_book    6.9s tokens=293 thinking finished final_line_clean=yes done=stop
+[5/5] C10_MATH_CH12_Q004 closed_book  123.0s tokens=7168 THINKING CUT OFF final_line_clean=NO done=length
+
+=== qwen3-ncert-method-nolabels-think  think  rag_k3 ===
+[1/5] C10_MATH_CH1_Q001 rag_k3       125.5s tokens=7168 THINKING CUT OFF final_line_clean=NO done=length
+ollama ps:
+NAME                                        ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3-ncert-method-nolabels-think:latest    28f86f558b80    3.2 GB    100% GPU     8192       4 minutes from now    
+all-minilm:latest                           1b226e2802db    76 MB     100% GPU     256        2 minutes from now    
+
+[2/5] C10_MATH_CH3_Q013 rag_k3         8.7s tokens=420 thinking finished final_line_clean=yes done=stop
+[3/5] C10_MATH_CH6_Q010 rag_k3         4.2s tokens=94 THINKING CUT OFF final_line_clean=NO done=stop
+[4/5] C10_MATH_CH9_Q007 rag_k3         5.7s tokens=202 thinking finished final_line_clean=yes done=stop
+[5/5] C10_MATH_CH12_Q004 rag_k3         5.4s tokens=187 thinking finished final_line_clean=yes done=stop
+
+SUMMARY (this invocation)
+qwen3-ncert-method-grounded-think closed_book: n=5 mean 8s, mean tokens 258, finished 0/5, clean final line 0/5
+qwen3-ncert-method-grounded-think rag_k3: n=5 mean 29s, mean tokens 1563, finished 0/5, clean final line 0/5
+qwen3-ncert-method-nolabels-think closed_book: n=5 mean 54s, mean tokens 2999, finished 1/5, clean final line 1/5
+qwen3-ncert-method-nolabels-think rag_k3: n=5 mean 30s, mean tokens 1614, finished 3/5, clean final line 3/5
+DONE. Output: experiments\E7_finetuned_thinking\smoke_test.csv

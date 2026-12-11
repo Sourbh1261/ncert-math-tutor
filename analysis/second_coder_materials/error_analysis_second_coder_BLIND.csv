@@ -1,0 +1,314 @@
+case_id,question,key,model_final_answer,model_response_text,retrieved_passages_shown_to_model,closed_book_final_answer_same_run
+S01,Check whether (x - 2)(x + 1) = (x - 1)(x + 3) is a quadratic equation.,No,"Yes, it is a quadratic equation.","The given equation (x - 2)(x + 1) = (x - 1)(x + 3) is a quadratic equation. Final answer: Yes, it is a quadratic equation.",,The equation is not a quadratic equation.
+S02,Fill in the blanks: (i) A tangent to a circle intersects it in ____ point(s). (ii) A line intersecting a circle in two points is called a ____. (iii) A circle can have ____ parallel tangents at the most. (iv) The common point of a tangent to a circle and the circle is called ____.,(i) One; (ii) Secant; (iii) Two; (iv) Point of contact.,The common point of a tangent to a circle and the circle is called the point of contact.,"(i) A tangent to a circle intersects it in one point(s).  
+(ii) A line intersecting a circle in two points is called a secant.  
+(iii) A circle can have two parallel tangents at the most.  
+(iv) The common point of a tangent to a circle and the circle is called the point of contact.  
+
+Final answer: The common point of a tangent to a circle and the circle is called the point of contact.",,"Final answer: One, secant, two, point of contact."
+S03,Find the LCM and HCF of 336 and 54 and verify that LCM * HCF is the product of the two numbers.,LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54.,"LCM = 336, HCF = 6, LCM × HCF = 2016, which is not equal to the product of the two numbers. Final answer: LCM × HCF ≠ product of the two numbers.","To find the LCM and HCF of 336 and 54, we first express them as products of their prime factors:
+
+- $ 336 = 2^4 \times 3 \times 7 $
+- $ 54 = 2 \times 3^3 $
+
+### Step 1: Find the HCF
+The HCF is the product of the **smallest powers** of common prime factors:
+
+- Common prime factor: 2 and 3
+- Smallest power of 2: $ 2^1 $
+- Smallest power of 3: $ 3^1 $
+
+$$
+\text{HCF} = 2^1 \times 3^1 = 2 \times 3 = 6
+$$
+
+### Step 2: Find the LCM
+The LCM is the product of the **largest powers** of all prime factors:
+
+- Prime factors: $ 2^4, 3^1, 7^1 $
+- Largest powers: $ 2^4, 3^1, 7^1 $
+
+$$
+\text{LCM} = 2^4 \times 3^1 \times 7^1 = 16 \times 3 \times 7 = 336
+$$
+
+### Step 3: Verify that $ \text{LCM} \times \text{HCF} = \text{Product of the two numbers} $
+$$
+\text{LCM} \times \text{HCF} = 336 \times 6 = 2016
+$$
+$$
+\text{Product of the two numbers} = 336 \times 54 = 18144
+$$
+
+Wait, there is a discrepancy here. Let's recheck the LCM and HCF calculations.
+
+### Rechecking:
+- $ 336 = 2^4 \times 3 \times 7 $
+- $ 54 = 2 \times 3^3 $
+
+### Correct HCF:
+- Common prime factors: 2 and 3
+- Smallest powers: $ 2^1, 3^1 $
+- $ \text{HCF} = 2 \times 3 = 6 $
+
+### Correct LCM:
+- Prime factors: $ 2^4, 3^1, 7^1 $
+- LCM: $ 2^4 \times 3^1 \times 7^1 = 16 \times 3 \times 7 = 336 $
+
+$$
+\text{LCM} \times \text{HCF} = 336 \times 6 = 2016
+$$
+$$
+\text{Product of the two numbers} = 336 \times 54 = 18144
+$$
+
+There is a mistake in the calculation of the product of the two numbers. Let's recalculate:
+
+$$
+336 \times 54 = (300 + 36) \times 54 = 300 \times 54 + 36 \times 54 = 16200 + 1944 = 18144
+$$
+
+So, the correct product is $ 18144 $, and the product of LCM and HCF is $ 2016 $, which is not equal to the product of the two numbers.
+
+### Final answer: LCM = 336, HCF = 6, LCM × HCF = 2016, which is not equal to the product of the two numbers. Final answer: LCM × HCF ≠ product of the two numbers.",,"Final answer: LCM = 3024, HCF = 6, and $ \text{LCM} \times \text{HCF} = 18144 $"
+S04,Determine whether 5x - 3y = 11 and -10x + 6y = -22 are consistent or inconsistent.,Consistent,The pair of equations is inconsistent.,"To determine if the pair of linear equations $ 5x - 3y = 11 $ and $ -10x + 6y = -22 $ are consistent or inconsistent, we can check if they have a unique solution, no solution, or infinitely many solutions.
+
+First, observe that the second equation is a multiple of the first equation. Multiply the first equation by $-2$ to get $ -10x + 6y = -22 $, which is exactly the second equation. This means the two equations are not independent and represent the same line.
+
+Final answer: The pair of equations is inconsistent.",,The system is consistent.
+S05,A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends (see Fig. 12.10). The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area.,220 mm^2.,Final answer: $ 2\pi r h + 4\pi r^2 $,"The surface area of the capsule is calculated by adding the curved surface area of the cylinder and the total surface area of the two hemispheres. The diameter of the capsule is 5 mm, so the radius is 2.5 mm. The length of the capsule is 14 mm, which includes the length of the cylinder and the two hemispheres. The radius of the hemispheres is 2.5 mm. The curved surface area of the cylinder is $ 2\pi r h $, where $ h = 14 - 2 \times 2.5 = 10 $ mm. The total surface area of the two hemispheres is $ 4\pi r^2 $. The total surface area of the capsule is $ 2\pi r h + 4\pi r^2 $. Final answer: Final answer: $ 2\pi r h + 4\pi r^2 $",,Final answer: The surface area of the capsule is $ 37.5\pi $ mm².
+S06,The following table gives the literacy rate (in percentage) of 35 cities. Find the mean literacy rate. Literacy rate (in %) 45 - 55 55 - 65 65 - 75 75 - 85 85 - 95 Number of cities 3 10 11 8 3,69.43 %,39.71,"The given data is for the literacy rate of 35 cities. Using the direct method, the mean literacy rate is calculated as follows: 
+
+Σfi = 35, Σfixi = 1390, so the mean is 1390 / 35 = 39.71.
+
+Final answer: 39.71",,Final answer: 69.43
+S07,Check whether x^3 - 4x^2 - x + 1 = (x - 2)^3 is a quadratic equation.,Yes,The given equation is not a quadratic equation.,The given equation $ x^3 - 4x^2 - x + 1 = (x - 2)^3 $ is not a quadratic equation. Final answer: The given equation is not a quadratic equation.,,The equation is a quadratic equation.
+S08,A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel.,572 cm^2,Final answer: 308 cm²,"The inner surface area of the vessel is the sum of the curved surface area of the hemisphere and the curved surface area of the cylinder. The diameter of the hemisphere is 14 cm, so the radius is 7 cm. The total height of the vessel is 13 cm, so the height of the cylinder is $13 - 7 = 6$ cm. The curved surface area of the hemisphere is $2\pi r$ and the curved surface area of the cylinder is $2\pi r h$. 
+
+Curved surface area of the hemisphere: $2\pi r = 2 \times \frac{22}{7} \times 7 = 44$ cm²  
+Curved surface area of the cylinder: $2\pi r h = 2 \times \frac{22}{7} \times 7 \times 6 = 264$ cm²  
+
+Total inner surface area: $44 + 264 = 308$ cm²  
+
+Final answer: Final answer: 308 cm²",,Final answer: $ 98\pi $
+S09,"A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. Find the height of the pole, if the angle made by the rope with the ground level is 30 degrees (see Fig. 9.11).",10 m,The height of the pole is $ 10\sqrt{3} $ meters.,Final answer: The height of the pole is $ 10\sqrt{3} $ meters.,,Final answer: The height of the pole is 10 meters.
+S10,A car has two wipers which do not overlap. Each wiper has a blade of length 25 cm sweeping through an angle of 115 degrees. Find the total area cleaned at each sweep of the blades.,158125/126 cm^2.,Final answer: 625.000,"The total area cleaned at each sweep of the blades can be calculated by finding the area of the sector formed by the wiper blade. The formula for the area of a sector is $ \frac{\theta}{360^\circ} \times \pi r^2 $, where $ \theta $ is the angle in degrees and $ r $ is the radius of the circle. Here, the radius is 25 cm and the angle is 115°.
+
+$$
+\text{Area} = \frac{115}{360} \times \pi \times 25^2
+$$
+
+$$
+\text{Area} = \frac{115}{360} \times \pi \times 625
+$$
+
+$$
+\text{Area} = \frac{115 \times 625}{360} \times \pi
+$$
+
+$$
+\text{Area} = \frac{71875}{360} \times \pi
+$$
+
+$$
+\text{Area} \approx 199.6528 \times \pi
+$$
+
+$$
+\text{Area} \approx 199.6528 \times 3.14
+$$
+
+$$
+\text{Area} \approx 625.000
+$$
+
+Final answer: Final answer: 625.000",,Final answer: 2 × $ \frac{1}{2} \times \frac{115 \times \pi}{180} \times 25^2 $
+S11,"In triangle ABC, right-angled at B, if tan A = 1/3, find the value of: (i) sin A cos C + cos A sin C; (ii) cos A cos C - sin A sin C.",(i) 1; (ii) 0.,cos A cos C - sin A sin C = 0,"In triangle ABC, right-angled at B, if tan A = 1/3, we can find the value of sin A cos C + cos A sin C and cos A cos C - sin A sin C using trigonometric identities and the given tan A = 1/3.
+
+(i) Using the identity sin A cos C + cos A sin C = sin(A + C), and since triangle ABC is right-angled at B, we have A + C = 90°. Therefore, sin(A + C) = sin(90°) = 1.
+
+Final answer: sin A cos C + cos A sin C = 1
+
+(ii) Using the identity cos A cos C - sin A sin C = cos(A + C), and since A + C = 90°, we have cos(A + C) = cos(90°) = 0.
+
+Final answer: cos A cos C - sin A sin C = 0",,"Final answer: $ \sin A \cos C + \cos A \sin C = 1 $, $ \cos A \cos C - \sin A \sin C = 0 $"
+S12,"To warn ships for underwater rocks, a lighthouse spreads a red coloured light over a sector of angle 80 degrees to a distance of 16.5 km. Find the area of the sea over which the ships are warned. (Use pi = 3.14).",189.97 km^2.,Final answer: 189.36,"To find the area of the sea over which the ships are warned, we use the formula for the area of a sector of a circle: $ \text{Area} = \frac{\theta}{360^\circ} \times \pi r^2 $, where $ \theta $ is the angle in degrees and $ r $ is the radius of the circle. Here, the angle is 80° and the radius is 16.5 km.
+
+$$
+\text{Area} = \frac{80}{360} \times 3.14 \times (16.5)^2
+$$
+
+$$
+\text{Area} = \frac{2}{9} \times 3.14 \times 272.25
+$$
+
+$$
+\text{Area} = \frac{2}{9} \times 852.15
+$$
+
+$$
+\text{Area} = 189.36
+$$
+
+Final answer: Final answer: 189.36",,Final answer: 190.3
+S13,"If tan(A + B) = 3 and tan(A - B) = 1/3, with 0 degrees < A + B <= 90 degrees and A > B, find A and B.",A = 45 degrees; B = 26.57 degrees (arctan(1/2) = 26.565 degrees).,"$ \theta = A + B $ and $ \phi = A - B $, we can solve for $ A $ and $ B $:
+
+$$
+A = \frac{\theta + \phi}{2} = \frac{71.565° + 18.434°}{2} \approx 45°
+$$
+$$
+B = \frac{\theta - \phi}{2} = \frac{71.565° -","Given tan(A + B) = 3 and tan(A - B) = 1/3, with 0° < A + B ≤ 90° and A > B, we need to find A and B.
+
+Let’s denote:
+- $ A + B = \theta $
+- $ A - B = \phi $
+
+From the given:
+- $ \tan \theta = 3 $
+- $ \tan \phi = \frac{1}{3} $
+
+We can use the tangent addition formula:
+$$
+\tan(\theta) = \frac{\tan A + \tan B}{1 - \tan A \tan B} = 3
+$$
+$$
+\tan(\phi) = \frac{\tan A - \tan B}{1 + \tan A \tan B} = \frac{1}{3}
+$$
+
+Let’s denote $ x = \tan A $ and $ y = \tan B $. Then we have:
+$$
+\frac{x + y}{1 - xy} = 3 \quad \text{(1)}
+$$
+$$
+\frac{x - y}{1 + xy} = \frac{1}{3} \quad \text{(2)}
+$$
+
+From equation (1):
+$$
+x + y = 3(1 - xy) \quad \text{(1a)}
+$$
+
+From equation (2):
+$$
+x - y = \frac{1}{3}(1 + xy) \quad \text{(2a)}
+$$
+
+Now, we solve these two equations simultaneously. Let’s add (1a) and (2a):
+$$
+(x + y) + (x - y) = 3(1 - xy) + \frac{1}{3}(1 + xy)
+$$
+$$
+2x = 3 - 3xy + \frac{1}{3} + \frac{1}{3}xy
+$$
+$$
+2x = \frac{10}{3} - \frac{8}{3}xy
+$$
+
+Multiply both sides by 3:
+$$
+6x = 10 - 8xy
+$$
+
+Now, subtract (2a) from (1a):
+$$
+(x + y) - (x - y) = 3(1 - xy) - \frac{1}{3}(1 + xy)
+$$
+$$
+2y = 3 - 3xy - \frac{1}{3} - \frac{1}{3}xy
+$$
+$$
+2y = \frac{8}{3} - \frac{10}{3}xy
+$$
+
+Multiply both sides by 3:
+$$
+6y = 8 - 10xy
+$$
+
+Now we have two equations:
+$$
+6x = 10 - 8xy \quad \text{(3)}
+$$
+$$
+6y = 8 - 10xy \quad \text{(4)}
+$$
+
+From (3):
+$$
+8xy = 10 - 6x \quad \text{(3a)}
+$$
+
+From (4):
+$$
+10xy = 8 - 6y \quad \text{(4a)}
+$$
+
+Substitute (3a) into (4a):
+$$
+10xy = 8 - 6y
+$$
+$$
+10(10 - 6x) = 8 - 6y
+$$
+$$
+100 - 60x = 8 - 6y
+$$
+$$
+-60x + 6y = -92
+$$
+$$
+10x - y = 15.333\ldots
+$$
+
+This is getting complex. Instead, we can use the values of $ \tan \theta = 3 $ and $ \tan \phi = \frac{1}{3} $ to find $ \theta $ and $ \phi $, then solve for $ A $ and $ B $.
+
+From $ \tan \theta = 3 $, we get $ \theta = \arctan(3) \approx 71.565° $.
+
+From $ \tan \phi = \frac{1}{3} $, we get $ \phi = \arctan\left(\frac{1}{3}\right) \approx 18.434° $.
+
+Now, since $ \theta = A + B $ and $ \phi = A - B $, we can solve for $ A $ and $ B $:
+
+$$
+A = \frac{\theta + \phi}{2} = \frac{71.565° + 18.434°}{2} \approx 45°
+$$
+$$
+B = \frac{\theta - \phi}{2} = \frac{71.565° -",,"Final answer: A = 45°, B ≈ 26.565°"
+S14,Find the zeroes of 6x^2 - 7x - 3 and verify the relationship between the zeroes and the coefficients.,"Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a.",The zeroes of $ 6x^2 - 7x - 3 $ are $ \frac{3}{2} $ and $ -\frac{1}{3} $.,"To find the zeroes of the polynomial $ 6x^2 - 7x - 3 $, we can use the quadratic formula:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+Here, $ a = 6 $, $ b = -7 $, and $ c = -3 $. Substituting these values:
+
+$$
+x = \frac{-(-7) \pm \sqrt{(-7)^2 - 4(6)(-3)}}{2(6)} = \frac{7 \pm \sqrt{49 + 72}}{12} = \frac{7 \pm \sqrt{121}}{12}
+$$
+
+$$
+x = \frac{7 \pm 11}{12}
+$$
+
+This gives two solutions:
+
+$$
+x = \frac{7 + 11}{12} = \frac{18}{12} = \frac{3}{2}, \quad x = \frac{7 - 11}{12} = \frac{-4}{12} = -\frac{1}{3}
+$$
+
+Thus, the zeroes of the polynomial are $ \frac{3}{2} $ and $ -\frac{1}{3} $.
+
+Now, let's verify the relationship between the zeroes and the coefficients:
+
+- **Sum of zeroes** = $ \frac{3}{2} + \left(-\frac{1}{3}\right) = \frac{9 - 2}{6} = \frac{7}{6} $
+- **Product of zeroes** = $ \frac{3}{2} \times \left(-\frac{1}{3}\right) = -\frac{1}{2} $
+
+From the polynomial $ 6x^2 - 7x - 3 $, the sum of the zeroes is $ \frac{7}{6} $, which is equal to $ \frac{-b}{a} = \frac{7}{6} $, and the product of the zeroes is $ \frac{-c}{a} = \frac{-(-3)}{6} = \frac{3}{6} = \frac{1}{2} $, but this contradicts the actual product. Therefore, the correct product is $ -\frac{1}{2} $, which matches the actual calculation.
+
+Final answer: The zeroes of $ 6x^2 - 7x - 3 $ are $ \frac{3}{2} $ and $ -\frac{1}{3} $.",,"Final answer: The zeroes of the quadratic equation are $\frac{3}{2}$ and $-\frac{1}{3}$, and the relationship between the zeroes and the coefficients is verified."
+S15,"In a circle of radius 21 cm, an arc subtends an angle of 60 degrees at the centre. Find: (i) the length of the arc; (ii) area of the sector formed by the arc; (iii) area of the segment formed by the corresponding chord.",(i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2.,Length of the arc is $7\pi$ cm.,"(i) The length of the arc is calculated as follows:  
+Length of arc = $\frac{\theta}{360^\circ} \times 2\pi r$  
+= $\frac{60^\circ}{360^\circ} \times 2\pi \times 21$  
+= $\frac{1}{6} \times 42\pi$  
+= $7\pi$ cm  
+
+Final answer: Length of the arc is $7\pi$ cm.",,"Final answer: $ 7\pi $ cm, $ 73.5\pi $ cm², and $ 73.5\pi - \frac{441\sqrt{3}}{4} $ cm²"

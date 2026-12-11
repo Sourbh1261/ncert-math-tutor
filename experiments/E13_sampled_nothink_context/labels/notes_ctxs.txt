@@ -1,0 +1,56 @@
+13|16.333 pi = 51.33 with 22/7 -> correct
+15|(1/12)(22/7)14^2 = 51.33 -> correct (expression equal to the key, as in earlier labels)
+19|(ii) 75 pi = 235.5 right, (i) wrong -> partial (20 same)
+21|Only part (iii) -> partial (22 same, 24 only (i))
+27|Minor segment right, major wrong -> partial
+30|37.5pi - 225sqrt3/4 and 187.5pi + 225sqrt3/4 are the two segments (20.4, 686.1) -> correct
+34|(i) right, (ii) 78.5 wrong -> partial
+36|(i) 35 pi wrong, (ii) 35^2 pi/40 = 96.25 right -> partial
+39|Only (i) 35(pi+5) -> partial
+42|Sector-minus-triangle expression for a different region -> incorrect
+45|One wiper only (115/360 pi 25^2 = 626.7); key 1254.96 is both wipers; script suggestion c overridden -> incorrect
+47|71875 pi/180 = 399.3 pi = 1254.96 -> correct
+69|Diameter right, area wrong -> partial (70, 71 same; 72 an incorrect expression -> incorrect)
+83|Only the cost 21980 (precedent 'p' for this answer) -> partial; 84 only the area 43.96 -> partial
+91|119 pi = 374 -> correct
+102|525 - 4(1/3)pi(0.25)(1.4) = 523.53 with 22/7 -> correct (103 same); 105 ends 525 - 1.54 pi (wrong simplification) -> incorrect
+133|Mean right, mode as a class -> partial
+150|'1, 0, certain event, impossible event, 1': terms in the wrong order and (v) wrong; suggestion c overridden -> incorrect
+156|Only (iii) 13/17 -> partial
+164|Prime 1/2 and odd 1/2 right, 'between 2 and 6' 5/6 wrong (key 1/2) -> partial
+166|Only (iii) -> partial
+170|'0' alone: ambiguous part; precedent 0. -> incorrect (172, 173 same)
+171|(i) and (a) right, (b) 1/4 wrong -> partial
+190|LCM as the expression 17x23x29 (= 11339), HCF missing -> partial
+194|HCF 1 and LCM 17x23x29 -> correct
+198|Conclusion 'both composite' stated; the second factorisation 5x5041 is wrong -> correct by the conclusion rule, flagged as a lenient call
+221|'consistent and coincident' is correct for these two equations (5x-3y=11 and -10x+6y=-22 coincide), the key only says Consistent -> correct. (The earlier incorrect label for CH3_Q009 'consistent and coincident' stays: those lines intersect)
+222|'inconsistent' -> incorrect
+225|'solution set is all real numbers' without y = 5 - x -> partial
+232|2x+3y-6=0 is parallel -> incorrect (234 same); script suggestion c overridden
+233|y = x - 2 is not parallel (coefficient ratios differ), so it intersects -> correct; suggestion i overridden
+236|n(n+1) = 306 is the quadratic in unexpanded form; precedent '2x^2 + x = 528' correct -> correct
+244|(iv) -1, 0, 1/2, 1 wrong -> partial (245 same)
+247|Only (i) -77 given -> partial (248 same); 246 -38 wrong
+254|(i) 34 right, (ii) 131 wrong -> partial
+255|The 29th term is 64: key 64 -> correct
+260|(i),(ii) right, (iii),(iv) wrong -> partial
+263|SAS stated correctly -> correct
+264|'ratio of segments on the two sides is equal' -> correct (as in earlier labels)
+268|Only (i) -> partial
+272|Only (iii) right -> partial
+273|'-7' as the x-coordinate of the point on the x-axis; same judgement as in eval_rev_context_s7_13 #140 -> correct
+277|x and QR right, PR wrong -> partial (278 same)
+281|(1, 3) -> correct; suggestion i overridden
+292|cos A only, with +/- -> incorrect; 294 both values with +/- signs -> partial
+296|sin A right, sec A 15/8 wrong -> partial; suggestion c overridden
+297|All five ratios right (301 etc. also give sec) -> correct (297-301); suggestion p overridden
+302|Only (ii) -> partial (303 value 49/64 given once -> partial)
+307|(i) 3/5 wrong, (ii) 0 right -> partial
+310|Only (v) 67/12 -> partial
+313|(ii) and (iv) right -> partial; 314 (ii),(iii),(iv) right -> partial
+318|sec A wrong -> partial (321, 322 same)
+320|All three right -> correct
+333|7 sqrt3 is not 7(sqrt3+1) -> incorrect (script suggestion c overridden)
+339|87(sqrt3 - 1/sqrt3) = 100.46 = 58 sqrt3 -> correct
+340|174 sqrt3/3 = 58 sqrt3 -> correct; suggestion i overridden

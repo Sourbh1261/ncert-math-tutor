@@ -1,0 +1,17 @@
+FROM C:\Users\Sourbh\OneDrive\Desktop\M.tech\Semester 3\Projects\rag\ncert_pilot\gguf_seed7\qwen3_1.7b_method_nolabels.gguf
+
+PARAMETER temperature 0
+PARAMETER seed 42
+PARAMETER num_ctx 8192
+PARAMETER num_predict 1024
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+
+TEMPLATE """<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"""

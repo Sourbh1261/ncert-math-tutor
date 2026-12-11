@@ -1,0 +1,546 @@
+item,question,reference_answer,model_response,your_label (correct/partial/incorrect)
+1,Prove that the tangents drawn at the ends of a diameter of a circle are parallel.,"The tangents at the endpoints of a diameter are both perpendicular to the same diameter, so they are parallel.","Final answer: The tangents drawn at the ends of a diameter of a circle are parallel because they are both perpendicular to the same line (the diameter), hence they are parallel.",correct
+2,Check whether (x + 1)^2 = 2(x - 3) is a quadratic equation.,Yes,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we first expand both sides:
+
+$$
+(x + 1)^2 = x^2 + 2x + 1
+$$
+$$
+2(x - 3) = 2x - 6
+$$
+
+Now, set the two expressions equal to each other:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Add 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation because it is of the form $ax^2 + bx + c = 0$ with $a = 1$, $b = 0$, and $c = 7$.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",correct
+3,A quadrilateral ABCD is drawn to circumscribe a circle (see Fig. 10.12). Prove that AB + CD = AD + BC.,"Using equal tangent lengths from each external vertex, AB + CD = AD + BC.",Final answer: AB + CD = AD + BC,partial
+4,"A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30 degrees, which is approaching the foot of the tower with a uniform speed. Six seconds later, the angle of depression of the car is found to be 60 degrees. Find the time taken by the car to reach the foot of the tower from this point.",3 seconds,"The problem involves two angles of depression and the time taken for the car to reach the foot of the tower. We can use trigonometry to find the distances and then determine the time taken. 
+
+Let the height of the tower be $ h $. From the angle of depression of 30°, we can write:
+$$
+\tan(30^\circ) = \frac{h}{x} \Rightarrow \frac{1}{\sqrt{3}} = \frac{h}{x} \Rightarrow x = h\sqrt{3}
+$$
+
+From the angle of depression of 60°, we can write:
+$$
+\tan(60^\circ) = \frac{h}{x'} \Rightarrow \sqrt{3} = \frac{h}{x'} \Rightarrow x' = \frac{h}{\sqrt{3}}
+$$
+
+The difference in distances is:
+$$
+x - x' = h\sqrt{3} - \frac{h}{\sqrt{3}} = h\left(\sqrt{3} - \frac{1}{\sqrt{3}}\right) = h\left(\frac{3 - 1}{\sqrt{3}}\right) = h\left(\frac{2}{\sqrt{3}}\right)
+$$
+
+The time taken to cover this distance at a uniform speed is:
+$$
+\text{Time} = \frac{\text{Distance}}{\text{Speed}} = \frac{h\left(\frac{2}{\sqrt{3}}\right)}{v}
+$$
+
+However, the problem does not provide the speed of the car. Therefore, we cannot calculate the exact time taken. 
+
+Final answer: The time taken by the car to reach the foot of the tower from this point cannot be determined with the given information.",incorrect
+5,"If tan(A + B) = 3 and tan(A - B) = 1/3, with 0 degrees < A + B <= 90 degrees and A > B, find A and B.",A = 45 degrees; B = 26.57 degrees (arctan(1/2) = 26.565 degrees).,".
+
+Let $x = A + B$ and $y = A - B$. Then we have:
+
+$$
+\tan(x) = 3 \quad \text{and} \quad \tan(y) = \frac{1}{3}
+$$
+
+We use the tangent addition and subtraction formulas:
+
+$$
+\tan(x + y) = \frac{\tan x + \tan y}{1 - \tan x \tan y}
+$$
+
+Substitute the known values:
+
+$$
+\tan(A + B + A - B) = \frac{3 + \frac{1}{3}}{1 - 3 \cdot \frac{1}{3}} = \frac{\frac{10}{3}}{1 - 1} = \frac{\frac{10}{3}}{0}
+$$
+
+This is undefined, which implies that $A + B + A - B = 180^\circ$, but since $0^\circ < A + B \leq 90^\circ$, this is not possible. Therefore, we must consider the identity:
+
+$$
+\tan(A + B) \cdot \tan(A - B) = \frac{\tan(A + B) + \tan(A - B)}{1 - \tan(A + B) \tan(A - B)}
+$$
+
+But this is not directly helpful. Instead, we use the identity:
+
+$$
+\tan(A + B) \cdot \tan(A - B) = \frac{\tan^2(A + B) - \tan^2(A - B)}{1 - \tan^2(A + B) \tan^2(A - B)}
+$$
+
+But this is more complex. Instead, we use the fact that:
+
+$$
+\tan(A + B) = 3 \quad \text{and} \quad \tan(A - B) = \frac{1}{3}
+$$
+
+Let’s solve for $A$ and $B$ using the equations:
+
+$$
+A + B = \tan^{-1}(3) \quad \text{and} \quad A - B = \tan^{-1}\left(\frac{1}{3}\right)
+$$
+
+Add the two equations:
+
+$$
+2A = \tan^{-1}(3) + \tan^{-1}\left(\frac{1}{3}\right)
+$$
+
+Use the identity:
+
+$$
+\tan^{-1}(a) + \tan^{-1}(b) = \tan^{-1}\left(\frac{a + b}{1 - ab}\right)
+$$
+
+Substitute $a = 3$ and $b = \frac{1}{3}$:
+
+$$
+\tan^{-1}(3) + \tan^{-1}\left(\frac{1}{3}\right) = \tan^{-1}\left(\frac{3 + \frac{1}{3}}{1 - 3 \cdot \frac{1}{3}}\right) = \tan^{-1}\left(\frac{\frac{10}{3}}{0}\right)
+$$
+
+This is undefined, which implies that the sum is $90^\circ$, since the tangent of $90^\circ$ is undefined. Therefore:
+
+$$
+2A = 90^\circ \Rightarrow A = 45^\circ
+$$
+
+Substitute back to find $B$:
+
+$$
+A + B = \tan^{-1}(3) \Rightarrow 45^\circ + B = \tan^{-1}(3)
+$$
+
+$$
+B = \tan^{-1}(3) - 45^\circ
+$$
+
+Now, calculate the numerical values:
+
+$$
+\tan^{-1}(3) \approx 71.565^\circ
+$$
+
+$$
+B \approx 71.565^\circ - 45^\circ = 26.565^\circ
+$$
+
+Final answer: Final answer: A = 45°, B ≈ 26.565°",correct
+6,Find the zeroes of 6x^2 - 7x - 3 and verify the relationship between the zeroes and the coefficients.,"Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a.","Final answer: The zeroes are $ \frac{3}{2} $ and $ -\frac{1}{3} $, with sum $ \frac{7}{6} $ and product $ -\frac{1}{2} $.",correct
+7,"Determine if the points (1, 5), (2, 3) and (- 2, - 11) are collinear.",No,Final answer: The points are not collinear.,correct
+8,"The angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of the tower, is 30 degrees. Find the height of the tower.",10*sqrt(3) m,Final answer: The height of the tower is $10\sqrt{3}$ meters.,correct
+9,"It is given that in a group of 3 students, the probability of 2 students not having the same birthday is 0.992. What is the probability that the 2 students have the same birthday?",0.008.,Final answer: 0.008,correct
+10,State the AA similarity criterion for triangles.,"If two angles of one triangle are respectively equal to two angles of another triangle, the triangles are similar (AA).","Final answer: If two angles of one triangle are respectively equal to two angles of another triangle, then the two triangles are similar.",correct
+11,"To warn ships for underwater rocks, a lighthouse spreads a red coloured light over a sector of angle 80 degrees to a distance of 16.5 km. Find the area of the sea over which the ships are warned. (Use pi = 3.14).",189.97 km^2.,Final answer: 189.97,correct
+12,"Find the distance between the following pairs of points : (i) (2, 3), (4, 1) (ii) (- 5, 7), (- 1, 3) (iii) (a, b), (- a, - b)",(i) 2*sqrt(2); (ii) 4*sqrt(2); (iii) 2*sqrt(a^2 + b^2).,Final answer: 2√(a² + b²),partial
+13,"If Q(0, 1) is equidistant from P(5, -3) and R(x, 6), find the values of x. Also find the distances QR and PR.","x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = -4.","Final answer: x = 4 and -4, QR = √41, PR = √82 and √162",correct
+14,Check whether x^3 - 4x^2 - x + 1 = (x - 2)^3 is a quadratic equation.,Yes,Final answer: The equation is a quadratic equation as it simplifies to a second-degree polynomial.,correct
+15,A brooch is made with silver wire in the form of a circle with diameter 35 mm. The wire is also used in making 5 diameters which divide the circle into 10 equal sectors as shown in Fig. 11.9. Find: (i) the total length of the silver wire required. (ii) the area of each sector of the brooch.,(i) 285 mm; (ii) 385/4 mm^2.,"Final answer: (i) 35(π + 5) mm, (ii) 245π/8 mm²",correct
+16,The following distribution gives the state-wise teacher-student ratio in higher secondary schools of India. Find the mode and mean of this data. Interpret the two measures. Number of students per teacher Number of states / U .T. 15 - 20 3 20 - 25 8 25 - 30 9 30 - 35 10 35 - 40 3 40 - 45 0 45 - 50 0 50 - 55 2,"Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6 and on an average, this ratio is 29.2.","Final answer: Mode = 30.625, Mean = 29.21",correct
+17,"If AD and PM are medians of triangles ABC and PQR, respectively, and triangle ABC is similar to triangle PQR, prove that AB/PQ = AD/PM.","Let D and M be the midpoints of BC and QR. Since triangle ABC is similar to triangle PQR, AB/PQ = BC/QR = BD/QM and angle B = angle Q. Hence triangles ABD and PQM are similar by SAS. Therefore AD/PM = AB/PQ.",Final answer: AB/PQ = AD/PM,partial
+18,A triangle ABC is drawn to circumscribe a circle of radius 4 cm such that the segments BD and DC into which BC is divided by the point of contact D are of lengths 8 cm and 6 cm respectively (see Fig. 10.14). Find the sides AB and AC.,"AB = 15 cm, AC = 13 cm","Given that the circle is inscribed in triangle ABC, and the lengths of the segments BD and DC are 8 cm and 6 cm respectively, we can use the property of tangents from a point to a circle being equal. This means that the tangents from A, B, and C to the circle are equal in length. Let the lengths of the tangents from A, B, and C to the circle be $ x $, $ y $, and $ z $ respectively. Then, we have the following relationships:
+
+- From point A: $ AB = x + y $
+- From point B: $ BC = y + z = 8 + 6 = 14 $ cm
+- From point C: $ AC = z + x = 6 + x $
+
+We are given that the radius of the circle is 4 cm. However, this information is not directly needed to find the lengths of AB and AC, as the problem only provides the lengths of the segments BD and DC. The radius is not used in the calculation of AB and AC in this context.
+
+Using the given information, we can express AB and AC in terms of x and z:
+
+- $ AB = x + y $
+- $ AC = z + x = 6 + x $
+
+Since the tangents from a single point to a circle are equal, we can use the fact that the sum of the lengths of the tangents from A, B, and C to the circle are equal. This leads to the following relationships:
+
+- $ AB = AC $, since the tangents from A and C to the circle are equal (x and z respectively), and the tangents from B are equal to the tangents from A and C (y and z respectively).
+
+Thus, we can conclude that:
+
+- $ AB = AC = x + y = 6 + x $
+
+This implies that the triangle is isosceles with AB = AC. However, without additional information about the angles or other sides, we cannot determine the exact lengths of AB and AC. The problem only provides the lengths of the segments BD and DC, which are 8 cm and 6 cm respectively.
+
+Final answer: The lengths of AB and AC are not uniquely determined by the given information.",incorrect
+19,"If (1, 2), (4, y), (x, 6) and (3, 5) are the vertices of a parallelogram taken in order, find x and y.","x = 6, y = 3.","Final answer: x = 6, y = 3",correct
+20,"From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60 degrees and the angle of depression of its foot is 45 degrees. Determine the height of the tower.",7*(sqrt(3) + 1) m,Final answer: 7 + 7√3,correct
+21,The 17th term of an AP exceeds its 10th term by 7. Find the common difference.,1,Final answer: The common difference is 1.,correct
+22,Choose the correct option and justify your choice: (i) 2 tan 30 degrees/(1 + tan^2 30 degrees) = (A) sin 60 degrees (B) cos 60 degrees (C) tan 60 degrees (D) sin 30 degrees; (ii) (1 - tan^2 45 degrees)/(1 + tan^2 45 degrees) = (A) tan 90 degrees (B) 1 (C) sin 45 degrees (D) 0; (iii) sin 2A = 2 sin A is true when A = (A) 0 degrees (B) 30 degrees (C) 45 degrees (D) 60 degrees; (iv) 2 tan 30 degrees/(1 - tan^2 30 degrees) = (A) cos 60 degrees (B) sin 60 degrees (C) tan 60 degrees (D) sin 30 degrees.,(i) A; (ii) D; (iii) A; (iv) C.,"Final answer: A, D, A, C",correct
+23,D is a point on the side BC of triangle ABC such that angle ADC = angle BAC. Show that CA^2 = CB*CD.,"Since D lies on BC, angle ACD = angle BCA. Given angle ADC = angle BAC. Thus triangles ACD and BAC are similar by AA. Therefore AC/BC = CD/AC, so AC^2 = BC*CD.",Final answer: CA² = CB * CD,partial
+24,Check whether x^2 + 3x + 1 = (x - 2)^2 is a quadratic equation.,No,"The given equation is $ x^2 + 3x + 1 = (x - 2)^2 $. To check if it is a quadratic equation, we simplify the equation and analyze its degree. 
+
+First, expand the right-hand side:  
+$$
+(x - 2)^2 = x^2 - 4x + 4
+$$
+
+Now, substitute into the original equation:  
+$$
+x^2 + 3x + 1 = x^2 - 4x + 4
+$$
+
+Subtract $ x^2 $ from both sides:  
+$$
+3x + 1 = -4x + 4
+$$
+
+Add $ 4x $ to both sides:  
+$$
+7x + 1 = 4
+$$
+
+Subtract 1 from both sides:  
+$$
+7x = 3
+$$
+
+Divide by 7:  
+$$
+x = \frac{3}{7}
+$$
+
+The equation simplifies to a linear equation, not a quadratic equation. Therefore, the given equation is not a quadratic equation.
+
+Final answer: The given equation is not a quadratic equation.",correct
+25,Find the zeroes of x^2 - 2x - 8 and verify the relationship between the zeroes and the coefficients.,"Zeroes: -2, 4. Sum = -2 + 4 = 2 = -b/a; product = (-2)(4) = -8 = c/a.","Final answer: The zeroes are 4 and -2, and the sum of the zeroes is 2 which equals -b/a, and the product of the zeroes is -8 which equals c/a.",correct
+26,Check whether (x - 3)(2x + 1) = x(x + 5) is a quadratic equation.,Yes,Final answer: The equation is a quadratic equation.,correct
+27,Check whether (x - 3)(2x + 1) = x(x + 5) is a quadratic equation.,Yes,"To check whether the equation $(x - 3)(2x + 1) = x(x + 5)$ is a quadratic equation, we first expand both sides and simplify.
+
+**Left-hand side:**
+$$
+(x - 3)(2x + 1) = x(2x + 1) - 3(2x + 1) = 2x^2 + x - 6x - 3 = 2x^2 - 5x - 3
+$$
+
+**Right-hand side:**
+$$
+x(x + 5) = x^2 + 5x
+$$
+
+Now, set the left-hand side equal to the right-hand side:
+$$
+2x^2 - 5x - 3 = x^2 + 5x
+$$
+
+Subtract $x^2 + 5x$ from both sides:
+$$
+2x^2 - 5x - 3 - x^2 - 5x = 0
+$$
+
+Simplify:
+$$
+x^2 - 10x - 3 = 0
+$$
+
+This is a quadratic equation in the form $ax^2 + bx + c = 0$, where $a = 1$, $b = -10$, and $c = -3$.
+
+Final answer: The equation is a quadratic equation.",correct
+28,A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q so that OQ = 12 cm. Length PQ is : (A) 12 cm (B) 13 cm (C) 8.5 cm (D) sqrt(119) cm.,D (sqrt(119) cm),Final answer: D,correct
+29,"State the distance formula between P(x1, y1) and Q(x2, y2).",PQ = sqrt((x2 - x1)^2 + (y2 - y1)^2).,"Final answer: The distance formula between P(x₁, y₁) and Q(x₂, y₂) is √[(x₂ - x₁)² + (y₂ - y₁)²].",correct
+30,Find the zeroes of 4u^2 + 8u and verify the relationship between the zeroes and the coefficients.,"Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a.","Final answer: The zeroes are 0 and -2, and the sum is -2, product is 0.",correct
+31,"Find the point on the x-axis which is equidistant from (2, -5) and (-2, 9).","(- 7, 0)","Final answer: (-7, 0)",correct
+32,"Using Theorem 6.1, prove that a line drawn through the mid-point of one side of a triangle parallel to another side bisects the third side. (Recall that you have proved it in Class IX).","Let D be the midpoint of AB and let DE be drawn parallel to BC, meeting AC at E. By Theorem 6.1, AD/DB = AE/EC. Since AD = DB, AE = EC. Hence E is the midpoint of AC, so the line bisects the third side.",Final answer: Theorem 6.1 is proven.,partial
+33,How many tangents can a circle have?,Infinitely many.,Final answer: Infinitely many tangents can be drawn to a circle.,correct
+34,"5 pencils and 7 pens together cost Rs.50, whereas 7 pencils and 5 pens together cost Rs.46. Find the cost of one pencil and one pen.",Pencil = Rs.3; Pen = Rs.5,"Let the cost of one pencil be $ x $ and the cost of one pen be $ y $. According to the given information, we can form the following system of equations:
+
+$$
+5x + 7y = 50 \quad \text{(1)}
+$$
+$$
+7x + 5y = 46 \quad \text{(2)}
+$$
+
+To solve this system, we can use the elimination method. Multiply equation (1) by 7 and equation (2) by 5 to eliminate $ x $:
+
+$$
+35x + 49y = 350 \quad \text{(3)}
+$$
+$$
+35x + 25y = 230 \quad \text{(4)}
+$$
+
+Subtract equation (4) from equation (3):
+
+$$
+(35x + 49y) - (35x + 25y) = 350 - 230
+$$
+$$
+24y = 120
+$$
+$$
+y = 5
+$$
+
+Now substitute $ y = 5 $ into equation (1):
+
+$$
+5x + 7(5) = 50
+$$
+$$
+5x + 35 = 50
+$$
+$$
+5x = 15
+$$
+$$
+x = 3
+$$
+
+Final answer: Final answer: The cost of one pencil is Rs. 3 and the cost of one pen is Rs. 5.",correct
+35,Express 7429 as a product of its prime factors.,17 * 19 * 23,Final answer: 7429 = 17 × 19 × 23,correct
+36,"Express the trigonometric ratios sin A, sec A and tan A in terms of cot A.",sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A.,"Final answer: sin A = 1 / √(1 + cot² A), sec A = √(1 + cot² A) / cot A, tan A = 1 / cot A",correct
+37,"In the following APs, find the missing terms in the boxes: (i) 2, __, 26; (ii) __, 13, __, 23; (iii) 5, __, __, 9 1/2; (iv) -4, __, __, __, __, 6; (v) __, 38, __, __, __, -22.","(i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7.","Final answer: 14, 8, 6.5, -2, 0, 2, 4, 50.5, 25.5, 13, 0.5",partial
+38,"Given 2x + 3y - 8 = 0, write one possible linear equation whose graphical representation forms an intersecting pair with it.",One possible equation is 3x + 2y - 7 = 0,Final answer: 2x + y - 5 = 0,correct
+39,"An umbrella has 8 ribs which are equally spaced (see Fig. 11.10). Assuming umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella.",22275/28 cm^2.,Final answer: $\frac{2025}{8}\pi$ cm²,correct
+40,"In a retail market, fruit vendors were selling mangoes kept in packing boxes. These boxes contained varying number of mangoes. The following was the distribution of mangoes according to the number of boxes. Number of mangoes 50 - 52 53 - 55 56 - 58 59 - 61 62 - 64 Number of boxes 15 110 135 115 25 Find the mean number of mangoes kept in a packing box. Which method of finding the mean did you choose?",57.19,Final answer: 57.1875,correct
+41,"For the following APs, write the first term and the common difference: (i) 3, 1, -1, -3, ...; (ii) -5, -1, 3, 7, ...; (iii) 1/3, 5/3, 9/3, 13/3, ...; (iv) 0.6, 1.7, 2.8, 3.9, ...","(i) a = 3, d = -2; (ii) a = -5, d = 4; (iii) a = 1/3, d = 4/3; (iv) a = 0.6, d = 1.1.","Final answer: (i) First term: 3, Common difference: -2; (ii) First term: -5, Common difference: 4; (iii) First term: 1/3, Common difference: 4/3; (iv) First term: 0.6, Common difference: 1.1",correct
+42,"A round table cover has a regular hexagon inscribed in the circle, forming six equal designs between the hexagon and the circle. If the radius of the cover is 28 cm, find the cost of making the six designs at the rate of Rs. 0.35 per cm^2. (Use sqrt(3) = 1.7).",Rs. 162.68.,,incorrect
+43,Find a quadratic polynomial whose zeroes have sum -1/4 and product 1/4.,4x^2 + x + 1,Final answer: x² + (1/4)x + 1/4,correct
+44,Express 3825 as a product of its prime factors.,3^2 * 5^2 * 17,"To express 3825 as a product of its prime factors, we start by dividing by the smallest prime numbers:
+
+- 3825 ÷ 5 = 765  
+- 765 ÷ 5 = 153  
+- 153 ÷ 3 = 51  
+- 51 ÷ 3 = 17  
+- 17 is a prime number.
+
+Thus, the prime factorization of 3825 is:
+
+Final answer: 3825 = 3² × 5² × 17",correct
+45,Find the roots of 2x^2 - x + 1/8 = 0 by factorisation.,1/4 and 1/4,"To find the roots of the quadratic equation $ 2x^2 - x + \frac{1}{8} = 0 $ by factorisation, we need to factor the quadratic expression into two binomials. However, this equation is not easily factorable by simple integer factorisation due to the fractional constant term. Let's proceed step-by-step:
+
+1. Multiply the entire equation by 8 to eliminate the fraction:
+   $$
+   8(2x^2 - x + \frac{1}{8}) = 0 \implies 16x^2 - 8x + 1 = 0
+   $$
+
+2. Now, we attempt to factor $ 16x^2 - 8x + 1 $. We look for two numbers that multiply to $ 16 \times 1 = 16 $ and add to $ -8 $. These numbers are $ -4 $ and $ -4 $.
+
+3. Rewrite the middle term using these numbers:
+   $$
+   16x^2 - 4x - 4x + 1 = 0
+   $$
+
+4. Group the terms:
+   $$
+   (16x^2 - 4x) + (-4x + 1) = 0
+   $$
+
+5. Factor each group:
+   $$
+   4x(4x - 1) - 1(4x - 1) = 0
+   $$
+
+6. Factor out the common binomial factor:
+   $$
+   (4x - 1)(4x - 1) = 0
+   $$
+
+7. Set each factor equal to zero:
+   $$
+   4x - 1 = 0 \implies x = \frac{1}{4}
+   $$
+
+Final answer: The root of the equation is $ x = \frac{1}{4} $.",correct
+46,"If tangents PA and PB from a point P to a circle with centre O are inclined to each other at an angle of 80 degrees, then angle POA is equal to: (A) 50 degrees (B) 60 degrees (C) 70 degrees (D) 80 degrees.",A,Final answer: A,correct
+47,"From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius of the circle is (A) 7 cm (B) 12 cm (C) 15 cm (D) 24.5 cm",A,Final answer: A,correct
+48,Prove that the tangents drawn at the ends of a diameter of a circle are parallel.,"The tangents at the endpoints of a diameter are both perpendicular to the same diameter, so they are parallel.",Final answer: The tangents drawn at the ends of a diameter of a circle are parallel.,partial
+49,"In a retail market, fruit vendors were selling mangoes kept in packing boxes. These boxes contained varying number of mangoes. The following was the distribution of mangoes according to the number of boxes. Number of mangoes 50 - 52 53 - 55 56 - 58 59 - 61 62 - 64 Number of boxes 15 110 135 115 25 Find the mean number of mangoes kept in a packing box. Which method of finding the mean did you choose?",57.19,The mean number of mangoes kept in a packing box is calculated using the assumed mean method. Final answer: The mean number of mangoes kept in a packing box is 57.5.,partial
+50,"Determine if the points (1, 5), (2, 3) and (- 2, - 11) are collinear.",No,"Final answer: The points (1, 5), (2, 3), and (-2, -11) are not collinear.",correct
+51,State the AA similarity criterion for triangles.,"If two angles of one triangle are respectively equal to two angles of another triangle, the triangles are similar (AA).","The AA similarity criterion for triangles states that if two angles of one triangle are equal to two angles of another triangle, then the two triangles are similar. Final answer: If two angles of one triangle are equal to two angles of another triangle, then the triangles are similar.",correct
+52,"Find the coordinates of the point which divides the join of (-1, 7) and (4, -3) in the ratio 2 : 3.","(1, 3).","Final answer: (1, 3)",correct
+53,"Given 15 cot A = 8, find sin A and sec A.",sin A = 15/17; sec A = 17/8.,"Final answer: sin A = 15/17, sec A = 17/8",correct
+54,"Find the LCM and HCF of 12, 15 and 21 by applying the prime factorisation method.",LCM = 420; HCF = 3,Final answer: HCF is 3 and LCM is 420.,correct
+55,Find a quadratic polynomial whose zeroes have sum 1 and product 1.,x^2 - x + 1,Final answer: x² - x + 1,correct
+56,"A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in Fig. 12.11. If the height of the cylinder is 10 cm, and its base is of radius 3.5 cm, find the total surface area of the article.",374 cm^2.,"To find the total surface area of the article, we need to consider the surface area of the cylinder minus the areas of the two hemispheres removed from the ends, plus the surface area of the two hemispheres (which is equivalent to the surface area of a full sphere). The total surface area of the article is calculated as follows:
+
+1. **Surface area of the cylinder**:
+   - The surface area of a cylinder is $ 2\pi r h $, where $ r = 3.5 $ cm and $ h = 10 $ cm.
+   - $ 2\pi \times 3.5 \times 10 = 70\pi $ cm².
+
+2. **Surface area of the hemispheres**:
+   - The surface area of a hemisphere is $ 2\pi r^2 $, and since there are two hemispheres, the total surface area is $ 2 \times 2\pi r^2 = 4\pi r^2 $.
+   - $ 4\pi \times (3.5)^2 = 4\pi \times 12.25 = 49\pi $ cm².
+
+3. **Total surface area of the article**:
+   - Subtract the areas of the hemispheres from the cylinder's surface area.
+   - $ 70\pi - 49\pi = 21\pi $ cm².
+
+Final answer: Final answer: $ 21\pi $ cm²",incorrect
+57,"In Fig. 10.11, if TP and TQ are the two tangents to a circle with centre O such that angle POQ = 110 degrees, then angle PTQ is equal to: (A) 60 degrees (B) 70 degrees (C) 80 degrees (D) 90 degrees.",B,Final answer: B,correct
+58,"On comparing the ratios for 9x + 3y + 12 = 0 and 18x + 6y + 24 = 0, determine whether the lines intersect, are parallel or coincident.",Coincident,Final answer: The lines are coincident.,correct
+59,A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag. What is the probability that the ball drawn is (i) red ? (ii) not red?,(i) 3/8; (ii) 5/8.,"(i) The probability that the ball drawn is red is calculated by dividing the number of red balls by the total number of balls. There are 3 red balls and 5 black balls, so the total number of balls is 3 + 5 = 8. Therefore, the probability is $ \frac{3}{8} $.
+
+(ii) The probability that the ball drawn is not red is calculated by dividing the number of non-red balls (black balls) by the total number of balls. There are 5 black balls, so the probability is $ \frac{5}{8} $.
+
+Final answer: Final answer: The probability that the ball drawn is red is $ \frac{3}{8} $ and the probability that the ball drawn is not red is $ \frac{5}{8} $.",correct
+60,"Find the values of y for which the distance between the points P(2, - 3) and Q(10, y) is 10 units.","- 9, 3","Final answer: y = 3, -9",correct
+61,"If cot(theta) = 7/8, evaluate: (i) (1 + sin(theta))(1 - sin(theta))/((1 + cos(theta))(1 - cos(theta))); (ii) cot^2(theta).",(i) 49/64; (ii) 49/64.,Final answer: 49/64,partial
+62,Check whether (2x - 1)(x - 3) = (x + 5)(x - 1) is a quadratic equation.,Yes,"To check whether the equation $(2x - 1)(x - 3) = (x + 5)(x - 1)$ is a quadratic equation, we first expand both sides and simplify.
+
+**Left-hand side:**
+$$
+(2x - 1)(x - 3) = 2x(x - 3) - 1(x - 3) = 2x^2 - 6x - x + 3 = 2x^2 - 7x + 3
+$$
+
+**Right-hand side:**
+$$
+(x + 5)(x - 1) = x(x - 1) + 5(x - 1) = x^2 - x + 5x - 5 = x^2 + 4x - 5
+$$
+
+Now, set the left-hand side equal to the right-hand side:
+$$
+2x^2 - 7x + 3 = x^2 + 4x - 5
+$$
+
+Subtract $x^2 + 4x - 5$ from both sides:
+$$
+2x^2 - 7x + 3 - x^2 - 4x + 5 = 0
+$$
+
+Simplify:
+$$
+x^2 - 11x + 8 = 0
+$$
+
+This is a quadratic equation because the highest power of $x$ is 2.
+
+Final answer: The equation is a quadratic equation.",correct
+63,"Find the coordinates of the point which divides the join of (-1, 7) and (4, -3) in the ratio 2 : 3.","(1, 3).","Final answer: The coordinates are (1, 3).",correct
+64,Tick the correct answer: Area of a sector of angle p (in degrees) of a circle with radius R is: (A) (p/180)*2*pi*R; (B) (p/180)*pi*R^2; (C) (p/360)*2*pi*R; (D) (p/720)*2*pi*R^2.,D.,Final answer: D,correct
+65,"For 2x + y - 6 = 0 and 4x - 2y - 4 = 0, classify the pair and, if consistent, obtain the solution graphically.","Consistent; x = 2, y = 2","Final answer: The pair of equations is consistent and the solution is (2, 2).",correct
+66,Evaluate: (i) sin 60 degrees cos 30 degrees + sin 30 degrees cos 60 degrees; (ii) 2 tan^2 45 degrees + cos^2 30 degrees - sin^2 60 degrees; (iii) (cos 45 degrees)/(sec 30 degrees + cosec 30 degrees); (iv) (sin 30 degrees + tan 45 degrees - cosec 60 degrees)/(sec 30 degrees + cos 60 degrees + cot 45 degrees); (v) (5 cos^2 60 degrees + 4 sec^2 30 degrees - tan^2 45 degrees)/(sin^2 30 degrees + cos^2 30 degrees).,(i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12.,"Final answer: 1, 2, (3√2 - √6)/8, (43 - 24√3)/11, 67/12",correct
+67,Find the zeroes of 4u^2 + 8u and verify the relationship between the zeroes and the coefficients.,"Zeroes: -2, 0. Sum = -2 = -b/a; product = 0 = c/a.","To find the zeroes of the quadratic expression $ 4u^2 + 8u $, we factor it:
+
+$$
+4u^2 + 8u = 4u(u + 2)
+$$
+
+Setting the expression equal to zero:
+
+$$
+4u(u + 2) = 0
+$$
+
+This gives the zeroes:
+
+$$
+u = 0 \quad \text{and} \quad u = -2
+$$
+
+Now, to verify the relationship between the zeroes and the coefficients:
+
+For a quadratic equation of the form $ ax^2 + bx + c = 0 $, the sum of the zeroes is $ -\frac{b}{a} $ and the product is $ \frac{c}{a} $.
+
+Here, $ a = 4 $, $ b = 8 $, and $ c = 0 $.
+
+Sum of the zeroes:
+
+$$
+-\frac{b}{a} = -\frac{8}{4} = -2
+$$
+
+Product of the zeroes:
+
+$$
+\frac{c}{a} = \frac{0}{4} = 0
+$$
+
+The zeroes are $ 0 $ and $ -2 $, which match the values found earlier.
+
+Final answer: The zeroes are $ 0 $ and $ -2 $, and the sum of the zeroes is $ -2 $, the product is $ 0 $.",correct
+68,Check whether x^3 - 4x^2 - x + 1 = (x - 2)^3 is a quadratic equation.,Yes,Final answer: The equation is a quadratic equation.,correct
+69,A tree breaks due to storm and the broken part bends so that the top of the tree touches the ground making an angle 30 degrees with it. The distance between the foot of the tree and the point where the top touches the ground is 8 m. Find the height of the tree.,8*sqrt(3) m,"To solve this problem, we can use trigonometry. The tree forms a right triangle with the ground and the broken part. The angle between the broken part and the ground is 30 degrees, and the distance from the foot of the tree to the point where the top touches the ground is 8 meters. This distance is the adjacent side of the triangle, and the hypotenuse is the length of the broken tree part. We can use the cosine function to find the length of the broken part, and then add the height of the unbroken part to get the total height of the tree.
+
+Final answer: The height of the tree is 8√3 meters.",correct
+70,"A gulab jamun, contains sugar syrup up to about 30% of its volume. Find approximately how much syrup would be found in 45 gulab jamuns, each shaped like a cylinder with two hemispherical ends with length 5 cm and diameter 2.8 cm (see Fig. 12.15).",338 cm^3.,Final answer: 571 cm³,incorrect
+71,"A round table cover has a regular hexagon inscribed in the circle, forming six equal designs between the hexagon and the circle. If the radius of the cover is 28 cm, find the cost of making the six designs at the rate of Rs. 0.35 per cm^2. (Use sqrt(3) = 1.7).",Rs. 162.68.,Final answer: 161.896,incorrect
+72,Check whether (x - 2)(x + 1) = (x - 1)(x + 3) is a quadratic equation.,No,Final answer: The given equation is not a quadratic equation.,correct
+73,What is the geometrical meaning of the zeroes of a quadratic polynomial ax^2 + bx + c?,They are the x-coordinates of the points where the graph y = ax^2 + bx + c intersects the x-axis.,The zeroes of a quadratic polynomial ax² + bx + c represent the x-intercepts of the parabola. Final answer: The zeroes of the quadratic polynomial correspond to the x-intercepts of the parabola.,correct
+74,"In Fig. 10.13, XY and X'Y' are two parallel tangents to a circle with centre O, and another tangent AB with point of contact C intersects XY at A and X'Y' at B. Prove that angle AOB = 90 degrees.","Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = 90 degrees.",Final answer: angle AOB = 90°,partial
+75,Check whether (2x - 1)(x - 3) = (x + 5)(x - 1) is a quadratic equation.,Yes,"The given equation is (2x - 1)(x - 3) = (x + 5)(x - 1). To check if it is a quadratic equation, we expand both sides and simplify. 
+
+Left side: (2x - 1)(x - 3) = 2x(x - 3) - 1(x - 3) = 2x² - 6x - x + 3 = 2x² - 7x + 3
+
+Right side: (x + 5)(x - 1) = x(x - 1) + 5(x - 1) = x² - x + 5x - 5 = x² + 4x - 5
+
+Now, set the left side equal to the right side: 2x² - 7x + 3 = x² + 4x - 5
+
+Subtract the right side from both sides: 2x² - 7x + 3 - x² - 4x + 5 = 0
+
+Simplify: x² - 11x + 8 = 0
+
+This is a quadratic equation because it is a second-degree polynomial in x. 
+
+Final answer: The equation is a quadratic equation.",correct
+76,Choose the correct option and justify your choice: (i) 2 tan 30 degrees/(1 + tan^2 30 degrees) = (A) sin 60 degrees (B) cos 60 degrees (C) tan 60 degrees (D) sin 30 degrees; (ii) (1 - tan^2 45 degrees)/(1 + tan^2 45 degrees) = (A) tan 90 degrees (B) 1 (C) sin 45 degrees (D) 0; (iii) sin 2A = 2 sin A is true when A = (A) 0 degrees (B) 30 degrees (C) 45 degrees (D) 60 degrees; (iv) 2 tan 30 degrees/(1 - tan^2 30 degrees) = (A) cos 60 degrees (B) sin 60 degrees (C) tan 60 degrees (D) sin 30 degrees.,(i) A; (ii) D; (iii) A; (iv) C.,"Final answer: (i) B, (ii) B, (iii) A, (iv) A",partial
+77,An AP consists of 50 terms of which 3rd term is 12 and the last term is 106. Find the 29th term.,64,"To find the 29th term of an arithmetic progression (AP), we use the formula for the nth term of an AP:  
+$$ a_n = a + (n - 1)d $$  
+where $ a $ is the first term, $ d $ is the common difference, and $ n $ is the term number.
+
+We are given:  
+- The 3rd term ($ a_3 $) is 12.  
+- The 50th term ($ a_{50} $) is 106.  
+
+From the formula for the 3rd term:  
+$$ a_3 = a + 2d = 12 $$  
+From the formula for the 50th term:  
+$$ a_{50} = a + 49d = 106 $$  
+
+Subtract the first equation from the second:  
+$$ (a + 49d) - (a + 2d) = 106 - 12 $$  
+$$ 47d = 94 $$  
+$$ d = \frac{94}{47} = 2 $$  
+
+Now substitute $ d = 2 $ into the equation for the 3rd term:  
+$$ a + 2(2) = 12 $$  
+$$ a + 4 = 12 $$  
+$$ a = 8 $$  
+
+Now find the 29th term:  
+$$ a_{29} = a + (29 - 1)d = 8 + 28 \cdot 2 = 8 + 56 = 64 $$  
+
+Final answer: Final answer: 64",correct
+78,"Two APs have the same common difference. The difference between their 100th terms is 100, what is the difference between their 1000th terms?",100,Final answer: 100,correct
+79,"The following data gives the observed lifetimes (in hours) of 225 electrical components: Lifetimes (in hours): 0-20, 20-40, 40-60, 60-80, 80-100, 100-120. Frequency: 10, 35, 52, 61, 38, 29. Determine the modal lifetime of the components.",65.625 hours.,"The given data represents the lifetimes of electrical components in intervals with their respective frequencies. The modal lifetime is the value that occurs most frequently in the data. Since the data is grouped into intervals, we cannot directly determine the exact modal value. However, the modal class is the class with the highest frequency, which is 60-80 with a frequency of 61. 
+
+Final answer: The modal class is 60-80.",partial
+80,Evaluate: (i) sin 60 degrees cos 30 degrees + sin 30 degrees cos 60 degrees; (ii) 2 tan^2 45 degrees + cos^2 30 degrees - sin^2 60 degrees; (iii) (cos 45 degrees)/(sec 30 degrees + cosec 30 degrees); (iv) (sin 30 degrees + tan 45 degrees - cosec 60 degrees)/(sec 30 degrees + cos 60 degrees + cot 45 degrees); (v) (5 cos^2 60 degrees + 4 sec^2 30 degrees - tan^2 45 degrees)/(sin^2 30 degrees + cos^2 30 degrees).,(i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/12.,"Final answer: 1, 2, (3√2 - √6)/8, (43 - 24√3)/11, 67/12",correct
+81,The following table gives the literacy rate (in percentage) of 35 cities. Find the mean literacy rate. Literacy rate (in %) 45 - 55 55 - 65 65 - 75 75 - 85 85 - 95 Number of cities 3 10 11 8 3,69.43 %,Final answer: 39.71,incorrect
+82,"If sin A = 3/4, calculate cos A and tan A.",cos A = sqrt(7)/4; tan A = 3/sqrt(7).,"Final answer: cos A = √7⁄4, tan A = 3√7⁄7",correct
+83,"An umbrella has 8 ribs which are equally spaced (see Fig. 11.10). Assuming umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella.",22275/28 cm^2.,Final answer: \boxed{\dfrac{2025\pi - 405\sqrt{2}}{8}},incorrect
+84,Determine whether 3x + 2y = 5 and 2x - 3y = 7 are consistent or inconsistent.,Consistent,Final answer: The equations are consistent.,correct
+85,Find the roots of 2x^2 - x + 1/8 = 0 by factorisation.,1/4 and 1/4,Final answer: x = 1/4,correct
+86,A pen stand made of wood is in the shape of a cuboid with four conical depressions to hold pens. The dimensions of the cuboid are 15 cm by 10 cm by 3.5 cm. The radius of each of the depressions is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand (see Fig. 12.16).,523.53 cm^3.,Final answer: 7853/15 cm³,correct
+87,"Check whether (5, - 2), (6, 4) and (7, - 2) are the vertices of an isosceles triangle.",Yes,"Final answer: The points (5, -2), (6, 4), and (7, -2) form an isosceles triangle.",correct
+88,Find the zeroes of 3x^2 - x - 4 and verify the relationship between the zeroes and the coefficients.,"Zeroes: -1, 4/3. Sum = 1/3 = -b/a; product = -4/3 = c/a.","Final answer: The zeroes are $ \frac{4}{3} $ and $ -1 $, with sum $ \frac{1}{3} $ and product $ -\frac{4}{3} $, matching the coefficients $ a = 3 $, $ b = -1 $, $ c = -4 $.",correct
+89,Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle.,8 cm,Final answer: The length of the chord is 8 cm.,correct
+90,D is a point on the side BC of triangle ABC such that angle ADC = angle BAC. Show that CA^2 = CB*CD.,"Since D lies on BC, angle ACD = angle BCA. Given angle ADC = angle BAC. Thus triangles ACD and BAC are similar by AA. Therefore AC/BC = CD/AC, so AC^2 = BC*CD.",Final answer: CA² = CB * CD,partial
+91,"An umbrella has 8 ribs which are equally spaced (see Fig. 11.10). Assuming umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella.",22275/28 cm^2.,Final answer: 794.8125,incorrect
+92,"Two APs have the same common difference. The difference between their 100th terms is 100, what is the difference between their 1000th terms?",100,Final answer: 100,correct
+93,Find the roots of 2x^2 - x + 1/8 = 0 by factorisation.,1/4 and 1/4,Final answer: x = 1/4,correct
+94,"Which term of the AP : 3, 8, 13, 18, . . . ,is 78?",16th term,Final answer: 16,correct
+95,State the SSS similarity criterion for triangles.,"If the corresponding sides of two triangles are in the same ratio, the triangles are similar (SSS).","Final answer: If the sides of one triangle are proportional to the sides of another triangle, then the triangles are similar (SSS similarity criterion).",correct
+96,"If angles A and B are acute angles such that cos A = cos B, then show that A = B.","For acute angles, cos(theta) is one-to-one, so cos A = cos B implies A = B.",Final answer: A = B,partial
+97,Check whether x^2 - 2x = (-2)(3 - x) is a quadratic equation.,Yes,"Final answer: Yes, it is a quadratic equation.",correct
+98,State the relationship between a tangent and the radius at the point of contact.,The tangent to a circle is perpendicular to the radius through the point of contact.,Final answer: The tangent is perpendicular to the radius at the point of contact.,correct
+99,The table below shows the daily expenditure on food of 25 households in a locality. Daily expenditure 100 - 150 150 - 200 200 - 250 250 - 300 300 - 350 (in Rs. ) Number of 4 5 12 2 2 households Find the mean daily expenditure on food by a suitable method.,Rs. 211.,Final answer: 211,correct
+100,Why is tossing a coin considered to be a fair way of deciding which team should get the ball at the beginning of a football game?,"Head and tail are equally likely, so either team has an equal chance.","Tossing a coin is fair because it has two equally likely outcomes (heads or tails), ensuring equal probability for each team to receive the ball. Final answer: The fairness of tossing a coin arises from the equal probability of heads and tails, ensuring unbiased decision-making.",correct

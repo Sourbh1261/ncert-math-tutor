@@ -1,0 +1,116 @@
+Grading judgement calls, to_label_eval_rev_forcing.csv (answer text only, grade_new.py rules, precedents in known_all.json). AI-assisted; overrule any line.
+Columns: index | question | reference | model final answer | LABEL | script suggestion | reason ('-' = direct comparison with the key, no judgement needed)
+112 answers labelled; 6 differ from the script suggestion; 34 carry a written reason.
+
+#0 | C10_MATH_CH10_Q005 | REF: B | ANS: 80 degrees | INCORRECT | sugg=i | -
+#1 | C10_MATH_CH10_Q012 | REF: Using the tangent-radius perpendicularity and equal tangent lengths, angle AOB = | ANS: final answer: ∠aob = 90°. | CORRECT | sugg=c | -
+#2 | C10_MATH_CH10_Q013 | REF: AB = 15 cm, AC = 13 cm | ANS: the sides ab and ac are $ x + 8 $ cm and $ x + 6 $ cm, but the value of $ x $ cannot be determined with the given information. | INCORRECT | sugg=i | -
+#3 | C10_MATH_CH11_Q002 | REF: 77/8 cm^2 | ANS: 9.625 cm² | CORRECT | sugg=c | -
+#4 | C10_MATH_CH11_Q004 | REF: (i) 28.5 cm^2; (ii) 235.5 cm^2. | ANS: (i) 28.5 cm², (ii) 235.5 cm². | CORRECT | sugg=c | -
+#5 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: $ 7\pi $, $ 73.5\pi $, $ 73.5\pi - \frac{441\sqrt{3}}{4} $ | CORRECT | sugg=c | -
+#6 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: (294π - 441√3)/4 | PARTIAL | sugg=- | Gives only (iii) segment area (294pi-441sqrt3)/4; (i),(ii) absent -> partial
+#7 | C10_MATH_CH11_Q005 | REF: (i) 22 cm; (ii) 231 cm^2; (iii) (231 - 441*sqrt(3)/4) cm^2. | ANS: (i) 7π cm, (ii) 73.5π cm², (iii) $\frac{294\pi - 441\sqrt{3}}{4}$ cm² | CORRECT | sugg=c | -
+#8 | C10_MATH_CH11_Q006 | REF: 20.4375 cm^2; 686.0625 cm^2. | ANS: the area of the minor segment is 20.4375 cm² and the area of the major segment is 686.0625 cm². | CORRECT | sugg=c | -
+#9 | C10_MATH_CH11_Q007 | REF: 88.44 cm^2. | ANS: 150.72 - 62.28 = 88.44 cm² | CORRECT | sugg=- | -
+#10 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: (i) $ 35\pi + 175 $ mm, (ii) $ \frac{25\pi}{10} $ mm² | PARTIAL | sugg=- | (i) 35pi+175=285 right; (ii) 25pi/10 is wrong (key 385/4) -> partial
+#11 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: (i) $ \pi \times 35 + 175 $ mm, (ii) $ \frac{\pi \times (17.5)^2}{10} $ | CORRECT | sugg=- | (i) right; (ii) pi*(17.5)^2/10 = 96.25 = key -> correct
+#12 | C10_MATH_CH11_Q009 | REF: (i) 285 mm; (ii) 385/4 mm^2. | ANS: (i) the total length of the silver wire required is $35\pi + 175$ mm. (ii) the area of each sector is $\frac{245}{8}\pi$ mm². | CORRECT | sugg=c | (i) 285, (ii) 245pi/8 = 96.25 -> correct
+#13 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: $\frac{14375}{36}\pi$ cm² | CORRECT | sugg=c | 14375/36*pi with 22/7 = 1254.96 = key 158125/126 -> correct (symbolic pi accepted as in earlier labels)
+#14 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: the total area cleaned at each sweep is $\frac{14375}{36}\pi$ square centimeters. | CORRECT | sugg=c | -
+#15 | C10_MATH_CH11_Q011 | REF: 158125/126 cm^2. | ANS: the total area cleaned at each sweep of the blades is $\frac{14375}{36}\pi$ cm². | CORRECT | sugg=c | -
+#16 | C10_MATH_CH11_Q012 | REF: 189.97 km^2. | ANS: 189.97 km² | CORRECT | sugg=c | -
+#17 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: final answer: 162.33 | INCORRECT | sugg=- | 162.33 vs key 162.68 (0.2%), not a rounding of the key; precedent 161.90 = incorrect (tolerance rule pending)
+#18 | C10_MATH_CH11_Q013 | REF: Rs. 162.68. | ANS: the cost of making the six designs is rs. 161.90. | INCORRECT | sugg=i | -
+#19 | C10_MATH_CH11_Q015 | REF: (theta/360) * pi * r^2. | ANS: the area of a sector with radius $ r $ and angle $ \theta $ degrees is $ \frac{\pi r^2 \theta}{360} $. | CORRECT | sugg=c | -
+#20 | C10_MATH_CH12_Q003 | REF: 214.5 cm^2 | ANS: the total surface area of the toy is $68.25\pi$ cm². | CORRECT | sugg=c | -
+#21 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: 245 + \frac{49}{2}\pi \text{ cm}^2 | PARTIAL | sugg=p | -
+#22 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter is 7 cm, and the surface area is $245 + \frac{49}{2}\pi$ cm². | PARTIAL | sugg=p | -
+#23 | C10_MATH_CH12_Q004 | REF: Greatest diameter = 7 cm; surface area = 332.5 cm^2. | ANS: the greatest diameter of the hemisphere is 7 cm, and the surface area of the solid is $245 + \frac{49}{2}\pi$ cm². | PARTIAL | sugg=p | -
+#24 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: $6a^2 + \frac{\pi a^2}{4}$ | CORRECT | sugg=i | Uses 'a' for the edge (question calls it l); expression equals key (l^2/4)(pi+24); suggestion i overridden -> correct, same as #25
+#25 | C10_MATH_CH12_Q005 | REF: (l^2/4) * (pi + 24). | ANS: 6a² + (π/4)a² | CORRECT | sugg=c | Same expression with symbol renamed; correct
+#26 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: final answer: $95\pi - 50\pi^2$ | INCORRECT | sugg=- | -
+#27 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: the surface area is $ 95\pi - 50\pi^2 $ square millimeters. | INCORRECT | sugg=- | -
+#28 | C10_MATH_CH12_Q006 | REF: 220 mm^2. | ANS: the surface area of the capsule is $95\pi - 50\pi^2$ mm². | INCORRECT | sugg=- | -
+#29 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: 14π m² and the cost is 14π × 500 rs. | CORRECT | sugg=c | -
+#30 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas is 14π m². | PARTIAL | sugg=p | -
+#31 | C10_MATH_CH12_Q007 | REF: 44 m^2; Rs. 22000. | ANS: the area of the canvas used for making the tent is $14\pi$ m², and the cost is rs. $7000\pi$. | CORRECT | sugg=c | -
+#32 | C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: 19 cm²** | INCORRECT | sugg=i | -
+#33 | C10_MATH_CH12_Q008 | REF: 18 cm^2. | ANS: 5.6π cm², which is approximately 17.59 cm², rounded to the nearest cm² is 18 cm². | CORRECT | sugg=- | States 5.6pi ~ 17.59 and rounded 18 = key -> correct
+#34 | C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: 108.5π cm² | INCORRECT | sugg=- | -
+#35 | C10_MATH_CH12_Q009 | REF: 374 cm^2. | ANS: the total surface area of the article is $84\pi$ cm². | INCORRECT | sugg=i | -
+#36 | C10_MATH_CH12_Q011 | REF: 66 cm^3. Volume of air = (1/3)*pi*r^2*h1 + pi*r^2*h2 + (1/3)*pi*r^2*h1 = (1/3)*p | ANS: the volume of air contained in the model is $ 30\pi $ cm³. | INCORRECT | sugg=i | -
+#37 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: 45423/250 π cm³ ≈ 181.69 cm³ | INCORRECT | sugg=- | -
+#38 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: 569.295 cm³ | INCORRECT | sugg=- | -
+#39 | C10_MATH_CH12_Q012 | REF: 338 cm^3. | ANS: final answer: 569.7 cm³ | INCORRECT | sugg=- | -
+#40 | C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: $525 - \frac{28}{15} \pi$ | INCORRECT | sugg=- | 525 - 28pi/15 = 519.1, key 523.53 (525 - 7pi/15) -> incorrect
+#41 | C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: 525 - (7π)/15 cm³ | CORRECT | sugg=c | -
+#42 | C10_MATH_CH12_Q013 | REF: 523.53 cm^3. | ANS: the volume of wood in the entire stand is $ 525 - \frac{7\pi}{15} $ cm³. | CORRECT | sugg=c | -
+#43 | C10_MATH_CH13_Q003 | REF: f = 20 | ANS: the missing frequency f is 20. | CORRECT | sugg=c | -
+#44 | C10_MATH_CH13_Q007 | REF: 0.099 ppm | ANS: the mean concentration of so2 in the air is approximately 0.0987 ppm. | CORRECT | sugg=- | 0.0987 rounds to 0.099 (precedent: 0.10 and 0.1 labelled correct) -> correct
+#45 | C10_MATH_CH13_Q007 | REF: 0.099 ppm | ANS: the mean concentration of so₂ in the air is approximately 0.0987 ppm. | CORRECT | sugg=c | -
+#46 | C10_MATH_CH13_Q008 | REF: 12.48 days | ANS: the mean number of days a student was absent is 12.475. | CORRECT | sugg=c | -
+#47 | C10_MATH_CH13_Q010 | REF: Mode = 36.8 years, Mean = 35.37 years. Maximum number of patients admitted in th | ANS: mode is 35-45 years and mean is 35.375 years. the mode represents the most frequent age group, while the mean provides the average age, slightly higher than the mode's class interval. the mean is more | PARTIAL | sugg=p | Mean 35.375 ~ 35.37 right; mode given as class 35-45 (key 36.8) -> partial (rule: class interval for a single value is wrong)
+#48 | C10_MATH_CH13_Q011 | REF: 65.625 hours. | ANS: the modal lifetime is 65.625 hours. | CORRECT | sugg=c | -
+#49 | C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: modal monthly expenditure is 1750 rs and mean monthly expenditure is 2662.5 rs. | PARTIAL | sugg=p | Mean 2662.5 right; mode 1750 wrong -> partial
+#50 | C10_MATH_CH13_Q012 | REF: Modal monthly expenditure = Rs. 1847.83; mean monthly expenditure = Rs. 2662.5. | ANS: the modal monthly expenditure is 1750 rs and the mean monthly expenditure is 348750 / 200 = 1743.75 rs. | INCORRECT | sugg=- | -
+#51 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: mode is 20-25, mean is approximately 29.21. the mode indicates the most common teacher-student ratio, while the mean represents the average ratio across all states. | PARTIAL | sugg=- | Mean 29.21 right; mode as class interval -> partial
+#52 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is the class interval 20-25 and the mean is 29.29. | INCORRECT | sugg=- | Mean 29.29 does not round to 29.2 -> incorrect
+#53 | C10_MATH_CH13_Q013 | REF: Mode : 30.6, Mean = 29.2. Most states/U.T. have a student teacher ratio of 30.6  | ANS: the mode is the class interval 20-25 and the mean is approximately 29.21. | PARTIAL | sugg=- | Mean 29.21 right; mode as class interval -> partial
+#54 | C10_MATH_CH13_Q014 | REF: Mode = 4608.7 runs | ANS: the mode is the class with the highest frequency, which is 4000 - 5000. | INCORRECT | sugg=i | -
+#55 | C10_MATH_CH13_Q015 | REF: Mode = 44.7 cars | ANS: the mode of the data is the class 40-50. | INCORRECT | sugg=i | -
+#56 | C10_MATH_CH14_Q003 | REF: Head and tail are equally likely, so either team has an equal chance. | ANS: the coin is fair because both outcomes (heads or tails) are equally likely. | CORRECT | sugg=- | -
+#57 | C10_MATH_CH14_Q008 | REF: (i) 3/8; (ii) 5/8. | ANS: (i) probability of red is 3/8, (ii) probability of not red is 5/8. | CORRECT | sugg=c | -
+#58 | C10_MATH_CH14_Q013 | REF: (i) 1/2; (ii) 1/2; (iii) 1/2. | ANS: the probability of getting a prime number, a number between 2 and 6, or an odd number is all 1/2. | CORRECT | sugg=c | -
+#59 | C10_MATH_CH14_Q015 | REF: (i) 1/5; (ii) (a) 1/4; (b) 0. | ANS: (i) 1/5; (ii)(a) 1/4; (ii)(b) 0 | CORRECT | sugg=c | -
+#60 | C10_MATH_CH1_Q006 | REF: LCM = 182; HCF = 13; LCM * HCF = 182 * 13 = 2366 = 26 * 91. | ANS: hcf is 13, lcm is 182, and hcf × lcm = 26 × 91. | CORRECT | sugg=c | -
+#61 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: hcf = 2, lcm = 23460 | CORRECT | sugg=c | -
+#62 | C10_MATH_CH1_Q007 | REF: LCM = 23460; HCF = 2; LCM * HCF = 23460 * 2 = 46920 = 510 * 92. | ANS: hcf = 2, lcm = 23460, and hcf × lcm = 510 × 92. | CORRECT | sugg=c | -
+#63 | C10_MATH_CH1_Q008 | REF: LCM = 3024; HCF = 6; LCM * HCF = 3024 * 6 = 18144 = 336 * 54. | ANS: lcm is 3024, hcf is 6, and lcm × hcf is 18144, which equals 336 × 54. | CORRECT | sugg=c | -
+#64 | C10_MATH_CH1_Q014 | REF: 13*(7*11 + 1) = 13*78 = 1014, so the first number is composite. 5*(7*6*4*3*2*1 + | ANS: the first number is composite because it factors into 13*(7*11 + 1) = 13*78, and the second number is composite because it factors into 5*1009, both greater than 1. | CORRECT | sugg=- | -
+#65 | C10_MATH_CH2_Q001 | REF: A real number k is a zero of p(x) if p(k) = 0. | ANS: a zero of a polynomial p(x) is a value of x for which p(x) equals zero. | CORRECT | sugg=- | -
+#66 | C10_MATH_CH2_Q006 | REF: Zeroes: -1/3, 3/2. Sum = 7/6 = -b/a; product = -1/2 = c/a. | ANS: the zeroes are $-\frac{1}{3}$ and $\frac{3}{2}$, with sum $\frac{7}{6}$ and product $-\frac{1}{2}$. | CORRECT | sugg=c | -
+#67 | C10_MATH_CH2_Q008 | REF: Zeroes: -sqrt(15), sqrt(15). Sum = 0 = -b/a; product = -15 = c/a. | ANS: the zeroes of $ t^2 - 15 $ are $ \sqrt{15} $ and $ -\sqrt{15} $. the sum of the zeroes is $ 0 $, which equals $ -\frac{0}{1} $, and the product of the zeroes is $ -15 $, which equals $ \frac{-15}{1} $ | CORRECT | sugg=- | -
+#68 | C10_MATH_CH2_Q011 | REF: x^2 + 5 | ANS: the quadratic polynomial is $ x^2 + 5 $. | CORRECT | sugg=c | -
+#69 | C10_MATH_CH3_Q010 | REF: Consistent; infinitely many solutions, y = 5 - x | ANS: the pair is consistent with infinitely many solutions, and the solution set is all (x, y) such that x + y = 5. | CORRECT | sugg=c | -
+#70 | C10_MATH_CH3_Q012 | REF: Consistent; x = 2, y = 2 | ANS: the pair is consistent and the solution is x = 2, y = 2. | CORRECT | sugg=c | -
+#71 | C10_MATH_CH3_Q015 | REF: One possible equation is 3x + 2y - 7 = 0 | ANS: final answer: $ 2x + 3y - 5 = 0 $ | INCORRECT | sugg=c | 2x+3y-5=0 is PARALLEL to the given line, the question asks for an intersecting one; suggestion c overridden -> incorrect
+#72 | C10_MATH_CH4_Q001 | REF: Yes | ANS: the equation (x + 1)^2 = 2(x - 3) is a quadratic equation as it simplifies to x² + 7 = 0, which is of the form ax² + bx + c = 0 with a ≠ 0. | CORRECT | sugg=c | -
+#73 | C10_MATH_CH4_Q002 | REF: Yes | ANS: the equation is a quadratic equation as it can be rewritten as $x^2 - 4x + 6 = 0$, which is in the form $ax^2 + bx + c = 0$ with $a \neq 0$. | CORRECT | sugg=p | Rewrite x^2-4x+6=0 is correct and the conclusion 'quadratic' is right; suggestion p overridden -> correct
+#74 | C10_MATH_CH4_Q004 | REF: Yes | ANS: the equation (x - 3)(2x + 1) = x(x + 5) simplifies to a quadratic equation, which is x² - 10x - 3 = 0. | CORRECT | sugg=c | -
+#75 | C10_MATH_CH4_Q008 | REF: Yes | ANS: the equation is not a quadratic equation. | INCORRECT | sugg=- | -
+#76 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: final answer: the roots are $ \frac{1}{4} $ and $ \frac{1}{2} $. | INCORRECT | sugg=i | -
+#77 | C10_MATH_CH4_Q013 | REF: 1/4 and 1/4 | ANS: the equation has a double root at x = 1/4. | CORRECT | sugg=c | -
+#78 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: (i) 14, (ii) 8, 18, (iii) 6.5, 9, (iv) -2, 0, 2, 4, (v) -4, 38, -12, -36, -51 | PARTIAL | sugg=- | (i),(ii),(iv) right; (iii) 9 vs 8 and (v) wrong -> partial
+#79 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: (i) 14, (ii) 8, 18, (iii) 6.5, 9, (iv) -2, 0, 2, 4, (v) 53, 23, 8, -7 | PARTIAL | sugg=- | (i),(ii),(iv),(v) right; (iii) 6.5, 9 vs 6 1/2, 8 wrong -> partial
+#80 | C10_MATH_CH5_Q005 | REF: (i) 14; (ii) 8, 18; (iii) 6 1/2, 8; (iv) -2, 0, 2, 4; (v) 53, 23, 8, -7. | ANS: 14, 8, 18, 6.5, 9, -2, 0, 2, 4, 53, 23, 8, -7 | PARTIAL | sugg=- | Same as 79 without part labels -> partial
+#81 | C10_MATH_CH5_Q015 | REF: (i) 245; (ii) -180; (iii) 5505; (iv) 33/20. | ANS: (i) 245, (ii) -180, (iii) 5505, (iv) 5505 | PARTIAL | sugg=- | (iv) given 5505 vs 33/20 wrong; others right -> partial
+#82 | C10_MATH_CH6_Q001 | REF: (i) Similar (ii) Similar (iii) Equilateral (iv) Equal, Proportional | ANS: (i) similar, (ii) similar, (iii) false, (iv) (a) equal, (b) proportional | PARTIAL | sugg=- | (iii) 'false' instead of 'equilateral'; others right -> partial (same for 83, 84)
+#83 | C10_MATH_CH6_Q001 | REF: (i) Similar (ii) Similar (iii) Equilateral (iv) Equal, Proportional | ANS: (i) similar, (ii) similar, (iii) false, (iv) (a) equal, (b) proportional. | PARTIAL | sugg=- | -
+#84 | C10_MATH_CH6_Q001 | REF: (i) Similar (ii) Similar (iii) Equilateral (iv) Equal, Proportional | ANS: (i) similar, (ii) similar, (iii) false, (iv) (equal, proportional) | PARTIAL | sugg=- | -
+#85 | C10_MATH_CH6_Q009 | REF: If the corresponding angles of two triangles are equal, the triangles are simila | ANS: the aaa similarity criterion states that if all three angles of one triangle are equal to the corresponding angles of another triangle, the triangles are similar. | CORRECT | sugg=- | -
+#86 | C10_MATH_CH6_Q013 | REF: AD/DB = AE/EC (the two sides are divided in the same ratio). | ANS: the line divides the sides proportionally, so the ratio of the segments on the sides is equal. | CORRECT | sugg=- | -
+#87 | C10_MATH_CH7_Q002 | REF: 39; 39 km | ANS: the distance between (0, 0) and (36, 15) is 39 units. the distance between towns a and b cannot be determined without the specific coordinates from section 7.2. | PARTIAL | sugg=- | 39 right; claims the towns' distance cannot be determined (key 39 km) -> partial
+#88 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: (i) rhombus, (ii) trapezoid, (iii) parallelogram | PARTIAL | sugg=- | Only (iii) right -> partial
+#89 | C10_MATH_CH7_Q005 | REF: (i) Square (ii) No quadrilateral (iii) Parallelogram | ANS: the quadrilateral in part (i) is a rhombus, as all sides are equal and opposite sides are parallel. the quadrilateral in part (ii) is not a parallelogram since not all sides are equal. the quadrilater | INCORRECT | sugg=- | (i) rhombus (key square), (iii) 'not a parallelogram' (key parallelogram) -> incorrect
+#90 | C10_MATH_CH7_Q008 | REF: x = +/-4; QR = sqrt(41); PR = sqrt(82) when x = 4, and PR = 9*sqrt(2) when x = - | ANS: x = ±4, qr = √41, pr = √82 and √162 | CORRECT | sugg=- | 9*sqrt(2)=sqrt(162) -> correct
+#91 | C10_MATH_CH7_Q009 | REF: 3x + y - 5 = 0 | ANS: final answer: $ -12x - 4y + 20 = 0 $ | CORRECT | sugg=- | -12x-4y+20=0 is the key 3x+y-5=0 times -4 -> correct
+#92 | C10_MATH_CH7_Q015 | REF: PQ = sqrt((x2 - x1)^2 + (y2 - y1)^2). | ANS: $ \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2} $ | CORRECT | sugg=c | -
+#93 | C10_MATH_CH8_Q002 | REF: 0 | ANS: tan p - cot r = 0 | CORRECT | sugg=c | -
+#94 | C10_MATH_CH8_Q007 | REF: (i) 49/64; (ii) 49/64. | ANS: final answer: 49/64 | PARTIAL | sugg=p | Single value 49/64 for two parts that both equal 49/64; precedent partial
+#95 | C10_MATH_CH8_Q008 | REF: Yes. | ANS: the expressions are equal. | CORRECT | sugg=- | -
+#96 | C10_MATH_CH8_Q011 | REF: (i) 1; (ii) 2; (iii) (3*sqrt(2) - sqrt(6))/8; (iv) (43 - 24*sqrt(3))/11; (v) 67/ | ANS: (i) 1, (ii) 2, (iii) $\frac{\sqrt{6} - 3\sqrt{2}}{8}$, (iv) $\frac{1}{2}$, (v) $\frac{5}{4}$ | PARTIAL | sugg=- | (i),(ii) right; (iii) sign wrong, (iv),(v) wrong -> partial
+#97 | C10_MATH_CH8_Q013 | REF: A = 45 degrees; B = 15 degrees. | ANS: NOFINAL::a and b must be positive angles. let's check the solutions. case 1: y = 1/2 (tan b = 1/2). then x = (3 +4*(1/2))/5 = (3 +2)/5 = 5/5 = 1. so x = 1, y = 1/2. then tan a = 1, tan b = 1/2. then a | INCORRECT | sugg=i | -
+#98 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: sin a = 1 / √(1 + cot² a), sec a = √(1 + cot² a), tan a = 1 / cot a | PARTIAL | sugg=i | sec A given as sqrt(1+cot^2 A) without /cot A; precedent for this exact answer = partial; suggestion i overridden
+#99 | C10_MATH_CH8_Q015 | REF: sin A = 1/sqrt(1 + cot^2 A); tan A = 1/cot A; sec A = sqrt(1 + cot^2 A)/cot A. | ANS: sin a = 1 / √(1 + cot² a), sec a = √(1 + tan² a) / tan a, tan a = 1 / cot a | PARTIAL | sugg=i | sin and tan right, sec wrong -> partial
+#100 | C10_MATH_CH9_Q002 | REF: 8*sqrt(3) m | ANS: the height of the tree is $ \frac{16\sqrt{3}}{3} $ meters. | INCORRECT | sugg=i | -
+#101 | C10_MATH_CH9_Q006 | REF: 19*sqrt(3) m | ANS: the distance the boy walked towards the building is $19\sqrt{3}$ meters. | CORRECT | sugg=c | -
+#102 | C10_MATH_CH9_Q008 | REF: 0.8*(sqrt(3) + 1) m | ANS: the height of the pedestal is $ \frac{1.6}{\sqrt{3} - 1} $ meters, which simplifies to approximately 2.1856 meters. | CORRECT | sugg=- | 1.6/(sqrt3-1) = 0.8(sqrt3+1) = 2.1856 -> correct
+#103 | C10_MATH_CH9_Q008 | REF: 0.8*(sqrt(3) + 1) m | ANS: the height of the pedestal is $0.8(\sqrt{3} + 1)$ meters. | CORRECT | sugg=c | -
+#104 | C10_MATH_CH9_Q011 | REF: 10*sqrt(3) m, 10 m | ANS: final answer: the height of the tower is 10√3 meters, and the width of the canal is 10 meters. | CORRECT | sugg=c | -
+#105 | C10_MATH_CH9_Q011 | REF: 10*sqrt(3) m, 10 m | ANS: height of the tower is $5\sqrt{3}$ meters and the width of the canal is 5 meters. | INCORRECT | sugg=i | -
+#106 | C10_MATH_CH9_Q011 | REF: 10*sqrt(3) m, 10 m | ANS: the height of the tower is $ \sqrt{3}w $ and the width of the canal is $ w - 20 $. however, solving the equations leads to a contradiction, indicating an error in assumptions. re-evaluating, the corre | INCORRECT | sugg=- | -
+#107 | C10_MATH_CH9_Q012 | REF: 7*(sqrt(3) + 1) m | ANS: 7(1 + √3) meters. | CORRECT | sugg=c | -
+#108 | C10_MATH_CH9_Q012 | REF: 7*(sqrt(3) + 1) m | ANS: the height of the tower is $7(1 + \sqrt{3})$ meters. | CORRECT | sugg=c | -
+#109 | C10_MATH_CH9_Q013 | REF: 75*(sqrt(3) - 1) m | ANS: the distance between the two ships is $75(\sqrt{3} - 1)$ meters. | CORRECT | sugg=c | -
+#110 | C10_MATH_CH9_Q013 | REF: 75*(sqrt(3) - 1) m | ANS: the distance between the two ships is $75\sqrt{3} - 75$ meters. | CORRECT | sugg=i | 75sqrt3-75 = 75(sqrt3-1); suggestion i overridden -> correct
+#111 | C10_MATH_CH9_Q014 | REF: 58*sqrt(3) m | ANS: the distance travelled by the balloon is $58\sqrt{3}$ meters. | CORRECT | sugg=c | -

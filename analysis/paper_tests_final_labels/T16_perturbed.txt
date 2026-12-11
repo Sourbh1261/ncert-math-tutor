@@ -1,0 +1,35 @@
+T16  Original vs number-perturbed questions (untrained Qwen3-1.7B, n = 67 questions, strict accuracy)
+Perturbed = same wording, new numbers, answers computed by verified templates. Same models, prompt, index.
+Tests: question-level paired sign-flip permutation + bootstrap CI, as in T9/T14. Thinking: seed 42.
+
+=== 1. Accuracy on the same questions: original numbers vs new numbers ===
+  condition                    original  perturbed   perturbed minus original
+  No thinking, closed book        83.6%      83.6%     +0.0 [  -7.5,   +7.5] p=1.0000  gained 3 lost 3
+  No thinking, RAG-3              71.6%      73.1%     +1.5 [ -10.4,  +13.4] p=1.0000  gained 8 lost 7
+  Thinking, closed book           95.5%      97.0%     +1.5 [  -3.0,   +6.0] p=1.0000  gained 2 lost 1
+  Thinking, RAG-3                 95.5%      95.5%     +0.0 [  -6.0,   +6.0] p=1.0000  gained 2 lost 2
+
+=== 2. Do the main findings hold on the perturbed questions? ===
+  thinking minus no thinking, closed book
+     original :  +11.9 [  +4.5,  +20.9] p=0.0089  gained 8 lost 0
+     perturbed:  +13.4 [  +4.5,  +23.9] p=0.0131  gained 10 lost 1
+     change in the effect (perturbed minus original):   +1.5 [  -6.0,   +9.0] p=1.0000  gained 4 lost 3
+  thinking minus no thinking, RAG-3
+     original :  +23.9 [ +13.4,  +34.3] p=0.0002  gained 16 lost 0
+     perturbed:  +22.4 [ +10.4,  +34.3] p=0.0007  gained 17 lost 2
+     change in the effect (perturbed minus original):   -1.5 [ -14.9,  +11.9] p=1.0000  gained 9 lost 8
+  RAG-3 minus closed book, no thinking
+     original :  -11.9 [ -22.4,   -1.5] p=0.0586  gained 3 lost 11
+     perturbed:  -10.4 [ -22.4,   +1.5] p=0.1412  gained 5 lost 12
+     change in the effect (perturbed minus original):   +1.5 [ -10.4,  +13.4] p=1.0000  gained 9 lost 8
+  RAG-3 minus closed book, thinking
+     original :   +0.0 [  -6.0,   +6.0] p=1.0000  gained 2 lost 2
+     perturbed:   -1.5 [  -7.5,   +3.0] p=1.0000  gained 1 lost 2
+     change in the effect (perturbed minus original):   -1.5 [  -7.5,   +4.5] p=1.0000  gained 2 lost 3
+
+=== 3. Cost on the perturbed questions (per answer) ===
+  No thinking, closed book     time mean   6.2 s   output tokens mean    293
+  No thinking, RAG-3           time mean   5.8 s   output tokens mean    251
+  Thinking, closed book        time mean  17.9 s   output tokens mean   1178   thinking not finished 0/67
+  Thinking, RAG-3              time mean  18.2 s   output tokens mean   1147   thinking not finished 1/67
+  Retrieved chunks shared with the original question's top 3: mean 2.27 of 3

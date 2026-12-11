@@ -1,0 +1,47 @@
+13|9.49 vs 9.625 not a rounding of the key -> incorrect
+14|121/(4 pi) = 9.625 with pi = 22/7 -> correct
+16|1078/21 = 154/3 -> correct
+17|49 pi/3 = 154/3 with 22/7 -> correct
+20|Only part (iii) -> partial
+27|75 pi/4 = 58.875 is part (ii) only, unlabelled -> partial
+29|58.9 given for part (i) (key 19.625) -> incorrect
+30|Only part (ii) as an expression (pi*(35/2)^2/10 = 96.25) -> partial
+34|pi*45^2/8 = 795.5 = key 22275/28 -> correct
+46|2 pi 7^2 + 2 pi 7*6 = 182 pi = 572 with 22/7 -> correct
+50|Diameter right, area wrong -> partial (51 same)
+58|14 pi = 44 right, cost missing -> partial
+66|Unevaluated expression 70pi+49pi = 119pi = 374; precedent (same expression labelled c); suggestion i overridden
+72|Unevaluated expression equal to key 523.53; consistent with precedent for expressions equal to the key; correct
+79|Names the direct method (key part) but gives no mean -> partial
+88|75.91 rounds to 75.9 -> correct
+100|Mean 35.375 ~ 35.37 right, mode as a class -> partial
+113|Only part (ii) (1) -> partial
+117|Only part (ii) -> partial
+124|Only (ii)(a),(b) given, (i) missing -> partial
+125|'0.' alone, ambiguous which part -> incorrect (suggestion kept)
+136|LCM only -> partial
+139|306*657/9 = 22338 -> correct
+161|Scalar multiple of 4x^2+x+1 accepted as in earlier labels
+164|'consistent' matches key 'Consistent' (the earlier 'consistent and coincident' remains incorrect)
+167|'unique solution' implies consistent -> correct
+171|2x+3y-10=0 is parallel to the given line -> incorrect (172 same)
+176|2x^2-13x+9=0 is a correct quadratic form -> correct
+180|Repeated root 1/4 (stray brace in text) -> correct
+181|(i) says 'no' though the reasoning says AP; (ii)-(iv) right -> partial
+182|(iv) wrong -> partial (184 same); 183 only part (v) -> partial
+185|Only (i) C given -> partial
+190|Only (i) -> partial
+195|States an SAS/AAA-style rule, not RHS -> incorrect (196 SSS -> incorrect)
+197|Unevaluated sqrt(36^2+15^2), second part missing -> partial
+199|(i) wrong, (ii)(iii) right -> partial
+202|x and QR right, PR wrong -> partial (203 same)
+212|y = 3 right, x = 2 wrong -> partial
+216|Signs written as +/- and -/+ (ambiguous) -> partial
+217|All five ratios right -> correct (suggestion p overridden)
+218|Only (ii) -> partial
+224|(iii),(iv),(v) wrong -> partial (225 same)
+227|B = arctan(1/2) = 26.565 deg is the correct value for the question text as stored; key says B=15 (see key_audit.md). Labelled c by precedent (earlier answers 26.565 were labelled c). TO BE REVISITED after key decision
+229|sec A = sqrt(1+1/cot^2) wrong -> partial (precedent for sin and tan right, sec wrong)
+230|sin A = 1/(cot A sqrt(1+1/cot^2 A)) = 1/sqrt(1+cot^2 A); all three right -> correct (suggestion i overridden); 231 same
+243|75 - 75/sqrt3 = 31.7 vs 54.9 -> incorrect
+244|75(1-sqrt3) is negative, a distance; sign wrong -> incorrect (suggestion c overridden)

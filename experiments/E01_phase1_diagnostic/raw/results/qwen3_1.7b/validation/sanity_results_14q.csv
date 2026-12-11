@@ -1,0 +1,1831 @@
+run_id,timestamp,question_id,question_type,evidence_structure,model,condition,retrieval_method,top_k,retrieved_chunk_ids,retrieval_scores,gold_chunk_ids_auto,gold_in_top_k,gold_rank,distractor_eligible,context_text,prompt_tokens,truncated,model_response,final_answer_extracted,correctness_auto,correctness_manual,sufficient_evidence_used,failure_type_manual,latency_s,notes
+qwen3:1.7b|C10_MATH_CH1_Q001|closed_book,2026-09-30T16:39:58,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH1_c0019,n/a,,yes,,293,no,"To express 140 as a product of its prime factors, we start by dividing by the smallest prime numbers:
+
+- 140 ÷ 2 = 70  
+- 70 ÷ 2 = 35  
+- 35 ÷ 5 = 7  
+- 7 ÷ 7 = 1
+
+Thus, the prime factorization of 140 is:
+
+$$
+140 = 2^2 \times 5 \times 7
+$$
+
+Final answer: Final answer: $140 = 2^2 \times 5 \times 7$",Final answer: $140 = 2^2 \times 5 \times 7$,needs_manual,,,,7.52,
+qwen3:1.7b|C10_MATH_CH1_Q001|rag_k1,2026-09-30T16:40:03,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH1_c0007,0.521,C10_MATH_CH1_c0019,no,,yes,,496,no,"To express 140 as a product of its prime factors, we can perform prime factorization:
+
+1. Divide 140 by 2: $ 140 \div 2 = 70 $
+2. Divide 70 by 2: $ 70 \div 2 = 35 $
+3. Divide 35 by 5: $ 35 \div 5 = 7 $
+4. Divide 7 by 7: $ 7 \div 7 = 1 $
+
+Thus, the prime factorization of 140 is:
+
+$$
+140 = 2^2 \times 5 \times 7
+$$
+
+Final answer: $ 140 = 2^2 \times 5 \times 7 $",$ 140 = 2^2 \times 5 \times 7 $,needs_manual,,,,4.95,
+qwen3:1.7b|C10_MATH_CH1_Q001|rag_k3,2026-09-30T16:40:07,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH1_c0007;C10_MATH_CH1_c0011;C10_MATH_CH1_c0019,0.521;0.4985;0.4835,C10_MATH_CH1_c0019,yes,3,yes,,907,no,"To express 140 as a product of its prime factors, we perform prime factorization:
+
+140 can be divided by 2:  
+140 ÷ 2 = 70  
+70 ÷ 2 = 35  
+35 ÷ 5 = 7  
+
+So, 140 = 2 × 2 × 5 × 7 = 2² × 5 × 7
+
+Final answer: 140 = 2² × 5 × 7",140 = 2² × 5 × 7,needs_manual,,,,4.28,
+qwen3:1.7b|C10_MATH_CH1_Q001|rag_k5,2026-09-30T16:40:11,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH1_c0007;C10_MATH_CH1_c0011;C10_MATH_CH1_c0019;C10_MATH_CH1_c0018;C10_MATH_CH1_c0015,0.521;0.4985;0.4835;0.4732;0.465,C10_MATH_CH1_c0019,yes,3,yes,,1349,no,"To express 140 as a product of its prime factors, we perform prime factorization:
+
+140 ÷ 2 = 70  
+70 ÷ 2 = 35  
+35 ÷ 5 = 7  
+
+So, 140 = 2 × 2 × 5 × 7 = 2² × 5 × 7
+
+Final answer: 140 = 2² × 5 × 7",140 = 2² × 5 × 7,needs_manual,,,,4.07,
+qwen3:1.7b|C10_MATH_CH1_Q001|oracle,2026-09-30T16:40:17,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH1_c0019,n/a,,yes,,318,no,"To express 140 as a product of its prime factors, we perform prime factorization:
+
+1. Divide 140 by the smallest prime number, which is 2:  
+   $ 140 \div 2 = 70 $
+
+2. Divide 70 by 2 again:  
+   $ 70 \div 2 = 35 $
+
+3. Now, 35 is not divisible by 2, so we move to the next prime number, which is 5:  
+   $ 35 \div 5 = 7 $
+
+4. Finally, 7 is a prime number.
+
+Thus, the prime factorization of 140 is:  
+$ 140 = 2 \times 2 \times 5 \times 7 $
+
+Final answer: Final answer: 140 = $2 \times 2 \times 5 \times 7$",Final answer: 140 = $2 \times 2 \times 5 \times 7$,needs_manual,,,,5.18,
+qwen3:1.7b|C10_MATH_CH1_Q001|distractor,2026-09-30T16:40:21,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH1_c0019,n/a,,yes,,304,no,"To express 140 as a product of its prime factors, we start by dividing by the smallest prime numbers:
+
+- 140 ÷ 2 = 70  
+- 70 ÷ 2 = 35  
+- 35 ÷ 5 = 7  
+- 7 ÷ 7 = 1
+
+Thus, the prime factorization of 140 is:
+
+$$
+140 = 2^2 \times 5 \times 7
+$$
+
+Final answer: Final answer: $140 = 2^2 \times 5 \times 7$",Final answer: $140 = 2^2 \times 5 \times 7$,needs_manual,,,,4.33,
+qwen3:1.7b|C10_MATH_CH1_Q001|oracle_plus_distractor,2026-09-30T16:40:25,C10_MATH_CH1_Q001,direct_numerical,prime_factorisation,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH1_c0019,n/a,,yes,,342,no,"To express 140 as a product of its prime factors, we start by dividing by the smallest prime numbers:
+
+- 140 ÷ 2 = 70  
+- 70 ÷ 2 = 35  
+- 35 ÷ 5 = 7  
+- 7 ÷ 7 = 1
+
+Thus, the prime factorization of 140 is:
+
+$$
+140 = 2^2 \times 5 \times 7
+$$
+
+Final answer: Final answer: $140 = 2^2 \times 5 \times 7$",Final answer: $140 = 2^2 \times 5 \times 7$,needs_manual,,,,4.36,
+qwen3:1.7b|C10_MATH_CH2_Q001|closed_book,2026-09-30T16:40:36,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,n/a,,yes,,290,no,"A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $. This means that when the polynomial is evaluated at that value, the result is zero. Such values of $ x $ are also called roots of the polynomial.
+
+Final answer: A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.",A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.,auto_correct,,,,3.57,
+qwen3:1.7b|C10_MATH_CH2_Q001|rag_k1,2026-09-30T16:40:40,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH2_c0007,0.6367,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,yes,1,yes,,438,no,"A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $. This means that when the polynomial is evaluated at that value, the result is zero.
+
+Final answer: A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.",A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.,auto_correct,,,,3.55,
+qwen3:1.7b|C10_MATH_CH2_Q001|rag_k3,2026-09-30T16:40:43,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0005,0.6367;0.6337;0.6312,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,yes,1,yes,,805,no,"A real number $ k $ is a zero of a polynomial $ p(x) $ if $ p(k) = 0 $. This means that when $ x = k $, the value of the polynomial is zero.
+
+Final answer: A real number $ k $ is a zero of a polynomial $ p(x) $ if $ p(k) = 0 $.",A real number $ k $ is a zero of a polynomial $ p(x) $ if $ p(k) = 0 $.,auto_correct,,,,3.69,
+qwen3:1.7b|C10_MATH_CH2_Q001|rag_k5,2026-09-30T16:40:47,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0005;C10_MATH_CH2_c0022;C10_MATH_CH2_c0006,0.6367;0.6337;0.6312;0.6293;0.6094,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,yes,1,yes,,1191,no,"A real number k is a zero of a polynomial p(x) if p(k) = 0.  
+
+Final answer: A real number k is a zero of a polynomial p(x) if p(k) = 0.",A real number k is a zero of a polynomial p(x) if p(k) = 0.,auto_correct,,,,3.27,
+qwen3:1.7b|C10_MATH_CH2_Q001|oracle,2026-09-30T16:40:50,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,n/a,,yes,,309,no,"A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $. This means that when the polynomial is evaluated at that value, the result is zero.
+
+Final answer: A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.",A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.,auto_correct,,,,3.48,
+qwen3:1.7b|C10_MATH_CH2_Q001|distractor,2026-09-30T16:40:54,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,n/a,,yes,,310,no,"A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $. This means that when the polynomial is evaluated at that value, the result is zero.
+
+Final answer: A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.",A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.,auto_correct,,,,3.54,
+qwen3:1.7b|C10_MATH_CH2_Q001|oracle_plus_distractor,2026-09-30T16:40:57,C10_MATH_CH2_Q001,conceptual_definition,definition_of_zero,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH2_c0000;C10_MATH_CH2_c0005;C10_MATH_CH2_c0006;C10_MATH_CH2_c0007;C10_MATH_CH2_c0008;C10_MATH_CH2_c0009;C10_MATH_CH2_c0010;C10_MATH_CH2_c0011;C10_MATH_CH2_c0015;C10_MATH_CH2_c0017;C10_MATH_CH2_c0020;C10_MATH_CH2_c0022;C10_MATH_CH2_c0023;C10_MATH_CH2_c0024;C10_MATH_CH2_c0029;C10_MATH_CH2_c0031;C10_MATH_CH4_c0000;C10_MATH_CH4_c0005;C10_MATH_CH4_c0017;C10_MATH_CH4_c0018;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0048;C10_MATH_CH10_c0008,n/a,,yes,,342,no,"A zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $. This means that when the polynomial is evaluated at that value, the result is zero.
+
+Final answer: The zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.",The zero of a polynomial $ p(x) $ is a value of $ x $ for which $ p(x) = 0 $.,auto_correct,,,,3.6,
+qwen3:1.7b|C10_MATH_CH3_Q001|closed_book,2026-09-30T16:41:04,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,n/a,,yes,,322,no,"Let the number of boys be $ x $.  
+Then the number of girls is $ x + 4 $.
+
+Total number of students = $ x + (x + 4) = 2x + 4 $.
+
+We are given that the total number of students is 10:
+
+$$
+2x + 4 = 10
+$$
+
+Subtract 4 from both sides:
+
+$$
+2x = 6
+$$
+
+Divide both sides by 2:
+
+$$
+x = 3
+$$
+
+So, the number of boys is $ x = 3 $, and the number of girls is $ x + 4 = 7 $.
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,4.87,
+qwen3:1.7b|C10_MATH_CH3_Q001|rag_k1,2026-09-30T16:41:10,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH3_c0014,0.5995,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,no,,yes,,483,no,"Let the number of boys be $ x $ and the number of girls be $ y $.
+
+According to the problem, the number of girls is 4 more than the number of boys:
+
+$$
+y = x + 4
+$$
+
+We are also told that the total number of students is 10:
+
+$$
+x + y = 10
+$$
+
+Substitute $ y = x + 4 $ into the second equation:
+
+$$
+x + (x + 4) = 10
+$$
+
+$$
+2x + 4 = 10
+$$
+
+$$
+2x = 6
+$$
+
+$$
+x = 3
+$$
+
+Substitute $ x = 3 $ into $ y = x + 4 $:
+
+$$
+y = 3 + 4 = 7
+$$
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,5.38,
+qwen3:1.7b|C10_MATH_CH3_Q001|rag_k3,2026-09-30T16:41:15,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH3_c0014;C10_MATH_CH3_c0012;C10_MATH_CH3_c0015,0.5995;0.4934;0.4724,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,no,,yes,,853,no,"Let the number of boys be $ x $ and the number of girls be $ y $. According to the problem, the number of girls is 4 more than the number of boys, so we can write:
+
+$$
+y = x + 4
+$$
+
+We are also told that there are 10 students in total:
+
+$$
+x + y = 10
+$$
+
+Substitute $ y = x + 4 $ into the second equation:
+
+$$
+x + (x + 4) = 10
+$$
+
+$$
+2x + 4 = 10
+$$
+
+$$
+2x = 6
+$$
+
+$$
+x = 3
+$$
+
+Substitute $ x = 3 $ back into $ y = x + 4 $:
+
+$$
+y = 3 + 4 = 7
+$$
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,5.57,
+qwen3:1.7b|C10_MATH_CH3_Q001|rag_k5,2026-09-30T16:41:20,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH3_c0014;C10_MATH_CH3_c0012;C10_MATH_CH3_c0015;C10_MATH_CH13_c0071;C10_MATH_CH4_c0007,0.5995;0.4934;0.4724;0.4717;0.4699,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,no,,yes,,1266,no,"Let the number of boys be $ x $ and the number of girls be $ x + 4 $ (since the number of girls is 4 more than the number of boys). The total number of students is $ x + (x + 4) = 2x + 4 $. According to the problem, this total is 10. So:
+
+$$
+2x + 4 = 10
+$$
+
+Subtract 4 from both sides:
+
+$$
+2x = 6
+$$
+
+Divide both sides by 2:
+
+$$
+x = 3
+$$
+
+So, the number of boys is 3 and the number of girls is $ 3 + 4 = 7 $.
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,5.2,
+qwen3:1.7b|C10_MATH_CH3_Q001|oracle,2026-09-30T16:41:25,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,n/a,,yes,,391,no,"Let the number of boys be $ x $.  
+Then the number of girls is $ x + 4 $.
+
+Total number of students = 10  
+So, $ x + (x + 4) = 10 $  
+$ 2x + 4 = 10 $  
+$ 2x = 6 $  
+$ x = 3 $
+
+Number of boys = 3  
+Number of girls = $ 3 + 4 = 7 $
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,4.23,
+qwen3:1.7b|C10_MATH_CH3_Q001|distractor,2026-09-30T16:41:29,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,n/a,,yes,,344,no,"Let the number of boys be $ x $ and the number of girls be $ x + 4 $ (since there are 4 more girls than boys).
+
+The total number of students is:
+$$
+x + (x + 4) = 10
+$$
+
+Simplify:
+$$
+2x + 4 = 10
+$$
+
+Subtract 4 from both sides:
+$$
+2x = 6
+$$
+
+Divide by 2:
+$$
+x = 3
+$$
+
+So, the number of boys is $ 3 $ and the number of girls is $ 3 + 4 = 7 $.
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,4.71,
+qwen3:1.7b|C10_MATH_CH3_Q001|oracle_plus_distractor,2026-09-30T16:41:34,C10_MATH_CH3_Q001,application_word_problem,substitution_method,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH3_c0021;C10_MATH_CH3_c0022;C10_MATH_CH3_c0023;C10_MATH_CH3_c0024;C10_MATH_CH3_c0029;C10_MATH_CH3_c0030;C10_MATH_CH3_c0037;C10_MATH_CH3_c0038;C10_MATH_CH3_c0039;C10_MATH_CH3_c0040,n/a,,yes,,426,no,"Let the number of boys be $ x $ and the number of girls be $ x + 4 $ (since there are 4 more girls than boys).
+
+The total number of students is 10:
+
+$$
+x + (x + 4) = 10
+$$
+
+Simplify:
+
+$$
+2x + 4 = 10
+$$
+
+Subtract 4 from both sides:
+
+$$
+2x = 6
+$$
+
+Divide by 2:
+
+$$
+x = 3
+$$
+
+So, the number of boys is $ 3 $ and the number of girls is $ 3 + 4 = 7 $.
+
+Final answer: Final answer: The number of boys is 3 and the number of girls is 7.",Final answer: The number of boys is 3 and the number of girls is 7.,auto_correct,,,,4.84,
+qwen3:1.7b|C10_MATH_CH4_Q001|closed_book,2026-09-30T16:41:42,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,n/a,,yes,,302,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we first expand both sides:
+
+$$
+(x + 1)^2 = x^2 + 2x + 1
+$$
+$$
+2(x - 3) = 2x - 6
+$$
+
+Now, rewrite the equation:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Add 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation in the form $ax^2 + bx + c = 0$, where $a = 1$, $b = 0$, and $c = 7$.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,5.56,
+qwen3:1.7b|C10_MATH_CH4_Q001|rag_k1,2026-09-30T16:41:47,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH4_c0014,0.6042,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,yes,1,yes,,499,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we first simplify it:
+
+$$
+(x + 1)^2 = 2(x - 3)
+$$
+
+Expanding both sides:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Add 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation because it is of the form $ax^2 + bx + c = 0$ with $a \neq 0$.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,5.21,
+qwen3:1.7b|C10_MATH_CH4_Q001|rag_k3,2026-09-30T16:41:52,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH4_c0014;C10_MATH_CH4_c0023;C10_MATH_CH4_c0011,0.6042;0.5751;0.5481,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,yes,1,yes,,909,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we first simplify it:
+
+$$
+(x + 1)^2 = 2(x - 3)
+$$
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+$$
+x^2 + 2x + 1 - 2x + 6 = 0
+$$
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation in the form $x^2 + 7 = 0$, which is a quadratic equation.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,4.97,
+qwen3:1.7b|C10_MATH_CH4_Q001|rag_k5,2026-09-30T16:41:57,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH4_c0014;C10_MATH_CH4_c0023;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0018,0.6042;0.5751;0.5481;0.5427;0.5303,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,yes,1,yes,,1277,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we simplify it:
+
+$$
+(x + 1)^2 = 2(x - 3)
+$$
+
+Expanding both sides:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtracting $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Adding 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation in the form $x^2 + 7 = 0$, which is a quadratic equation.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,5.26,
+qwen3:1.7b|C10_MATH_CH4_Q001|oracle,2026-09-30T16:42:03,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,n/a,,yes,,719,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we need to simplify it and determine its degree.
+
+First, expand both sides:
+
+$$
+(x + 1)^2 = x^2 + 2x + 1
+$$
+$$
+2(x - 3) = 2x - 6
+$$
+
+Now, set the two expressions equal:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Add 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation because the highest power of $x$ is 2.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,5.51,
+qwen3:1.7b|C10_MATH_CH4_Q001|distractor,2026-09-30T16:42:08,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,n/a,,yes,,317,no,"The given equation is $(x + 1)^2 = 2(x - 3)$. To check if it is a quadratic equation, we expand and simplify:
+
+$$
+(x + 1)^2 = x^2 + 2x + 1
+$$
+$$
+2(x - 3) = 2x - 6
+$$
+
+So the equation becomes:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ and add $6$ to both sides:
+
+$$
+x^2 + 2x + 1 - 2x + 6 = 0
+$$
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation in the form $x^2 + 7 = 0$, which is a quadratic equation.
+
+Final answer: The equation is a quadratic equation.",The equation is a quadratic equation.,needs_manual,,,,5.31,
+qwen3:1.7b|C10_MATH_CH4_Q001|oracle_plus_distractor,2026-09-30T16:42:14,C10_MATH_CH4_Q001,conceptual_check,simplify_to_standard_form,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH2_c0012;C10_MATH_CH4_c0011;C10_MATH_CH4_c0012;C10_MATH_CH4_c0013;C10_MATH_CH4_c0014;C10_MATH_CH4_c0015,n/a,,yes,,747,no,"To check whether the equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation, we first simplify it:
+
+$$
+(x + 1)^2 = 2(x - 3)
+$$
+
+Expanding both sides:
+
+$$
+x^2 + 2x + 1 = 2x - 6
+$$
+
+Subtract $2x$ from both sides:
+
+$$
+x^2 + 1 = -6
+$$
+
+Add 6 to both sides:
+
+$$
+x^2 + 7 = 0
+$$
+
+This is a quadratic equation because it is of the form $ax^2 + bx + c = 0$ with $a \neq 0$.
+
+Final answer: The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.",The equation $(x + 1)^2 = 2(x - 3)$ is a quadratic equation.,needs_manual,,,,5.3,
+qwen3:1.7b|C10_MATH_CH5_Q001|closed_book,2026-09-30T16:42:23,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,n/a,,yes,,439,no,"(i) The taxi fare after each km: This is not an arithmetic progression because the fare increases by a fixed amount (Rs. 8) for each additional km, so the difference between consecutive terms is constant. This is an arithmetic progression.
+
+(ii) The amount of air present in a cylinder when a vacuum pump removes 1/4 of the air remaining in the cylinder at a time: This is not an arithmetic progression because the amount of air decreases by a fixed fraction (1/4) of the current amount, which means the difference between consecutive terms is not constant.
+
+(iii) The cost of digging a well after every metre of digging, when it costs Rs. 150 for the first metre and rises by Rs. 50 for each subsequent metre: This is an arithmetic progression because the cost increases by a fixed amount (Rs. 50) for each subsequent metre.
+
+(iv) The amount of money in the account every year, when Rs. 10000 is deposited at compound interest at 8% per annum: This is not an arithmetic progression because the amount of money increases by a fixed percentage (8% of the current amount), which means the difference between consecutive terms is not constant.
+
+Final answer: (i) Yes, it is an arithmetic progression. (iii) Yes, it is an arithmetic progression.","(i) Yes, it is an arithmetic progression. (iii) Yes, it is an arithmetic progression.",auto_incorrect,,,,6.67,
+qwen3:1.7b|C10_MATH_CH5_Q001|rag_k1,2026-09-30T16:42:28,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH5_c0023,0.8059,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,yes,1,yes,,617,no,"(i) The taxi fare after each km: The fare is Rs. 15 for the first km and Rs. 8 for each additional km. This forms an arithmetic progression with a common difference of 8.  
+(ii) The amount of air present in a cylinder when a vacuum pump removes 1/4 of the air remaining in the cylinder at a time: This is a geometric progression, not an arithmetic progression.  
+(iii) The cost of digging a well after every metre of digging, when it costs Rs. 150 for the first metre and rises by Rs. 50 for each subsequent metre: This forms an arithmetic progression with a common difference of 50.  
+(iv) The amount of money in the account every year, when Rs. 10000 is deposited at compound interest at 8% per annum: This is a geometric progression, not an arithmetic progression.
+
+Final answer: The list of numbers in (i) and (iii) form an arithmetic progression.",The list of numbers in (i) and (iii) form an arithmetic progression.,auto_incorrect,,,,5.59,
+qwen3:1.7b|C10_MATH_CH5_Q001|rag_k3,2026-09-30T16:42:34,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024;C10_MATH_CH5_c0000,0.8059;0.7179;0.6499,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,yes,1,yes,,977,no,"(i) The taxi fare after each km: The fare is Rs. 15 for the first km and Rs. 8 for each additional km. This forms an arithmetic progression with first term 15 and common difference 8.  
+(ii) The amount of air present in a cylinder when a vacuum pump removes 1/4 of the air remaining in the cylinder at a time: This is a geometric progression, not an arithmetic progression.  
+(iii) The cost of digging a well after every metre of digging, when it costs Rs. 150 for the first metre and rises by Rs. 50 for each subsequent metre: This forms an arithmetic progression with first term 150 and common difference 50.  
+(iv) The amount of money in the account every year, when Rs. 10000 is deposited at compound interest at 8% per annum: This is a geometric progression, not an arithmetic progression.
+
+Final answer: The list of numbers in (i) and (iii) form an arithmetic progression.",The list of numbers in (i) and (iii) form an arithmetic progression.,auto_incorrect,,,,5.88,
+qwen3:1.7b|C10_MATH_CH5_Q001|rag_k5,2026-09-30T16:42:43,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024;C10_MATH_CH5_c0000;C10_MATH_CH5_c0007;C10_MATH_CH5_c0005,0.8059;0.7179;0.6499;0.6357;0.6273,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,yes,1,yes,,1333,no,"(i) The taxi fare after each km: This is not an arithmetic progression because the fare increases by a fixed amount (Rs. 8) for each additional km, but the first fare is Rs. 15. The sequence would be 15, 23, 31, 39, ... which is an arithmetic progression with a common difference of 8. However, the question states the fare is Rs. 15 for the first km and Rs. 8 for each additional km. This implies the first term is 15 and the common difference is 8, so it is an arithmetic progression.
+
+(ii) The amount of air present in a cylinder when a vacuum pump removes 1/4 of the air remaining in the cylinder at a time: This is not an arithmetic progression. Each time, 1/4 of the air is removed, so the remaining air is 3/4 of the previous amount. This is a geometric progression, not an arithmetic progression.
+
+(iii) The cost of digging a well after every metre of digging, when it costs Rs. 150 for the first metre and rises by Rs. 50 for each subsequent metre: This is an arithmetic progression. The first term is 150, and the common difference is 50. The sequence is 150, 200, 250, 300, ... which is an arithmetic progression.
+
+(iv) The amount of money in the account every year, when Rs. 10000 is deposited at compound interest at 8% per annum: This is not an arithmetic progression. It is a geometric progression because the amount increases by a fixed percentage each year (8% of the previous amount), not a fixed amount.
+
+Final answer: (i) Yes, it is an arithmetic progression. (ii) No, it is not an arithmetic progression. (iii) Yes, it is an arithmetic progression. (iv) No, it is not an arithmetic progression.","(i) Yes, it is an arithmetic progression. (ii) No, it is not an arithmetic progression. (iii) Yes, it is an arithmetic progression. (iv) No, it is not an arithmetic progression.",auto_incorrect,,,,9.05,
+qwen3:1.7b|C10_MATH_CH5_Q001|oracle,2026-09-30T16:42:54,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,n/a,,yes,,605,no,"To determine whether a list of numbers forms an arithmetic progression (AP), we need to check if the difference between consecutive terms is constant.
+
+### (i) Taxi fare after each km:
+- First km: Rs. 15
+- Each additional km: Rs. 8
+- Sequence: 15, 23, 31, 39, ...
+- Difference: 23 - 15 = 8, 31 - 23 = 8, 39 - 31 = 8
+- **Conclusion**: Yes, it forms an arithmetic progression with common difference 8.
+
+### (ii) Amount of air in a cylinder:
+- A vacuum pump removes 1/4 of the air remaining in the cylinder at a time.
+- Sequence: Let the initial amount be $ a $.
+- After first removal: $ a - \frac{1}{4}a = \frac{3}{4}a $
+- After second removal: $ \frac{3}{4}a - \frac{1}{4} \cdot \frac{3}{4}a = \frac{3}{4}a \cdot \frac{3}{4} = \left(\frac{3}{4}\right)^2 a $
+- The sequence is $ a, \frac{3}{4}a, \left(\frac{3}{4}\right)^2 a, \left(\frac{3}{4}\right)^3 a, \dots $
+- The difference between terms is not constant.
+- **Conclusion**: No, it is not an arithmetic progression.
+
+### (iii) Cost of digging a well:
+- First metre: Rs. 150
+- Each subsequent metre: Rs. 50 more
+- Sequence: 150, 200, 250, 300, ...
+- Difference: 200 - 150 = 50, 250 - 200 = 50, ...
+- **Conclusion**: Yes, it forms an arithmetic progression with common difference 50.
+
+### (iv) Amount of money in the account:
+- Rs. 10000 is deposited at compound interest at 8% per annum.
+- Sequence: $ 10000, 10000(1.08), 10000(1.08)^2, 10000(1.08)^3, \dots $
+- The amount grows by a factor of 1.08 each time, so the difference between terms is not constant.
+- **Conclusion**: No, it is not an arithmetic progression.
+
+Final answer: Yes, (i) and (iii) form arithmetic progressions.","Yes, (i) and (iii) form arithmetic progressions.",auto_incorrect,,,,11.17,
+qwen3:1.7b|C10_MATH_CH5_Q001|distractor,2026-09-30T16:42:59,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,n/a,,yes,,461,no,"(i) The taxi fare after each km: This is not an arithmetic progression because the fare for the second km is Rs. 15, and for the third km it is Rs. 23. The difference between these terms is not constant.  
+(ii) The amount of air present in a cylinder: This is not an arithmetic progression because the amount of air removed is a fraction of the remaining air, and the remaining amount is not increasing by a constant difference.  
+(iii) The cost of digging a well: This is an arithmetic progression because the cost increases by Rs. 50 for each subsequent metre.  
+(iv) The amount of money in the account every year: This is not an arithmetic progression because the amount of money increases by a constant percentage (compound interest), not a constant difference.
+
+Final answer: The cost of digging a well is an arithmetic progression.",The cost of digging a well is an arithmetic progression.,auto_incorrect,,,,5.13,
+qwen3:1.7b|C10_MATH_CH5_Q001|oracle_plus_distractor,2026-09-30T16:43:07,C10_MATH_CH5_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH5_c0023;C10_MATH_CH5_c0024,n/a,,yes,,640,no,"(i) The taxi fare after each km: This is not an arithmetic progression because the fare increases by a fixed amount (Rs. 8) for each additional km, so the difference between consecutive terms is constant. However, the first term is Rs. 15, and the second term is Rs. 23 (15 + 8), the third term is Rs. 31 (23 + 8), and so on. This is an arithmetic progression with first term 15 and common difference 8.
+
+(ii) The amount of air present in a cylinder when a vacuum pump removes 1/4 of the air remaining in the cylinder at a time: This is not an arithmetic progression because the amount of air decreases by a fixed fraction (1/4) of the previous amount, not by a fixed difference. So, the sequence is geometric, not arithmetic.
+
+(iii) The cost of digging a well after every metre of digging, when it costs Rs. 150 for the first metre and rises by Rs. 50 for each subsequent metre: This is an arithmetic progression with first term 150 and common difference 50.
+
+(iv) The amount of money in the account every year, when Rs. 10000 is deposited at compound interest at 8% per annum: This is not an arithmetic progression because the amount of money increases by a fixed percentage (8% of the current amount), not by a fixed amount. So, this is a geometric progression.
+
+Final answer: (i) and (iii) form an arithmetic progression.",(i) and (iii) form an arithmetic progression.,auto_incorrect,,,,7.32,
+qwen3:1.7b|C10_MATH_CH6_Q001|closed_book,2026-09-30T16:43:13,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,n/a,,yes,,371,no,"(i) All circles are **similar**.  
+(ii) All squares are **similar**.  
+(iii) All triangles are **not** necessarily similar.  
+(iv) Two polygons of the same number of sides are similar, if (a) their corresponding angles are **equal** and (b) their corresponding sides are **proportional**.
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.68,
+qwen3:1.7b|C10_MATH_CH6_Q001|rag_k1,2026-09-30T16:43:16,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH6_c0014,0.8595,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,no,,yes,,564,no,"(i) All circles are **similar**.  
+(ii) All squares are **similar**.  
+(iii) All triangles are **not** similar.  
+(iv) Two polygons of the same number of sides are similar, if (a) their corresponding angles are **equal** and (b) their corresponding sides are **proportional**.
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.73,
+qwen3:1.7b|C10_MATH_CH6_Q001|rag_k3,2026-09-30T16:43:20,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH6_c0014;C10_MATH_CH6_c0015;C10_MATH_CH6_c0003,0.8595;0.8337;0.7985,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,no,,yes,,924,no,"(i) All circles are similar.  
+(ii) All squares are similar.  
+(iii) All triangles are similar.  
+(iv) (a) equal, (b) proportional  
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.23,
+qwen3:1.7b|C10_MATH_CH6_Q001|rag_k5,2026-09-30T16:43:23,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH6_c0014;C10_MATH_CH6_c0015;C10_MATH_CH6_c0003;C10_MATH_CH6_c0002;C10_MATH_CH6_c0012,0.8595;0.8337;0.7985;0.7795;0.7404,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,no,,yes,,1297,no,"(i) All circles are similar.  
+(ii) All squares are similar.  
+(iii) All triangles are not similar.  
+(iv) (a) equal, (b) proportional  
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.39,
+qwen3:1.7b|C10_MATH_CH6_Q001|oracle,2026-09-30T16:43:27,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,n/a,,yes,,528,no,"(i) All circles are **similar**.  
+(ii) All squares are **similar**.  
+(iii) All triangles are **not** necessarily similar.  
+(iv) Two polygons of the same number of sides are similar, if (a) their corresponding angles are **equal** and (b) their corresponding sides are **proportional**.
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.75,
+qwen3:1.7b|C10_MATH_CH6_Q001|distractor,2026-09-30T16:43:30,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,n/a,,yes,,410,no,"(i) All circles are **similar**.  
+(ii) All squares are **similar**.  
+(iii) All triangles are **not** necessarily similar.  
+(iv) Two polygons of the same number of sides are similar, if (a) their corresponding angles are **equal** and (b) their corresponding sides are **proportional**.
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.63,
+qwen3:1.7b|C10_MATH_CH6_Q001|oracle_plus_distractor,2026-09-30T16:43:34,C10_MATH_CH6_Q001,mcq,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH6_c0016;C10_MATH_CH6_c0033;C10_MATH_CH6_c0040;C10_MATH_CH6_c0042;C10_MATH_CH6_c0044;C10_MATH_CH6_c0045;C10_MATH_CH6_c0047,n/a,,yes,,580,no,"(i) All circles are **similar**.  
+(ii) All squares are **similar**.  
+(iii) All triangles are **not** necessarily similar.  
+(iv) Two polygons of the same number of sides are similar, if (a) their corresponding angles are **equal** and (b) their corresponding sides are **proportional**.
+
+Final answer: All circles are similar.",All circles are similar.,needs_manual,,,,3.67,
+qwen3:1.7b|C10_MATH_CH7_Q001|closed_book,2026-09-30T16:43:44,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,n/a,,yes,,336,no,"To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$, we use the distance formula:
+
+$$
+d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+d = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+d = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+d = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $2\sqrt{a^2 + b^2}$",Final answer: $2\sqrt{a^2 + b^2}$,auto_incorrect,,,,7.35,
+qwen3:1.7b|C10_MATH_CH7_Q001|rag_k1,2026-09-30T16:43:51,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH7_c0022,0.6491,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,yes,1,yes,,556,no,"To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$, we use the distance formula:
+
+$$
+d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+d = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+d = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+d = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: $2\sqrt{a^2 + b^2}$",$2\sqrt{a^2 + b^2}$,auto_incorrect,,,,7.36,
+qwen3:1.7b|C10_MATH_CH7_Q001|rag_k3,2026-09-30T16:43:58,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH7_c0022;C10_MATH_CH7_c0038;C10_MATH_CH7_c0019,0.6491;0.5708;0.5616,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,yes,1,yes,,962,no,"To find the distance between two points, we use the distance formula:
+
+$$
+\text{Distance} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+\text{Distance} = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+\text{Distance} = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+\text{Distance} = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $ 2\sqrt{a^2 + b^2} $",Final answer: $ 2\sqrt{a^2 + b^2} $,auto_incorrect,,,,7.43,
+qwen3:1.7b|C10_MATH_CH7_Q001|rag_k5,2026-09-30T16:44:06,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH7_c0022;C10_MATH_CH7_c0038;C10_MATH_CH7_c0019;C10_MATH_CH7_c0047;C10_MATH_CH7_c0025,0.6491;0.5708;0.5616;0.5521;0.5334,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,yes,1,yes,,1366,no,"To find the distance between two points, we use the distance formula:
+
+$$
+\text{Distance} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+\text{Distance} = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+\text{Distance} = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+\text{Distance} = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $ 2\sqrt{a^2 + b^2} $",Final answer: $ 2\sqrt{a^2 + b^2} $,auto_incorrect,,,,7.72,
+qwen3:1.7b|C10_MATH_CH7_Q001|oracle,2026-09-30T16:44:13,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,n/a,,yes,,399,no,"To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$, we use the distance formula:
+
+$$
+d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+d = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+d = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+d = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $2\sqrt{a^2 + b^2}$",Final answer: $2\sqrt{a^2 + b^2}$,auto_incorrect,,,,7.3,
+qwen3:1.7b|C10_MATH_CH7_Q001|distractor,2026-09-30T16:44:20,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,n/a,,yes,,357,no,"To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$, we use the distance formula:
+
+$$
+\text{Distance} = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+\text{Distance} = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+\text{Distance} = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+\text{Distance} = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $2\sqrt{a^2 + b^2}$",Final answer: $2\sqrt{a^2 + b^2}$,auto_incorrect,,,,6.34,
+qwen3:1.7b|C10_MATH_CH7_Q001|oracle_plus_distractor,2026-09-30T16:44:26,C10_MATH_CH7_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH1_c0020;C10_MATH_CH1_c0032;C10_MATH_CH1_c0033;C10_MATH_CH2_c0022;C10_MATH_CH2_c0040;C10_MATH_CH2_c0041;C10_MATH_CH3_c0010;C10_MATH_CH3_c0014;C10_MATH_CH3_c0015;C10_MATH_CH3_c0016;C10_MATH_CH3_c0045;C10_MATH_CH4_c0027;C10_MATH_CH4_c0036;C10_MATH_CH4_c0038;C10_MATH_CH5_c0005;C10_MATH_CH5_c0019;C10_MATH_CH5_c0025;C10_MATH_CH5_c0026;C10_MATH_CH5_c0048;C10_MATH_CH5_c0049;C10_MATH_CH5_c0050;C10_MATH_CH5_c0074;C10_MATH_CH5_c0075;C10_MATH_CH7_c0001;C10_MATH_CH7_c0004;C10_MATH_CH7_c0006;C10_MATH_CH7_c0018;C10_MATH_CH7_c0022;C10_MATH_CH7_c0023;C10_MATH_CH7_c0024;C10_MATH_CH7_c0025;C10_MATH_CH7_c0038;C10_MATH_CH7_c0043;C10_MATH_CH7_c0044;C10_MATH_CH7_c0046;C10_MATH_CH7_c0047;C10_MATH_CH7_c0048;C10_MATH_CH8_c0028;C10_MATH_CH10_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0017;C10_MATH_CH13_c0018;C10_MATH_CH13_c0081;C10_MATH_CH13_c0086;C10_MATH_CH14_c0017;C10_MATH_CH14_c0044;C10_MATH_CH14_c0053,n/a,,yes,,433,no,"To find the distance between two points $(x_1, y_1)$ and $(x_2, y_2)$, we use the distance formula:
+
+$$
+d = \sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}
+$$
+
+### (i) Distance between (2, 3) and (4, 1)
+
+$$
+d = \sqrt{(4 - 2)^2 + (1 - 3)^2} = \sqrt{2^2 + (-2)^2} = \sqrt{4 + 4} = \sqrt{8} = 2\sqrt{2}
+$$
+
+### (ii) Distance between (-5, 7) and (-1, 3)
+
+$$
+d = \sqrt{(-1 - (-5))^2 + (3 - 7)^2} = \sqrt{(4)^2 + (-4)^2} = \sqrt{16 + 16} = \sqrt{32} = 4\sqrt{2}
+$$
+
+### (iii) Distance between (a, b) and (-a, -b)
+
+$$
+d = \sqrt{(-a - a)^2 + (-b - b)^2} = \sqrt{(-2a)^2 + (-2b)^2} = \sqrt{4a^2 + 4b^2} = 2\sqrt{a^2 + b^2}
+$$
+
+Final answer: Final answer: $2\sqrt{a^2 + b^2}$",Final answer: $2\sqrt{a^2 + b^2}$,auto_incorrect,,,,5.94,
+qwen3:1.7b|C10_MATH_CH8_Q001|closed_book,2026-09-30T16:44:34,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,n/a,,yes,,323,no,"In triangle ABC, right-angled at B, with AB = 24 cm and BC = 7 cm:
+
+(i) To find sin A and cos A:
+
+- In a right-angled triangle, the sine of an angle is the length of the opposite side divided by the hypotenuse.
+- The cosine of an angle is the length of the adjacent side divided by the hypotenuse.
+
+First, find the hypotenuse AC using the Pythagorean theorem:
+
+$$
+AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+$$
+
+Now, find sin A and cos A:
+
+- $\sin A = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{BC}{AC} = \frac{7}{25}$
+- $\cos A = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{AB}{AC} = \frac{24}{25}$
+
+(ii) To find sin C and cos C:
+
+- $\sin C = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{AB}{AC} = \frac{24}{25}$
+- $\cos C = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{BC}{AC} = \frac{7}{25}$
+
+Final answer: Final answer: sin A = $\frac{7}{25}$, cos A = $\frac{24}{25}$, sin C = $\frac{24}{25}$, cos C = $\frac{7}{25}$","Final answer: sin A = $\frac{7}{25}$, cos A = $\frac{24}{25}$, sin C = $\frac{24}{25}$, cos C = $\frac{7}{25}$",auto_incorrect,,,,6.41,
+qwen3:1.7b|C10_MATH_CH8_Q001|rag_k1,2026-09-30T16:44:40,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH8_c0023,0.6601,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,yes,1,yes,,610,no,"In triangle ABC, right-angled at B, AB = 24 cm and BC = 7 cm.
+
+(i) To find sin A and cos A:
+
+- Use the Pythagorean theorem to find AC:
+  $$
+  AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+  $$
+
+- Now, sin A is the ratio of the opposite side to the hypotenuse:
+  $$
+  \sin A = \frac{BC}{AC} = \frac{7}{25}
+  $$
+
+- cos A is the ratio of the adjacent side to the hypotenuse:
+  $$
+  \cos A = \frac{AB}{AC} = \frac{24}{25}
+  $$
+
+(ii) To find sin C and cos C:
+
+- Similarly, sin C is the ratio of the opposite side to the hypotenuse:
+  $$
+  \sin C = \frac{AB}{AC} = \frac{24}{25}
+  $$
+
+- cos C is the ratio of the adjacent side to the hypotenuse:
+  $$
+  \cos C = \frac{BC}{AC} = \frac{7}{25}
+  $$
+
+Final answer: Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25","Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25",auto_correct,,,,6.13,
+qwen3:1.7b|C10_MATH_CH8_Q001|rag_k3,2026-09-30T16:44:45,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH8_c0023;C10_MATH_CH8_c0026;C10_MATH_CH8_c0025,0.6601;0.6417;0.6219,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,yes,1,yes,,1078,no,"In triangle ABC, right-angled at B, AB = 24 cm and BC = 7 cm.  
+(i) To find sin A and cos A:  
+- Use the Pythagorean theorem to find AC:  
+  $$
+  AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+  $$
+- sin A = opposite/hypotenuse = BC/AC = 7/25  
+- cos A = adjacent/hypotenuse = AB/AC = 24/25  
+
+(ii) To find sin C and cos C:  
+- sin C = opposite/hypotenuse = AB/AC = 24/25  
+- cos C = adjacent/hypotenuse = BC/AC = 7/25  
+
+Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25","sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25",auto_correct,,,,5.08,
+qwen3:1.7b|C10_MATH_CH8_Q001|rag_k5,2026-09-30T16:44:52,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH8_c0023;C10_MATH_CH8_c0026;C10_MATH_CH8_c0025;C10_MATH_CH8_c0022;C10_MATH_CH8_c0028,0.6601;0.6417;0.6219;0.6193;0.6181,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,yes,1,yes,,1545,no,"(i) In triangle ABC, right-angled at B, AB = 24 cm, BC = 7 cm. To find sin A and cos A:
+
+- Use the Pythagorean theorem to find AC:  
+  $$
+  AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+  $$
+
+- sin A is the ratio of the opposite side to the hypotenuse:  
+  $$
+  \sin A = \frac{BC}{AC} = \frac{7}{25}
+  $$
+
+- cos A is the ratio of the adjacent side to the hypotenuse:  
+  $$
+  \cos A = \frac{AB}{AC} = \frac{24}{25}
+  $$
+
+(ii) Similarly, for sin C and cos C:
+
+- sin C is the ratio of the opposite side to the hypotenuse:  
+  $$
+  \sin C = \frac{AB}{AC} = \frac{24}{25}
+  $$
+
+- cos C is the ratio of the adjacent side to the hypotenuse:  
+  $$
+  \cos C = \frac{BC}{AC} = \frac{7}{25}
+  $$
+
+Final answer: Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25","Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25",auto_correct,,,,6.56,
+qwen3:1.7b|C10_MATH_CH8_Q001|oracle,2026-09-30T16:44:58,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,n/a,,yes,,373,no,"In triangle ABC, right-angled at B, AB = 24 cm, and BC = 7 cm. We can use the definitions of sine and cosine in a right-angled triangle.
+
+(i) For angle A:
+- Opposite side to angle A is BC = 7 cm
+- Adjacent side to angle A is AB = 24 cm
+- Hypotenuse is AC, which can be found using the Pythagorean theorem:
+
+$$
+AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+$$
+
+$$
+\sin A = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{7}{25}
+$$
+
+$$
+\cos A = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{24}{25}
+$$
+
+(ii) For angle C:
+- Opposite side to angle C is AB = 24 cm
+- Adjacent side to angle C is BC = 7 cm
+- Hypotenuse is still AC = 25 cm
+
+$$
+\sin C = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{24}{25}
+$$
+
+$$
+\cos C = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{7}{25}
+$$
+
+Final answer: Final answer: sin A = $\frac{7}{25}$, cos A = $\frac{24}{25}$, sin C = $\frac{24}{25}$, cos C = $\frac{7}{25}$","Final answer: sin A = $\frac{7}{25}$, cos A = $\frac{24}{25}$, sin C = $\frac{24}{25}$, cos C = $\frac{7}{25}$",auto_incorrect,,,,6.42,
+qwen3:1.7b|C10_MATH_CH8_Q001|distractor,2026-09-30T16:45:04,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,n/a,,yes,,404,no,"In triangle ABC, right-angled at B, AB = 24 cm and BC = 7 cm. We can use the Pythagorean theorem to find AC:
+
+$$
+AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+$$
+
+Now, we can determine the trigonometric ratios for angles A and C.
+
+(i) For angle A:
+- $\sin A = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{BC}{AC} = \frac{7}{25}$
+- $\cos A = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{AB}{AC} = \frac{24}{25}$
+
+(ii) For angle C:
+- $\sin C = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{AB}{AC} = \frac{24}{25}$
+- $\cos C = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{BC}{AC} = \frac{7}{25}$
+
+Final answer: Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25.","Final answer: sin A = 7/25, cos A = 24/25, sin C = 24/25, cos C = 7/25.",auto_correct,,,,5.7,
+qwen3:1.7b|C10_MATH_CH8_Q001|oracle_plus_distractor,2026-09-30T16:45:11,C10_MATH_CH8_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH8_c0022;C10_MATH_CH8_c0023;C10_MATH_CH8_c0024;C10_MATH_CH8_c0025;C10_MATH_CH8_c0026;C10_MATH_CH8_c0028;C10_MATH_CH8_c0032;C10_MATH_CH8_c0041;C10_MATH_CH8_c0043,n/a,,yes,,467,no,"In triangle ABC, right-angled at B, AB = 24 cm and BC = 7 cm. We can use the Pythagorean theorem to find AC:
+
+$$
+AC = \sqrt{AB^2 + BC^2} = \sqrt{24^2 + 7^2} = \sqrt{576 + 49} = \sqrt{625} = 25 \text{ cm}
+$$
+
+Now, we can determine the trigonometric ratios for angles A and C.
+
+(i) For angle A:
+- Opposite side: BC = 7 cm
+- Adjacent side: AB = 24 cm
+- Hypotenuse: AC = 25 cm
+
+$$
+\sin A = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{7}{25}
+$$
+$$
+\cos A = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{24}{25}
+$$
+
+(ii) For angle C:
+- Opposite side: AB = 24 cm
+- Adjacent side: BC = 7 cm
+- Hypotenuse: AC = 25 cm
+
+$$
+\sin C = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{24}{25}
+$$
+$$
+\cos C = \frac{\text{adjacent}}{\text{hypotenuse}} = \frac{7}{25}
+$$
+
+Final answer: Final answer: Final answer: $\sin A = \frac{7}{25}$, $\cos A = \frac{24}{25}$, $\sin C = \frac{24}{25}$, $\cos C = \frac{7}{25}$","Final answer: Final answer: $\sin A = \frac{7}{25}$, $\cos A = \frac{24}{25}$, $\sin C = \frac{24}{25}$, $\cos C = \frac{7}{25}$",auto_incorrect,,,,6.43,
+qwen3:1.7b|C10_MATH_CH9_Q001|closed_book,2026-09-30T16:45:17,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,n/a,,yes,,343,no,"To find the height of the pole, we can model the situation using a right triangle. The rope acts as the hypotenuse, the pole as one leg (height), and the ground as the other leg (base).
+
+Given:
+- Length of the rope (hypotenuse) = 20 m
+- Angle between the rope and the ground = 30°
+
+We use the sine function to relate the height of the pole to the length of the rope:
+
+$$
+\sin(30^\circ) = \frac{\text{height of the pole}}{\text{length of the rope}}
+$$
+
+$$
+\sin(30^\circ) = \frac{h}{20}
+$$
+
+$$
+\frac{1}{2} = \frac{h}{20}
+$$
+
+$$
+h = 20 \times \frac{1}{2} = 10
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,4.62,
+qwen3:1.7b|C10_MATH_CH9_Q001|rag_k1,2026-09-30T16:45:22,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH9_c0023,0.7929,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,yes,1,yes,,492,no,"The rope forms a right triangle with the pole and the ground. Using trigonometry, we can find the height of the pole. Given that the angle between the rope and the ground is 30°, and the length of the rope is 20 m, we can use the sine function:
+
+$$
+\sin(30^\circ) = \frac{\text{height of the pole}}{\text{length of the rope}}
+$$
+
+$$
+\sin(30^\circ) = \frac{h}{20}
+$$
+
+$$
+\frac{1}{2} = \frac{h}{20}
+$$
+
+$$
+h = 20 \times \frac{1}{2} = 10
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,4.23,
+qwen3:1.7b|C10_MATH_CH9_Q001|rag_k3,2026-09-30T16:45:27,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH9_c0023;C10_MATH_CH9_c0022;C10_MATH_CH9_c0026,0.7929;0.7029;0.6491,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,yes,1,yes,,883,no,"In the given problem, we are to find the height of a vertical pole using a 20 m long rope that is tied from the top of the pole to the ground, making an angle of 30° with the ground.
+
+This is a classic trigonometry problem involving a right triangle. The rope acts as the hypotenuse, the pole as one leg, and the ground as the other leg.
+
+Using trigonometry, specifically the sine function:
+
+$$
+\sin(30^\circ) = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{\text{height of pole}}{20}
+$$
+
+We know that $\sin(30^\circ) = \frac{1}{2}$, so:
+
+$$
+\frac{1}{2} = \frac{\text{height of pole}}{20}
+$$
+
+Solving for the height of the pole:
+
+$$
+\text{height of pole} = 20 \times \frac{1}{2} = 10 \text{ m}
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,5.02,
+qwen3:1.7b|C10_MATH_CH9_Q001|rag_k5,2026-09-30T16:45:32,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH9_c0023;C10_MATH_CH9_c0022;C10_MATH_CH9_c0026;C10_MATH_CH9_c0025;C10_MATH_CH9_c0029,0.7929;0.7029;0.6491;0.6297;0.6113,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,yes,1,yes,,1207,no,"In the given context, we are asked to find the height of a vertical pole using a 20 m long rope that is tied from the top of the pole to the ground, making an angle of 30° with the ground.
+
+We can model this situation using a right triangle, where:
+- The rope is the hypotenuse (20 m),
+- The angle between the rope and the ground is 30°,
+- The height of the pole is the opposite side of the triangle.
+
+Using trigonometry, specifically the sine function:
+
+$$
+\sin(30^\circ) = \frac{\text{opposite}}{\text{hypotenuse}} = \frac{\text{height of the pole}}{20}
+$$
+
+Since $\sin(30^\circ) = \frac{1}{2}$, we have:
+
+$$
+\frac{1}{2} = \frac{\text{height of the pole}}{20}
+$$
+
+Solving for the height of the pole:
+
+$$
+\text{height of the pole} = 20 \times \frac{1}{2} = 10 \text{ m}
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,5.25,
+qwen3:1.7b|C10_MATH_CH9_Q001|oracle,2026-09-30T16:45:36,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,n/a,,yes,,413,no,"The rope forms a right triangle with the pole and the ground, where the rope is the hypotenuse, the pole is one leg, and the ground distance is the other leg. Using trigonometry, we can find the height of the pole.
+
+Given:
+- Length of the rope (hypotenuse) = 20 m
+- Angle with the ground = 30°
+
+Using the sine function:
+$$
+\sin(30^\circ) = \frac{\text{height of the pole}}{\text{length of the rope}}
+$$
+$$
+\sin(30^\circ) = \frac{h}{20}
+$$
+$$
+\frac{1}{2} = \frac{h}{20}
+$$
+$$
+h = 20 \times \frac{1}{2} = 10
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,4.4,
+qwen3:1.7b|C10_MATH_CH9_Q001|distractor,2026-09-30T16:45:42,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,n/a,,yes,,461,no,"To find the height of the pole, we can use trigonometry. The rope forms a triangle with the pole and the ground, where the angle between the rope and the ground is 30°. This is a right triangle, and we can use the sine function to relate the height of the pole to the length of the rope.
+
+Let $ h $ be the height of the pole, and let $ L $ be the length of the rope. Then:
+
+$$
+\sin(30^\circ) = \frac{h}{L}
+$$
+
+We are given that the rope is 20 m long, so:
+
+$$
+\sin(30^\circ) = \frac{h}{20}
+$$
+
+Since $ \sin(30^\circ) = \frac{1}{2} $:
+
+$$
+\frac{1}{2} = \frac{h}{20}
+$$
+
+Solving for $ h $:
+
+$$
+h = 20 \times \frac{1}{2} = 10
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,5.24,
+qwen3:1.7b|C10_MATH_CH9_Q001|oracle_plus_distractor,2026-09-30T16:45:46,C10_MATH_CH9_Q001,application_word_problem,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH9_c0022;C10_MATH_CH9_c0023,n/a,,yes,,544,no,"In the given situation, we are to find the height of a vertical pole using a rope of length 20 m, which is tied from the top of the pole to the ground, making an angle of 30° with the ground.
+
+This is a classic trigonometry problem involving a right triangle. The rope acts as the hypotenuse, the pole as one leg (height), and the ground as the other leg (base).
+
+Using trigonometry, specifically sine, we can find the height of the pole:
+
+$$
+\sin(30^\circ) = \frac{\text{height of pole}}{\text{length of rope}}
+$$
+
+$$
+\sin(30^\circ) = \frac{h}{20}
+$$
+
+$$
+\frac{1}{2} = \frac{h}{20}
+$$
+
+$$
+h = 20 \times \frac{1}{2} = 10
+$$
+
+Final answer: Final answer: The height of the pole is 10 meters.",Final answer: The height of the pole is 10 meters.,auto_correct,,,,4.75,
+qwen3:1.7b|C10_MATH_CH10_Q001|closed_book,2026-09-30T16:45:51,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,n/a,,yes,,289,no,"A circle can have infinitely many tangents. Each tangent touches the circle at exactly one point. 
+
+Final answer: A circle can have infinitely many tangents.",A circle can have infinitely many tangents.,needs_manual,,,,2.89,
+qwen3:1.7b|C10_MATH_CH10_Q001|rag_k1,2026-09-30T16:45:54,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH10_c0014,0.6713,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,yes,1,yes,,457,no,"A circle can have exactly two tangents from a single point outside the circle. 
+
+Final answer: The number of tangents a circle can have is two.",The number of tangents a circle can have is two.,needs_manual,,,,2.79,
+qwen3:1.7b|C10_MATH_CH10_Q001|rag_k3,2026-09-30T16:45:57,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH10_c0014;C10_MATH_CH10_c0015;C10_MATH_CH10_c0003,0.6713;0.6647;0.6543,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,yes,1,yes,,756,no,"A circle has exactly **one tangent at a point on it**.  
+Final answer: The number of tangents a circle can have is one.",The number of tangents a circle can have is one.,needs_manual,,,,2.82,
+qwen3:1.7b|C10_MATH_CH10_Q001|rag_k5,2026-09-30T16:46:00,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH10_c0014;C10_MATH_CH10_c0015;C10_MATH_CH10_c0003;C10_MATH_CH10_c0016;C10_MATH_CH10_c0013,0.6713;0.6647;0.6543;0.6524;0.6506,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,yes,1,yes,,1106,no,"Final answer: A circle can have exactly two tangents, one from each side of the circle when the point is outside the circle.","A circle can have exactly two tangents, one from each side of the circle when the point is outside the circle.",needs_manual,,,,2.81,
+qwen3:1.7b|C10_MATH_CH10_Q001|oracle,2026-09-30T16:46:03,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,n/a,,yes,,457,no,"The number of tangents that a circle can have is **two**. A tangent to a circle is a line that touches the circle at exactly one point. Since a circle is a closed curve, there can be at most two distinct tangents that can be drawn from a single external point, depending on the position of the point relative to the circle.
+
+Final answer: The number of tangents that a circle can have is two.",The number of tangents that a circle can have is two.,needs_manual,,,,3.52,
+qwen3:1.7b|C10_MATH_CH10_Q001|distractor,2026-09-30T16:46:07,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,n/a,,yes,,297,no,"A tangent to a circle is a line that touches the circle at exactly one point. At the point of contact, the tangent is perpendicular to the radius of the circle. 
+
+Final answer: A circle can have infinitely many tangents.",A circle can have infinitely many tangents.,needs_manual,,,,3.09,
+qwen3:1.7b|C10_MATH_CH10_Q001|oracle_plus_distractor,2026-09-30T16:46:09,C10_MATH_CH10_Q001,proof,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0008;C10_MATH_CH10_c0012;C10_MATH_CH10_c0013;C10_MATH_CH10_c0014;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH10_c0029;C10_MATH_CH10_c0030;C10_MATH_CH10_c0031,n/a,,yes,,478,no,"The tangent to a circle is perpendicular to the radius at the point of contact.
+
+Final answer: The tangent to a circle is perpendicular to the radius at the point of contact.",The tangent to a circle is perpendicular to the radius at the point of contact.,needs_manual,,,,2.8,
+qwen3:1.7b|C10_MATH_CH11_Q001|closed_book,2026-09-30T16:46:16,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,n/a,,yes,,305,no,"The area of a sector of a circle is given by the formula:
+
+$$
+\text{Area} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $ \theta $ is the angle of the sector in degrees,
+- $ r $ is the radius of the circle.
+
+Given:
+- Radius $ r = 6 $ cm,
+- Angle $ \theta = 60^\circ $.
+
+Substitute the values into the formula:
+
+$$
+\text{Area} = \frac{60^\circ}{360^\circ} \times \pi \times 6^2
+$$
+
+$$
+\text{Area} = \frac{1}{6} \times \pi \times 36
+$$
+
+$$
+\text{Area} = 6\pi
+$$
+
+Final answer: Final answer: $ 6\pi $",Final answer: $ 6\pi $,auto_incorrect,,,,4.35,
+qwen3:1.7b|C10_MATH_CH11_Q001|rag_k1,2026-09-30T16:46:20,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH11_c0013,0.7093,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,yes,1,yes,,482,no,"The area of a sector of a circle is given by the formula:
+
+$$
+\text{Area} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $\theta$ is the angle of the sector in degrees,
+- $r$ is the radius of the circle.
+
+Given:
+- Radius $r = 6$ cm,
+- Angle $\theta = 60^\circ$.
+
+Substitute the values into the formula:
+
+$$
+\text{Area} = \frac{60^\circ}{360^\circ} \times \pi \times 6^2 = \frac{1}{6} \times \pi \times 36 = 6\pi
+$$
+
+Final answer: Final answer: 6π",Final answer: 6π,auto_incorrect,,,,4.2,
+qwen3:1.7b|C10_MATH_CH11_Q001|rag_k3,2026-09-30T16:46:25,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH11_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0004,0.7093;0.7063;0.6311,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,yes,1,yes,,847,no,"To find the area of a sector of a circle with radius 6 cm and an angle of 60°, we use the formula for the area of a sector:
+
+$$
+\text{Area of the sector} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $\theta = 60^\circ$
+- $r = 6$ cm
+- $\pi = 3.14$
+
+Substitute the values:
+
+$$
+\text{Area of the sector} = \frac{60}{360} \times 3.14 \times 6^2
+$$
+
+$$
+= \frac{1}{6} \times 3.14 \times 36
+$$
+
+$$
+= 3.14 \times 6
+$$
+
+$$
+= 18.84
+$$
+
+Final answer: Final answer: 18.84",Final answer: 18.84,auto_incorrect,,,,4.59,
+qwen3:1.7b|C10_MATH_CH11_Q001|rag_k5,2026-09-30T16:46:29,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH11_c0013;C10_MATH_CH11_c0012;C10_MATH_CH11_c0004;C10_MATH_CH11_c0019;C10_MATH_CH11_c0011,0.7093;0.7063;0.6311;0.6305;0.5949,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,yes,1,yes,,1154,no,"To find the area of a sector of a circle, we use the formula:
+
+$$
+\text{Area of the sector} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $\theta = 60^\circ$
+- $r = 6$ cm
+- $\pi = \frac{22}{7}$ (as per the textbook context)
+
+Substituting the values:
+
+$$
+\text{Area} = \frac{60}{360} \times \frac{22}{7} \times 6^2 = \frac{1}{6} \times \frac{22}{7} \times 36 = \frac{22}{7} \times 6 = \frac{132}{7}
+$$
+
+Final answer: Final answer: $\frac{132}{7}$",Final answer: $\frac{132}{7}$,auto_incorrect,,,,4.63,
+qwen3:1.7b|C10_MATH_CH11_Q001|oracle,2026-09-30T16:46:34,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,n/a,,yes,,338,no,"The area of a sector of a circle is given by the formula:
+
+$$
+\text{Area} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $\theta$ is the angle of the sector in degrees,
+- $r$ is the radius of the circle.
+
+Given:
+- Radius $r = 6$ cm,
+- Angle $\theta = 60^\circ$.
+
+Substitute the values into the formula:
+
+$$
+\text{Area} = \frac{60^\circ}{360^\circ} \times \pi \times 6^2 = \frac{1}{6} \times \pi \times 36 = 6\pi \text{ cm}^2
+$$
+
+Final answer: Final answer: 6π cm²",Final answer: 6π cm²,auto_incorrect,,,,4.3,
+qwen3:1.7b|C10_MATH_CH11_Q001|distractor,2026-09-30T16:46:38,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,n/a,,yes,,326,no,"The area of a sector of a circle is given by the formula:
+
+$$
+\text{Area} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $ \theta $ is the angle of the sector in degrees,
+- $ r $ is the radius of the circle.
+
+Given:
+- Radius $ r = 6 $ cm,
+- Angle $ \theta = 60^\circ $.
+
+Substitute the values into the formula:
+
+$$
+\text{Area} = \frac{60}{360} \times \pi \times 6^2 = \frac{1}{6} \times \pi \times 36 = 6\pi \, \text{cm}^2
+$$
+
+Final answer: Final answer: $ 6\pi $",Final answer: $ 6\pi $,auto_incorrect,,,,4.26,
+qwen3:1.7b|C10_MATH_CH11_Q001|oracle_plus_distractor,2026-09-30T16:46:42,C10_MATH_CH11_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH10_c0000;C10_MATH_CH10_c0027;C10_MATH_CH10_c0028;C10_MATH_CH11_c0003;C10_MATH_CH11_c0005;C10_MATH_CH11_c0007;C10_MATH_CH11_c0008;C10_MATH_CH11_c0009;C10_MATH_CH11_c0011;C10_MATH_CH11_c0012;C10_MATH_CH11_c0013;C10_MATH_CH11_c0014;C10_MATH_CH11_c0015;C10_MATH_CH11_c0016;C10_MATH_CH11_c0017;C10_MATH_CH11_c0018,n/a,,yes,,372,no,"The area of a sector of a circle is given by the formula:
+
+$$
+\text{Area} = \frac{\theta}{360^\circ} \times \pi r^2
+$$
+
+Where:
+- $\theta$ is the angle of the sector in degrees,
+- $r$ is the radius of the circle.
+
+Given:
+- Radius $r = 6$ cm,
+- Angle $\theta = 60^\circ$.
+
+Substitute the values into the formula:
+
+$$
+\text{Area} = \frac{60^\circ}{360^\circ} \times \pi \times 6^2 = \frac{1}{6} \times \pi \times 36 = 6\pi \text{ cm}^2
+$$
+
+Final answer: Final answer: $6\pi$",Final answer: $6\pi$,auto_incorrect,,,,4.25,
+qwen3:1.7b|C10_MATH_CH12_Q001|closed_book,2026-09-30T16:46:49,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH12_c0017,n/a,,yes,,306,no,"When two cubes, each with volume 64 cm³, are joined end to end, the resulting shape is a cuboid.
+
+The volume of each cube is $64 \, \text{cm}^3$, so the side length of each cube is:
+
+$$
+\sqrt[3]{64} = 4 \, \text{cm}
+$$
+
+When joined end to end, the dimensions of the resulting cuboid are:
+- Length: $4 + 4 = 8 \, \text{cm}$
+- Width: $4 \, \text{cm}$
+- Height: $4 \, \text{cm}$
+
+The surface area of a cuboid is given by:
+
+$$
+2(lw + lh + wh)
+$$
+
+Substituting the values:
+
+$$
+2(8 \times 4 + 8 \times 4 + 4 \times 4) = 2(32 + 32 + 16) = 2(80) = 160 \, \text{cm}^2
+$$
+
+Final answer: Final answer: 160",Final answer: 160,auto_incorrect,,,,4.85,
+qwen3:1.7b|C10_MATH_CH12_Q001|rag_k1,2026-09-30T16:46:54,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH12_c0017,0.7394,C10_MATH_CH12_c0017,yes,1,yes,,500,no,"When two cubes, each of volume 64 cm³, are joined end to end, the resulting shape is a cuboid. 
+
+The volume of one cube is $64 \, \text{cm}^3$, so the side length of each cube is $\sqrt[3]{64} = 4 \, \text{cm}$.
+
+When joined end to end, the dimensions of the cuboid are:
+- Length: $4 \, \text{cm} + 4 \, \text{cm} = 8 \, \text{cm}$
+- Width: $4 \, \text{cm}$
+- Height: $4 \, \text{cm}$
+
+The surface area of a cuboid is given by:
+$$
+2(lw + lh + wh)
+$$
+
+Substituting the values:
+$$
+2(8 \times 4 + 8 \times 4 + 4 \times 4) = 2(32 + 32 + 16) = 2(80) = 160 \, \text{cm}^2
+$$
+
+Final answer: Final answer: 160 cm²",Final answer: 160 cm²,auto_incorrect,,,,5.25,
+qwen3:1.7b|C10_MATH_CH12_Q001|rag_k3,2026-09-30T16:47:00,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH12_c0017;C10_MATH_CH12_c0011;C10_MATH_CH12_c0022,0.7394;0.6034;0.6026,C10_MATH_CH12_c0017,yes,1,yes,,847,no,"The two cubes each have a volume of 64 cm³. The volume of a cube is given by $ V = a^3 $, where $ a $ is the edge length. Solving for $ a $:
+
+$$
+a^3 = 64 \implies a = \sqrt[3]{64} = 4 \text{ cm}
+$$
+
+When two cubes are joined end to end, the resulting shape is a cuboid with dimensions:
+- Length: $ 4 + 4 = 8 $ cm
+- Width: $ 4 $ cm
+- Height: $ 4 $ cm
+
+The surface area of a cuboid is given by:
+
+$$
+\text{Surface Area} = 2(lw + lh + wh)
+$$
+
+Substituting the values:
+
+$$
+\text{Surface Area} = 2(8 \cdot 4 + 8 \cdot 4 + 4 \cdot 4) = 2(32 + 32 + 16) = 2(80) = 160 \text{ cm}^2
+$$
+
+Final answer: Final answer: 160 cm²",Final answer: 160 cm²,auto_incorrect,,,,5.65,
+qwen3:1.7b|C10_MATH_CH12_Q001|rag_k5,2026-09-30T16:47:05,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH12_c0017;C10_MATH_CH12_c0011;C10_MATH_CH12_c0022;C10_MATH_CH12_c0021;C10_MATH_CH12_c0010,0.7394;0.6034;0.6026;0.6019;0.5806,C10_MATH_CH12_c0017,yes,1,yes,,1219,no,"The two cubes each have a volume of 64 cm³. The volume of a cube is given by $ V = a^3 $, where $ a $ is the edge length. Solving for $ a $:
+
+$$
+a^3 = 64 \implies a = \sqrt[3]{64} = 4 \text{ cm}
+$$
+
+When two cubes are joined end to end, the resulting shape is a cuboid with dimensions:
+
+- Length: $ 4 + 4 = 8 $ cm
+- Width: $ 4 $ cm
+- Height: $ 4 $ cm
+
+The surface area of a cuboid is given by:
+
+$$
+\text{Surface Area} = 2(lw + lh + wh)
+$$
+
+Substituting the values:
+
+$$
+\text{Surface Area} = 2(8 \cdot 4 + 8 \cdot 4 + 4 \cdot 4) = 2(32 + 32 + 16) = 2(80) = 160 \text{ cm}^2
+$$
+
+Final answer: Final answer: 160",Final answer: 160,auto_incorrect,,,,5.05,
+qwen3:1.7b|C10_MATH_CH12_Q001|oracle,2026-09-30T16:47:10,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH12_c0017,n/a,,yes,,341,no,"When two cubes are joined end to end, the resulting shape is a cuboid. Each cube has a volume of 64 cm³. 
+
+First, find the side length of each cube:
+$$
+\text{Volume of a cube} = \text{side}^3 \Rightarrow \text{side} = \sqrt[3]{64} = 4 \text{ cm}
+$$
+
+The dimensions of the resulting cuboid are:
+- Length: $4 + 4 = 8$ cm
+- Width: $4$ cm
+- Height: $4$ cm
+
+The surface area of a cuboid is given by:
+$$
+\text{Surface area} = 2(lw + lh + wh)
+$$
+
+Substitute the values:
+$$
+\text{Surface area} = 2(8 \cdot 4 + 8 \cdot 4 + 4 \cdot 4) = 2(32 + 32 + 16) = 2(80) = 160 \text{ cm}^2
+$$
+
+Final answer: Final answer: 160",Final answer: 160,auto_incorrect,,,,4.78,
+qwen3:1.7b|C10_MATH_CH12_Q001|distractor,2026-09-30T16:47:15,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH12_c0017,n/a,,yes,,381,no,"To find the surface area of the cuboid formed by joining two cubes each of volume 64 cm³ end to end:
+
+1. First, find the side length of each cube:
+   $$
+   \text{Volume of cube} = s^3 = 64 \Rightarrow s = \sqrt[3]{64} = 4 \text{ cm}
+   $$
+
+2. The length of the cuboid is the sum of the lengths of the two cubes:
+   $$
+   \text{Length of cuboid} = 4 + 4 = 8 \text{ cm}
+   $$
+
+3. The width and height of the cuboid are the same as the side length of the cube:
+   $$
+   \text{Width} = 4 \text{ cm}, \quad \text{Height} = 4 \text{ cm}
+   $$
+
+4. The surface area of a cuboid is given by:
+   $$
+   \text{Surface area} = 2(lw + wh + hf)
+   $$
+   Substituting the values:
+   $$
+   \text{Surface area} = 2(8 \cdot 4 + 4 \cdot 4 + 4 \cdot 4) = 2(32 + 16 + 16) = 2(64) = 128 \text{ cm}^2
+   $$
+
+Final answer: Final answer: 128",Final answer: 128,auto_incorrect,,,,5.49,
+qwen3:1.7b|C10_MATH_CH12_Q001|oracle_plus_distractor,2026-09-30T16:47:20,C10_MATH_CH12_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH12_c0017,n/a,,yes,,429,no,"When two cubes are joined end to end, the resulting shape is a cuboid. Each cube has a volume of 64 cm³. 
+
+First, find the side length of each cube:
+$$
+\text{Volume of cube} = s^3 = 64 \Rightarrow s = \sqrt[3]{64} = 4 \text{ cm}
+$$
+
+The dimensions of the cuboid are:
+- Length = 4 cm + 4 cm = 8 cm
+- Width = 4 cm
+- Height = 4 cm
+
+The surface area of a cuboid is given by:
+$$
+\text{Surface area} = 2(lw + lh + wh)
+$$
+
+Substitute the values:
+$$
+\text{Surface area} = 2(8 \times 4 + 8 \times 4 + 4 \times 4) = 2(32 + 32 + 16) = 2(80) = 160 \text{ cm}^2
+$$
+
+Final answer: Final answer: 160",Final answer: 160,auto_incorrect,,,,4.89,
+qwen3:1.7b|C10_MATH_CH13_Q001|closed_book,2026-09-30T16:47:31,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,n/a,,yes,,406,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **short-cut method**). This method is used to simplify the calculation of the mean when the data is grouped into classes.
+
+### Steps:
+1. **Identify the class intervals and their corresponding frequencies**:
+   - Class 0-2: 1 house
+   - Class 2-4: 2 houses
+   - Class 4-6: 1 house
+   - Class 6-8: 5 houses
+   - Class 8-10: 6 houses
+   - Class 10-12: 2 houses
+   - Class 12-14: 3 houses
+
+2. **Choose an assumed mean (x̄₀)** from the class midpoints. For simplicity, we choose **x̄₀ = 7** (the midpoint of the middle class, 6-8).
+
+3. **Calculate the deviation of each class midpoint from the assumed mean**:
+   - For 0-2: $7 - 0 = 7$
+   - For 2-4: $7 - 2 = 5$
+   - For 4-6: $7 - 4 = 3$
+   - For 6-8: $7 - 6 = 1$
+   - For 8-10: $7 - 8 = -1$
+   - For 10-12: $7 - 10 = -3$
+   - For 12-14: $7 - 12 = -5$
+
+4. **Multiply each deviation by the corresponding frequency**:
+   - $7 \times 1 = 7$
+   - $5 \times 2 = 10$
+   - $3 \times 1 = 3$
+   - $1 \times 5 = 5$
+   - $-1 \times 6 = -6$
+   - $-3 \times 2 = -6$
+   - $-5 \times 3 = -15$
+
+5. **Sum the products**:
+   $$
+   7 + 10 + 3 + 5 - 6 - 6 - 15 = -6
+   $$
+
+6. **Apply the formula for the mean**:
+   $$
+   \text{Mean} = x̄₀ + \frac{\text{Sum of products}}{\text{Total number of houses}} = 7 + \frac{-6}{20} = 7 - 0.3 = 6.7
+   $$
+
+### Method Used:
+We used the **assumed mean method** (or **short-cut method**) to calculate the mean, as it simplifies the calculation by using an assumed value for the mean and adjusting for deviations.
+
+Final answer: The mean number of plants per house is 6.7.",The mean number of plants per house is 6.7.,auto_incorrect,,,,8.79,
+qwen3:1.7b|C10_MATH_CH13_Q001|rag_k1,2026-09-30T16:47:40,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH13_c0033,0.783,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,no,,yes,,600,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **direct method** for grouped data). This method involves:
+
+1. Choosing an assumed mean (usually the midpoint of a class interval).
+2. Calculating the deviation of each class midpoint from the assumed mean.
+3. Multiplying the deviation by the frequency of the class.
+4. Summing these products and dividing by the total number of observations.
+
+The given data is grouped into class intervals with their corresponding frequencies:
+
+| Class Interval | Frequency |
+|----------------|-----------|
+| 0-2            | 1         |
+| 2-4            | 2         |
+| 4-6            | 1         |
+| 6-8            | 5         |
+| 8-10           | 6         |
+| 10-12          | 2         |
+| 12-14          | 3         |
+
+First, calculate the midpoints of each class interval:
+
+- Midpoint of 0-2: 1
+- Midpoint of 2-4: 3
+- Midpoint of 4-6: 5
+- Midpoint of 6-8: 7
+- Midpoint of 8-10: 9
+- Midpoint of 10-12: 11
+- Midpoint of 12-14: 13
+
+Now, use the assumed mean method with assumed mean = 8 (midpoint of 6-8 class):
+
+| Class Interval | Midpoint | Frequency | Deviation | Deviation × Frequency |
+|----------------|----------|-----------|-----------|------------------------|
+| 0-2            | 1        | 1         | -7        | -7                     |
+| 2-4            | 3        | 2         | -5        | -10                    |
+| 4-6            | 5        | 1         | -3        | -3                     |
+| 6-8            | 7        | 5         | -1        | -5                     |
+| 8-10           | 9        | 6         | +1        | +6                     |
+| 10-12          | 11       | 2         | +3        | +6                     |
+| 12-14          | 13       | 3         | +5        | +15                    |
+
+Sum of deviations × frequencies:  
+$$
+-7 + (-10) + (-3) + (-5) + 6 + 6 + 15 = 14
+$$
+
+Total number of houses = 20
+
+Mean = $\frac{14}{20} = 0.7$
+
+Final answer: The mean number of plants per house is 0.7.",The mean number of plants per house is 0.7.,auto_incorrect,,,,8.67,
+qwen3:1.7b|C10_MATH_CH13_Q001|rag_k3,2026-09-30T16:47:48,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH13_c0033;C10_MATH_CH13_c0032;C10_MATH_CH13_c0036,0.783;0.7322;0.6573,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,yes,2,yes,,966,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **direct method** for grouped data). This method involves:
+
+1. Choosing an assumed mean (a point around which we calculate the deviations).
+2. Calculating the deviation of each class midpoint from the assumed mean.
+3. Multiplying the deviation by the frequency of each class.
+4. Summing these products and dividing by the total number of observations.
+
+In this case, the data is grouped into classes with midpoints and frequencies. We choose an assumed mean, say, 6 (the midpoint of the class 6-8), and calculate the deviations for each class. The formula for the mean is:
+
+$$
+\text{Mean} = \frac{\sum (f_i \cdot x_i)}{\sum f_i}
+$$
+
+Where:
+- $ f_i $ is the frequency of the class,
+- $ x_i $ is the midpoint of the class.
+
+Using the given data:
+
+| Class Interval | Midpoint ($x_i$) | Frequency ($f_i$) | $f_i \cdot x_i$ |
+|----------------|--------------------|---------------------|-------------------|
+| 0-2            | 1                 | 1                   | 1                 |
+| 2-4            | 3                 | 2                   | 6                 |
+| 4-6            | 5                 | 1                   | 5                 |
+| 6-8            | 7                 | 5                   | 35                |
+| 8-10           | 9                 | 6                   | 54                |
+| 10-12          | 11                | 2                   | 22                |
+| 12-14          | 13                | 3                   | 39                |
+
+Sum of $ f_i \cdot x_i = 1 + 6 + 5 + 35 + 54 + 22 + 39 = 154 $
+
+Total number of houses = $ 1 + 2 + 1 + 5 + 6 + 2 + 3 = 20 $
+
+$$
+\text{Mean} = \frac{154}{20} = 7.7
+$$
+
+Final answer: The mean number of plants per house is 7.7.",The mean number of plants per house is 7.7.,auto_incorrect,,,,7.86,
+qwen3:1.7b|C10_MATH_CH13_Q001|rag_k5,2026-09-30T16:47:52,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH13_c0033;C10_MATH_CH13_c0032;C10_MATH_CH13_c0036;C10_MATH_CH13_c0010;C10_MATH_CH13_c0085,0.783;0.7322;0.6573;0.5149;0.5126,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,yes,2,yes,,1422,no,"To find the mean number of plants per house, the students used the **Direct Method** of finding the mean for grouped data. This method involves calculating the class marks (midpoints) of each class interval, multiplying each class mark by the number of houses in that interval, and then dividing the total sum of these products by the total number of houses.
+
+Final answer: The students used the Direct Method for finding the mean, as it is appropriate for grouped data and involves calculating the weighted average of the class marks.","The students used the Direct Method for finding the mean, as it is appropriate for grouped data and involves calculating the weighted average of the class marks.",auto_incorrect,,,,3.77,
+qwen3:1.7b|C10_MATH_CH13_Q001|oracle,2026-09-30T16:48:00,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,n/a,,yes,,548,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **direct method** for grouped data). 
+
+The steps are as follows:
+
+1. **Identify the class intervals and their frequencies**:
+   - Class intervals: 0-2, 2-4, 4-6, 6-8, 8-10, 10-12, 12-14
+   - Frequencies: 1, 2, 1, 5, 6, 2, 3
+
+2. **Choose an assumed mean (x̄₀)**:
+   - Let’s choose 5 (the midpoint of the first class interval 0-2).
+
+3. **Calculate the deviation of each class midpoint from the assumed mean**:
+   - For 0-2: $ x̄₀ - 1 = 5 - 1 = 4 $
+   - For 2-4: $ x̄₀ - 2 = 5 - 2 = 3 $
+   - For 4-6: $ x̄₀ - 3 = 5 - 3 = 2 $
+   - For 6-8: $ x̄₀ - 4 = 5 - 4 = 1 $
+   - For 8-10: $ x̄₀ - 5 = 5 - 5 = 0 $
+   - For 10-12: $ x̄₀ - 6 = 5 - 6 = -1 $
+   - For 12-14: $ x̄₀ - 7 = 5 - 7 = -2 $
+
+4. **Multiply each deviation by the corresponding frequency**:
+   - $ 4 \times 1 = 4 $
+   - $ 3 \times 2 = 6 $
+   - $ 2 \times 1 = 2 $
+   - $ 1 \times 5 = 5 $
+   - $ 0 \times 6 = 0 $
+   - $ -1 \times 2 = -2 $
+   - $ -2 \times 3 = -6 $
+
+5. **Sum the products**:
+   - $ 4 + 6 + 2 + 5 + 0 - 2 - 6 = 15 $
+
+6. **Calculate the mean**:
+   - $ \text{Mean} = x̄₀ + \frac{\text{Sum of products}}{\text{Total frequency}} $
+   - $ \text{Mean} = 5 + \frac{15}{20} = 5 + 0.75 = 5.75 $
+
+Final answer: Final answer: The mean number of plants per house is 5.75.",Final answer: The mean number of plants per house is 5.75.,auto_incorrect,,,,8.56,
+qwen3:1.7b|C10_MATH_CH13_Q001|distractor,2026-09-30T16:48:14,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,n/a,,yes,,503,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **direct method**). This method involves:
+
+1. Choosing an assumed mean (usually the midpoint of a class interval).
+2. Calculating the deviation of each class interval's midpoint from the assumed mean.
+3. Multiplying the deviation by the frequency of the class.
+4. Summing these products and dividing by the total frequency.
+
+The given data is grouped into class intervals and their corresponding frequencies:
+
+| Class Interval | Frequency |
+|----------------|-----------|
+| 0-2            | 1         |
+| 2-4            | 2         |
+| 4-6            | 1         |
+| 6-8            | 5         |
+| 8-10           | 6         |
+| 10-12          | 2         |
+| 12-14          | 3         |
+
+First, find the midpoints of each class interval:
+
+- 0-2: 1
+- 2-4: 3
+- 4-6: 5
+- 6-8: 7
+- 8-10: 9
+- 10-12: 11
+- 12-14: 13
+
+Next, calculate the deviations from the assumed mean (chosen as 10, the midpoint of the class interval 10-12):
+
+| Class Interval | Midpoint | Deviation from 10 | Frequency |
+|----------------|----------|--------------------|------------|
+| 0-2            | 1        | -9                 | 1          |
+| 2-4            | 3        | -7                 | 2          |
+| 4-6            | 5        | -5                 | 1          |
+| 6-8            | 7        | -3                 | 5          |
+| 8-10           | 9        | -1                 | 6          |
+| 10-12          | 11       | +1                 | 2          |
+| 12-14          | 13       | +3                 | 3          |
+
+Now, calculate the weighted sum of deviations:
+
+$$
+( -9 \times 1 ) + ( -7 \times 2 ) + ( -5 \times 1 ) + ( -3 \times 5 ) + ( -1 \times 6 ) + ( 1 \times 2 ) + ( 3 \times 3 ) = -9 - 14 - 5 - 15 - 6 + 2 + 9 = -30
+$$
+
+Total frequency = 1 + 2 + 1 + 5 + 6 + 2 + 3 = 20
+
+Mean = $\frac{-30}{20} = -1.5$
+
+However, this result is not physically meaningful because the mean of a frequency distribution cannot be negative. This suggests an error in the calculation or the choice of assumed mean.
+
+Let's recalculate using a different assumed mean, say 6 (midpoint of 4-6), and recompute the weighted sum:
+
+| Class Interval | Midpoint | Deviation from 6 | Frequency |
+|----------------|----------|--------------------|------------|
+| 0-2            | 1        | -5                 | 1          |
+| 2-4            | 3        | -3                 | 2          |
+| 4-6            | 5        | -1                 | 1          |
+| 6-8            | 7        | +1                 | 5          |
+| 8-10           | 9        | +3                 | 6          |
+| 10-12          | 11       | +5                 | 2          |
+| 12-14          | 13       | +7                 | 3          |
+
+Weighted sum:
+
+$$
+( -5 \times 1 ) + ( -3 \times 2 ) + ( -1 \times 1 ) + ( 1 \times 5 ) + ( 3 \times 6 ) + ( 5 \times 2 ) + ( 7 \times 3 ) = -5 - 6 - 1 + 5 + 18 + 10 + 21 = 32
+$$
+
+Mean = $\frac{32}{20} = 1.6$
+
+This is a more reasonable result.
+
+Final answer: The mean number of plants per house is 1.6.",The mean number of plants per house is 1.6.,auto_incorrect,,,,13.52,
+qwen3:1.7b|C10_MATH_CH13_Q001|oracle_plus_distractor,2026-09-30T16:48:23,C10_MATH_CH13_Q001,direct_numerical,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH13_c0031;C10_MATH_CH13_c0032,n/a,,yes,,658,no,"To find the mean number of plants per house, we use the **assumed mean method** (also known as the **direct method** for grouped data). This method involves:
+
+1. Choosing an assumed mean (usually the midpoint of a class interval).
+2. Calculating the deviation of each class midpoint from the assumed mean.
+3. Multiplying the deviation by the frequency of the class.
+4. Summing these products and dividing by the total number of observations.
+
+The given data is grouped as follows:
+
+| Class Interval | Frequency |
+|----------------|-----------|
+| 0-2            | 1         |
+| 2-4            | 2         |
+| 4-6            | 1         |
+| 6-8            | 5         |
+| 8-10           | 6         |
+| 10-12          | 2         |
+| 12-14           | 3         |
+
+First, we find the **midpoints** of each class interval:
+
+- 0-2: 1
+- 2-4: 3
+- 4-6: 5
+- 6-8: 7
+- 8-10: 9
+- 10-12: 11
+- 12-14: 13
+
+Next, we calculate the **mean** using the assumed mean method:
+
+Let the assumed mean be 8 (the midpoint of the class 8-10).
+
+| Class Interval | Midpoint | Frequency | Deviation | Deviation × Frequency |
+|----------------|----------|-----------|-----------|------------------------|
+| 0-2            | 1        | 1         | -7        | -7                     |
+| 2-4            | 3        | 2         | -5        | -10                    |
+| 4-6            | 5        | 1         | -3        | -3                     |
+| 6-8            | 7        | 5         | -1        | -5                     |
+| 8-10           | 9        | 6         | +1        | +6                     |
+| 10-12          | 11       | 2         | +3        | +6                     |
+| 12-14          | 13       | 3         | +5        | +15                    |
+
+Sum of deviations × frequencies = -7 - 10 - 3 - 5 + 6 + 6 + 15 = 13
+
+Total number of observations = 1 + 2 + 1 + 5 + 6 + 2 + 3 = 20
+
+Mean = (Sum of deviations × frequencies) / Total number of observations  
+Mean = 13 / 20 = 0.65
+
+Final answer: The mean number of plants per house is 0.65.",The mean number of plants per house is 0.65.,auto_incorrect,,,,9.25,
+qwen3:1.7b|C10_MATH_CH14_Q001|closed_book,2026-09-30T16:48:29,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,closed_book,none,0,,,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,n/a,,yes,,383,no,"(i) Probability of an event E + Probability of the event 'not E' = **1**  
+(ii) The probability of an event that cannot happen is **0**. Such an event is called **impossible event**.  
+(iii) The probability of an event that is certain to happen is **1**. Such an event is called **sure event**.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is **1**.  
+(v) The probability of an event is greater than or equal to **0** and less than or equal to **1**.
+
+Final answer: Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,4.07,
+qwen3:1.7b|C10_MATH_CH14_Q001|rag_k1,2026-09-30T16:48:33,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,rag_k1,dense,1,C10_MATH_CH14_c0012,0.7618,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,yes,1,yes,,539,no,"(i) Probability of an event E + Probability of the event 'not E' = **1**  
+(ii) The probability of an event that cannot happen is **0**. Such an event is called **impossible event**.  
+(iii) The probability of an event that is certain to happen is **1**. Such an event is called **certain event**.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is **1**.  
+(v) The probability of an event is greater than or equal to **0** and less than or equal to **1**.
+
+Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,3.98,
+qwen3:1.7b|C10_MATH_CH14_Q001|rag_k3,2026-09-30T16:48:37,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,rag_k3,dense,3,C10_MATH_CH14_c0012;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,0.7618;0.7582;0.7504,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,yes,1,yes,,860,no,"(i) Probability of an event E + Probability of the event 'not E' = **1**  
+(ii) The probability of an event that cannot happen is **0**. Such an event is called **impossible event**.  
+(iii) The probability of an event that is certain to happen is **1**. Such an event is called **sure event**.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is **1**.  
+(v) The probability of an event is greater than or equal to **0** and less than or equal to **1**.
+
+Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,4.07,
+qwen3:1.7b|C10_MATH_CH14_Q001|rag_k5,2026-09-30T16:48:42,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,rag_k5,dense,5,C10_MATH_CH14_c0012;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057;C10_MATH_CH14_c0042;C10_MATH_CH14_c0006,0.7618;0.7582;0.7504;0.6844;0.6656,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,yes,1,yes,,1188,no,"(i) Probability of an event E + Probability of the event 'not E' = 1  
+(ii) The probability of an event that cannot happen is 0. Such an event is called an impossible event.  
+(iii) The probability of an event that is certain to happen is 1. Such an event is called a sure event.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is 1.  
+(v) The probability of an event is greater than or equal to 0 and less than or equal to 1.  
+
+Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,4.32,
+qwen3:1.7b|C10_MATH_CH14_Q001|oracle,2026-09-30T16:48:46,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,oracle,oracle,0,,,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,n/a,,yes,,494,no,"(i) Probability of an event E + Probability of the event 'not E' = 1  
+(ii) The probability of an event that cannot happen is 0. Such an event is called an impossible event.  
+(iii) The probability of an event that is certain to happen is 1. Such an event is called a certain event.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is 1.  
+(v) The probability of an event is greater than or equal to 0 and less than or equal to 1.
+
+Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,4.08,
+qwen3:1.7b|C10_MATH_CH14_Q001|distractor,2026-09-30T16:48:50,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,distractor,distractor,0,,,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,n/a,,yes,,403,no,"(i) Probability of an event E + Probability of the event 'not E' = **1**  
+(ii) The probability of an event that cannot happen is **0**. Such an event is called **impossible event**.  
+(iii) The probability of an event that is certain to happen is **1**. Such an event is called **sure event**.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is **1**.  
+(v) The probability of an event is greater than or equal to **0** and less than or equal to **1**.
+
+Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,3.99,
+qwen3:1.7b|C10_MATH_CH14_Q001|oracle_plus_distractor,2026-09-30T16:48:54,C10_MATH_CH14_Q001,conceptual,single_gold_passage,qwen3:1.7b,oracle_plus_distractor,oracle+distractor,0,,,C10_MATH_CH14_c0004;C10_MATH_CH14_c0006;C10_MATH_CH14_c0011;C10_MATH_CH14_c0012;C10_MATH_CH14_c0016;C10_MATH_CH14_c0018;C10_MATH_CH14_c0019;C10_MATH_CH14_c0020;C10_MATH_CH14_c0021;C10_MATH_CH14_c0022;C10_MATH_CH14_c0042;C10_MATH_CH14_c0043;C10_MATH_CH14_c0044;C10_MATH_CH14_c0055;C10_MATH_CH14_c0056;C10_MATH_CH14_c0057,n/a,,yes,,527,no,"(i) Probability of an event E + Probability of the event 'not E' = **1**  
+(ii) The probability of an event that cannot happen is **0**. Such an event is called **impossible event**.  
+(iii) The probability of an event that is certain to happen is **1**. Such an event is called **sure event**.  
+(iv) The sum of the probabilities of all the elementary events of an experiment is **1**.  
+(v) The probability of an event is greater than or equal to **0** and less than or equal to **1**.
+
+Final answer: Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.",Final answer: The probability of an event is greater than or equal to 0 and less than or equal to 1.,auto_correct,,,,3.87,

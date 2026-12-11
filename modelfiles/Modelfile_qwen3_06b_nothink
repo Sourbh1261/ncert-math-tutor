@@ -1,0 +1,17 @@
+FROM C:\Users\Sourbh\models\blobs\sha256-31db9797248620627b127c47c75caa76ec2ce9b7de9dc0f2faca02ba59615818
+
+PARAMETER temperature 0
+PARAMETER seed 42
+PARAMETER num_ctx 8192
+PARAMETER num_predict 1024
+PARAMETER stop "<|im_end|>"
+PARAMETER stop "<|im_start|>"
+
+TEMPLATE """<|im_start|>user
+{{ .Prompt }}<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+
+"""

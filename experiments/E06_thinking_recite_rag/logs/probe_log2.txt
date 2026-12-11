@@ -1,0 +1,28 @@
+
+=== qwen3-ncert-base-think  think  closed_book ===
+[1/14] C10_MATH_CH1_Q001 closed_book    9.8s  tokens=475  thinking finished
+NAME                             ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3-ncert-base-think:latest    def06f299e8b    3.2 GB    100% GPU     8192       4 minutes from now    
+
+[2/14] C10_MATH_CH2_Q001 closed_book    7.4s  tokens=368  thinking finished
+[3/14] C10_MATH_CH3_Q001 closed_book    7.1s  tokens=306  thinking finished
+[4/14] C10_MATH_CH4_Q001 closed_book    9.2s  tokens=488  thinking finished
+[5/14] C10_MATH_CH5_Q001 closed_book   25.6s  tokens=1573  thinking finished
+[6/14] C10_MATH_CH6_Q001 closed_book   73.4s  tokens=4403  thinking finished
+[7/14] C10_MATH_CH7_Q001 closed_book   37.5s  tokens=2312  thinking finished
+[8/14] C10_MATH_CH8_Q001 closed_book   13.5s  tokens=777  thinking finished
+[9/14] C10_MATH_CH9_Q001 closed_book    7.4s  tokens=353  thinking finished
+[10/14] C10_MATH_CH10_Q001 closed_book    9.7s  tokens=504  thinking finished
+[11/14] C10_MATH_CH11_Q001 closed_book   10.5s  tokens=543  thinking finished
+[12/14] C10_MATH_CH12_Q001 closed_book   12.4s  tokens=729  thinking finished
+[13/14] C10_MATH_CH13_Q001 closed_book   12.9s  tokens=702  thinking finished
+[14/14] C10_MATH_CH14_Q001 closed_book    7.8s  tokens=391  thinking finished
+
+============================================================
+Thinking calls: 14   mean 17s   max 73s
+Output tokens: mean 995   max 4403
+Thinking finished: 14/14
+Answers with EMPTY thinking: 0/14
+Estimated time:  phase 1 = 2.0 h,  phase 2 = 1.7 h (approx.)
+
+DONE. Upload think_probe2.csv.

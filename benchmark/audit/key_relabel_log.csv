@@ -1,0 +1,12 @@
+﻿entry,question,answer,old_label,new_label,reason
+8228,C10_MATH_CH9_Q009,the height of the building is $ \frac{50}{3} $ meters.,i,c,key correction
+8458,C10_MATH_CH9_Q009,50/3 meters.,i,c,key correction
+8556,C10_MATH_CH9_Q009,the height of the building is $\frac{50}{3}$ meters.,i,c,key correction
+9324,C10_MATH_CH9_Q009,final answer: $ \frac{50}{3} $ meters.,i,c,key correction
+9823,C10_MATH_CH9_Q009,the height of the building is $\dfrac{50}{3}$ meters.,i,c,key correction
+4450,C10_MATH_CH8_Q013,"a = 45°, b = 15°",c,i,key correction
+4452,C10_MATH_CH8_Q013,"a = 45^°, b = 15^°",c,i,key correction
+1661,C10_MATH_CH8_Q013,"a = 75^°, b = 15^°",p,i,key correction
+1662,C10_MATH_CH8_Q013,"a = 30^°, b = 15^°",p,i,key correction
+9433,C10_MATH_CH8_Q013,"final answer: a = 45°, b = 26.56°",p,c,key correction
+9806,C10_MATH_CH8_Q013,"a = 45°, b ≈ 26.57°",p,c,key correction

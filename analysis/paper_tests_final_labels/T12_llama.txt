@@ -1,0 +1,44 @@
+Llama-3.2-3B-Instruct (all three served at q4_K_M; fine-tuned with the same data and settings, seed 42).
+Accuracy = % of questions whose final answer is fully correct.
+
+Model                         Closed             RAG-1             RAG-3             RAG-5            Oracle             Distr           Orc+Dis
+Llama Base             42.9 [36- 50]     43.3 [37- 50]     37.6 [31- 44]     38.6 [32- 45]     40.0 [34- 47]     40.5 [31- 51]     46.4 [36- 57]
+Llama Plain SFT        38.6 [32- 45]     35.2 [29- 42]     30.0 [24- 37]     26.7 [21- 33]     41.4 [35- 48]     34.5 [25- 45]     31.0 [22- 41]
+Llama No-labels        39.0 [33- 46]     39.0 [33- 46]     39.5 [33- 46]     38.6 [32- 45]     41.9 [35- 49]     39.3 [30- 50]     39.3 [30- 50]
+Plain SFT 4ep          65.2 [59- 71]     61.4 [55- 68]     59.5 [53- 66]     55.7 [49- 62]     62.9 [56- 69]     57.1 [46- 67]     61.9 [51- 72]
+
+=== Retrieval effect (RAG minus own closed book), question-level ===
+  Llama Base        RAG-1       +0.5  [ -5.7,  +6.7]  p=1.0000
+  Llama Base        RAG-3       -5.2  [-11.4,  +1.0]  p=0.1304
+  Llama Base        RAG-5       -4.3  [-11.4,  +2.9]  p=0.2881
+  Llama Base        RAG-1/3/5   -3.0  [ -8.4,  +2.1]  p=0.2922
+  Llama Plain SFT   RAG-1       -3.3  [-10.0,  +3.3]  p=0.3934
+  Llama Plain SFT   RAG-3       -8.6  [-15.2,  -1.9]  p=0.0185
+  Llama Plain SFT   RAG-5      -11.9  [-18.1,  -5.7]  p=0.0009
+  Llama Plain SFT   RAG-1/3/5   -7.9  [-13.7,  -2.4]  p=0.0062
+  Llama No-labels   RAG-1       +0.0  [ -6.7,  +6.7]  p=1.0000
+  Llama No-labels   RAG-3       +0.5  [ -5.7,  +6.7]  p=1.0000
+  Llama No-labels   RAG-5       -0.5  [ -7.1,  +6.2]  p=1.0000
+  Llama No-labels   RAG-1/3/5   +0.0  [ -5.7,  +5.2]  p=1.0000
+  Plain SFT 4ep     RAG-1       -3.8  [-10.0,  +2.4]  p=0.2893
+  Plain SFT 4ep     RAG-3       -5.7  [-11.4,  +0.5]  p=0.0874
+  Plain SFT 4ep     RAG-5       -9.5  [-15.7,  -2.9]  p=0.0088
+  Plain SFT 4ep     RAG-1/3/5   -6.3  [-11.6,  -1.3]  p=0.0207
+
+=== Llama No-labels minus Llama Plain SFT ===
+  Closed book     +0.5  [ -6.2,  +7.1]  p=1.0000
+  RAG-1/3/5       +8.4  [ +3.7, +13.2]  p=0.0008
+  Distractor      +4.8  [ -7.1, +16.7]  p=0.5536
+  Oracle          +0.5  [ -6.7,  +7.1]  p=1.0000
+  Difference in retrieval effect    +7.9  [ +1.0, +15.2]  p=0.0393
+
+=== Same final answer with and without RAG-3 (of 210) ===
+  Llama Base        21
+  Llama Plain SFT   35
+  Llama No-labels   54
+  Plain SFT 4ep     78
+
+=== Llama Base: accuracy when the gold chunk is / is not retrieved (closed-book on same questions) ===
+  RAG-1  gold retrieved (n=125):  39.2  vs closed  35.2
+  RAG-3  gold retrieved (n=157):  38.2  vs closed  42.0
+  RAG-5  gold retrieved (n=177):  41.2  vs closed  45.2
